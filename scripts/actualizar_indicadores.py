@@ -178,7 +178,7 @@ def build_items(values: dict, prev: dict) -> tuple[list[dict], list[str]]:
             "id": "dolar_oficial",
             "label": "Dólar oficial venta",
             "fuente": "BCRA, tipo de cambio minorista (promedio vendedor)",
-            "href": "notas/dolar-feriado-23-noviembre.html",
+            "href": "notas/mercados-cierre-semanal-27-noviembre.html",
             "fmt": lambda fecha, valor: {
                 "valor": dinero(valor, 0),
                 "fecha_corta": fecha_corta(fecha),
@@ -188,7 +188,7 @@ def build_items(values: dict, prev: dict) -> tuple[list[dict], list[str]]:
             "id": "dolar_mayorista",
             "label": "Dólar mayorista",
             "fuente": "BCRA, tipo de cambio mayorista de referencia (Com. A 3500)",
-            "href": "notas/dolar-feriado-23-noviembre.html",
+            "href": "notas/mercados-cierre-semanal-27-noviembre.html",
             "fmt": lambda fecha, valor: {
                 "valor": dinero(valor, 2),
                 "fecha_corta": fecha_corta(fecha),
@@ -198,7 +198,7 @@ def build_items(values: dict, prev: dict) -> tuple[list[dict], list[str]]:
             "id": "dolar_blue",
             "label": "Dólar blue venta",
             "fuente": "dolarapi.com",
-            "href": "notas/dolar-feriado-23-noviembre.html",
+            "href": "notas/mercados-cierre-semanal-27-noviembre.html",
             "fmt": lambda fecha, valor: {
                 "valor": dinero(valor, 0),
                 "fecha_corta": fecha_corta(fecha),
@@ -208,7 +208,7 @@ def build_items(values: dict, prev: dict) -> tuple[list[dict], list[str]]:
             "id": "riesgo_pais",
             "label": "Riesgo país",
             "fuente": "ArgentinaDatos, índice EMBI Argentina (J.P. Morgan)",
-            "href": "notas/riesgo-pais-rebote-adrs-feriado-23-noviembre.html",
+            "href": "notas/mercados-cierre-semanal-27-noviembre.html",
             "fmt": lambda fecha, valor: {
                 "valor": ar_miles(int(round(valor))),
                 "fecha_corta": fecha_corta(fecha),

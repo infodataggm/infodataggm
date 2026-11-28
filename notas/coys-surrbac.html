@@ -11,13 +11,25 @@
 
   <div class="topbar">
     <div class="wrap">
-      <div class="topbar-date">Lunes 23 de noviembre de 2026 · Córdoba, Argentina</div>
-      <div class="ticker" aria-label="Indicadores con fuente">
+      <div class="topbar-date" id="fecha-hoy">Sábado 28 de noviembre de 2026 · Córdoba, Argentina</div>
+      <script>
+        (function () {
+          try {
+            var s = new Intl.DateTimeFormat("es-AR", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "America/Argentina/Cordoba" }).format(new Date()).replace(/,/g, "");
+            s = s.charAt(0).toUpperCase() + s.slice(1);
+            document.getElementById("fecha-hoy").textContent = s + " · Córdoba, Argentina";
+          } catch (e) {}
+        })();
+      </script>
+      <div class="ticker" id="cinta-indicadores" aria-label="Indicadores con fuente">
         <span class="ticker-flag">Indicadores</span>
-        <a class="tick" href="../notas/dolar-feriado-23-noviembre.html">Dólar oficial venta (20/11) <strong>$1.600</strong></a>
-        <a class="tick" href="../notas/dolar-feriado-23-noviembre.html">Dólar blue venta (20/11) <strong>$1.675</strong></a>
-        <a class="tick" href="../notas/riesgo-pais-1070.html">Riesgo país (20/11) <strong>1.070</strong></a>
-        <a class="tick" href="../notas/ipc-octubre-2026.html">Inflación oct. <strong>2,2%</strong></a>
+        <a class="tick" href="../notas/mercados-cierre-semanal-27-noviembre.html" title="Fuente: BCRA, tipo de cambio minorista (promedio vendedor). Dato al 2026-11-27.">Dólar oficial venta (27/11) <strong>$1.628</strong></a>
+        <a class="tick" href="../notas/mercados-cierre-semanal-27-noviembre.html" title="Fuente: BCRA, tipo de cambio mayorista de referencia (Com. A 3500). Dato al 2026-11-27.">Dólar mayorista (27/11) <strong>$1.600,88</strong></a>
+        <a class="tick" href="../notas/mercados-cierre-semanal-27-noviembre.html" title="Fuente: dolarapi.com. Dato al 2026-11-28.">Dólar blue venta (28/11) <strong>$1.695</strong></a>
+        <a class="tick" href="../notas/mercados-cierre-semanal-27-noviembre.html" title="Fuente: ArgentinaDatos, índice EMBI Argentina (J.P. Morgan). Dato al 2026-11-27.">Riesgo país (27/11) <strong>960</strong></a>
+        <span class="tick" title="Fuente: BCRA, reservas internacionales (millones de dólares, cifras provisorias). Dato al 2026-11-25.">Reservas (25/11) <strong>US$ 48.748 M</strong></span>
+        <span class="tick" title="Fuente: BCRA, tasa TAMAR de bancos privados (porcentaje nominal anual). Dato al 2026-11-26.">Tasa TAMAR (26/11) <strong>23,94%</strong></span>
+        <a class="tick" href="../notas/ipc-octubre-2026.html" title="Fuente: INDEC, IPC nacional (serie republicada por el BCRA). Dato al 2026-10-31.">Inflación (oct. 2026) <strong>2,2%</strong></a>
       </div>
       <a class="topbar-social" href="https://x.com/infodataggm" target="_blank" rel="noopener noreferrer">X @infodataggm</a>
     </div>
@@ -153,9 +165,10 @@
       </div>
       <div class="footer-legal">
         <span>© 2026 InfoDataGGM · Un medio de GGM Data</span>
-        <span>Edición del lunes 23 de noviembre de 2026</span>
+        <span id="edicion-fecha">Edición del lunes 23 de noviembre de 2026</span>
       </div>
     </div>
   </footer>
+  <script src="../js/sitio.js" defer></script>
 </body>
 </html>

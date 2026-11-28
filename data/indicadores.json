@@ -9,7 +9,7 @@
       "fecha": "2026-11-27",
       "fecha_corta": "27/11",
       "fuente": "BCRA, tipo de cambio minorista (promedio vendedor)",
-      "href": "notas/dolar-feriado-23-noviembre.html"
+      "href": "notas/mercados-cierre-semanal-27-noviembre.html"
     },
     {
       "id": "dolar_mayorista",
@@ -18,7 +18,7 @@
       "fecha": "2026-11-27",
       "fecha_corta": "27/11",
       "fuente": "BCRA, tipo de cambio mayorista de referencia (Com. A 3500)",
-      "href": "notas/dolar-feriado-23-noviembre.html"
+      "href": "notas/mercados-cierre-semanal-27-noviembre.html"
     },
     {
       "id": "dolar_blue",
@@ -27,7 +27,7 @@
       "fecha": "2026-11-28",
       "fecha_corta": "28/11",
       "fuente": "dolarapi.com",
-      "href": "notas/dolar-feriado-23-noviembre.html"
+      "href": "notas/mercados-cierre-semanal-27-noviembre.html"
     },
     {
       "id": "riesgo_pais",
@@ -36,7 +36,7 @@
       "fecha": "2026-11-27",
       "fecha_corta": "27/11",
       "fuente": "ArgentinaDatos, índice EMBI Argentina (J.P. Morgan)",
-      "href": "notas/riesgo-pais-rebote-adrs-feriado-23-noviembre.html"
+      "href": "notas/mercados-cierre-semanal-27-noviembre.html"
     },
     {
       "id": "reservas",

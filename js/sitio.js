@@ -193,7 +193,7 @@
           r.fecha,
           fechaCorta(r.fecha),
           "BCRA, tipo de cambio minorista (promedio vendedor)",
-          "notas/dolar-feriado-23-noviembre.html"
+          "notas/mercados-cierre-semanal-27-noviembre.html"
         );
       })
       .catch(function () {});
@@ -207,7 +207,7 @@
           r.fecha,
           fechaCorta(r.fecha),
           "BCRA, tipo de cambio mayorista de referencia (Com. A 3500)",
-          "notas/dolar-feriado-23-noviembre.html"
+          "notas/mercados-cierre-semanal-27-noviembre.html"
         );
       })
       .catch(function () {});
@@ -225,7 +225,7 @@
           fecha,
           fechaCorta(fecha),
           "dolarapi.com",
-          "notas/dolar-feriado-23-noviembre.html"
+          "notas/mercados-cierre-semanal-27-noviembre.html"
         );
       })
       .catch(function () {});
@@ -245,7 +245,7 @@
           fecha,
           fechaCorta(fecha),
           "ArgentinaDatos, índice EMBI Argentina (J.P. Morgan)",
-          "notas/riesgo-pais-rebote-adrs-feriado-23-noviembre.html"
+          "notas/mercados-cierre-semanal-27-noviembre.html"
         );
       })
       .catch(function () {});
