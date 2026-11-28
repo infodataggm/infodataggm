@@ -1,0 +1,69 @@
+{
+  "actualizado": "2026-11-28T19:07:29-03:00",
+  "zona": "America/Argentina/Cordoba",
+  "items": [
+    {
+      "id": "dolar_oficial",
+      "label": "Dólar oficial venta",
+      "valor": "$1.628",
+      "fecha": "2026-11-27",
+      "fecha_corta": "27/11",
+      "fuente": "BCRA, tipo de cambio minorista (promedio vendedor)",
+      "href": "notas/dolar-feriado-23-noviembre.html"
+    },
+    {
+      "id": "dolar_mayorista",
+      "label": "Dólar mayorista",
+      "valor": "$1.600,88",
+      "fecha": "2026-11-27",
+      "fecha_corta": "27/11",
+      "fuente": "BCRA, tipo de cambio mayorista de referencia (Com. A 3500)",
+      "href": "notas/dolar-feriado-23-noviembre.html"
+    },
+    {
+      "id": "dolar_blue",
+      "label": "Dólar blue venta",
+      "valor": "$1.695",
+      "fecha": "2026-11-28",
+      "fecha_corta": "28/11",
+      "fuente": "dolarapi.com",
+      "href": "notas/dolar-feriado-23-noviembre.html"
+    },
+    {
+      "id": "riesgo_pais",
+      "label": "Riesgo país",
+      "valor": "960",
+      "fecha": "2026-11-27",
+      "fecha_corta": "27/11",
+      "fuente": "ArgentinaDatos, índice EMBI Argentina (J.P. Morgan)",
+      "href": "notas/riesgo-pais-rebote-adrs-feriado-23-noviembre.html"
+    },
+    {
+      "id": "reservas",
+      "label": "Reservas",
+      "valor": "US$ 48.748 M",
+      "fecha": "2026-11-25",
+      "fecha_corta": "25/11",
+      "fuente": "BCRA, reservas internacionales (millones de dólares, cifras provisorias)",
+      "href": null
+    },
+    {
+      "id": "tasa_tamar",
+      "label": "Tasa TAMAR",
+      "valor": "23,94%",
+      "fecha": "2026-11-26",
+      "fecha_corta": "26/11",
+      "fuente": "BCRA, tasa TAMAR de bancos privados (porcentaje nominal anual). La serie de tasa de política monetaria no se actualiza desde el 10/07/2025.",
+      "href": null
+    },
+    {
+      "id": "inflacion",
+      "label": "Inflación",
+      "valor": "2,2%",
+      "fecha": "2026-10-31",
+      "fecha_corta": "oct. 2026",
+      "fuente": "INDEC, IPC nacional (serie republicada por el BCRA)",
+      "href": "notas/ipc-octubre-2026.html"
+    }
+  ]
+}
