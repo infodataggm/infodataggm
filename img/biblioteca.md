@@ -5,41 +5,41 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 ## Regla de uso (a partir del 24/11/2026)
 
 - **Toda nota lleva imagen.** No se publican notas con el recuadro gris de placeholder.
-- **Reutilizar** una imagen de esta biblioteca si el tema encaja (congreso, dólar, Córdoba, salud, exportaciones, mercados, bolsa, Vaca Muerta, etc.), en lugar de descargar otra vez la misma foto.
+- **Reutilizar** una imagen de esta biblioteca si el tema encaja (congreso, dólar, Córdoba, salud, exportaciones, mercados, bolsa, Vaca Muerta, Malvinas, etc.), en lugar de descargar otra vez la misma foto.
 - **Solo se agregan** imágenes de uso legal: Creative Commons, dominio público, organismo oficial o gráfico propio de GGM Data, siempre con crédito en el epígrafe y registro en este índice y en `repo/img/CREDITOS.txt`.
 - No se usan fotos de agencias ni de otros medios.
 - En la portada, el crédito visible va en el epígrafe; la licencia completa queda acá, en `CREDITOS.txt` y en el atributo `title` de cada imagen.
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
+Total: **55** imágenes catalogadas. Actualizado el 28 de noviembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
 | `milei-bullrich.jpg` | política, gobierno, congreso | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/tregua-paso-congreso.html` |
-| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/senado-ley-discapacidad.html` |
+| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html` |
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html` |
 | `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html` |
-| `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html` |
+| `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html` |
 | `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
 | `llaryora.jpg` | política, córdoba, gobernadores, provincias | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | _Sin uso en esta edición_ |
 | `pullaro.jpg` | política, santa fe, gobernadores, provincias | Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR) | CC BY-SA 2.5 AR | `portada (index.html)` |
 | `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
-| `palacio-san-martin.jpg` | diplomacia, cancillería, malvinas, política | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/rockhopper-contratistas-sea-lion.html` |
-| `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)` |
+| `palacio-san-martin.jpg` | diplomacia, cancillería, malvinas, política | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/rockhopper-contratistas-sea-lion.html` |
+| `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política, tidm, sea lion | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html` |
 | `villa-dolores.jpg` | córdoba, clima, granizo, traslasierra | Gabriel79 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/granizo-traslasierra.html` |
 | `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)` |
-| `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html` |
+| `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html` |
 | `tesla.jpg` | tecnología, autos, tesla, negocios | Alexander-93 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesla-venta-online.html` |
 | `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html` |
 | `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html` |
 | `hidratacion.jpg` | vida sana, calor, salud, prevención | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/recomendaciones-calor.html` |
 | `recoleta.jpg` | artes, cultura, buenos aires | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/fidba-cierre.html`, `notas/guia-cultural-semana.html` |
-| `supermercado.jpg` | economía, consumo, comercio, precios | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html` |
+| `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html` |
 | `tenis-bjk.jpg` | deportes, tenis, billie jean king cup | jmmuguerza / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `notas/billie-jean-king-cup-japon.html` |
-| `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html` |
+| `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html`, `notas/extraordinarias-diciembre-presupuesto-paso.html` |
 | `chart-ipc.jpg` | economía, inflación, ipc, precios, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/ipc-octubre-2026.html`, `notas/que-muestran-datos-ipc.html` |
 | `chart-riesgo.jpg` | mercados, riesgo país, deuda, bolsa, gráfico | Gráfico: Equipo GGM Data, con datos de la agencia NA (EMBI J.P. Morgan) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/financial-times-riesgo-pais.html`, `notas/mercados-semana-wall-street-riesgo.html`, `notas/riesgo-pais-1070.html`, `notas/riesgo-pais-rebote-adrs-feriado-23-noviembre.html` |
 | `chart-dolar.jpg` | dólar, mercados, tipo de cambio, gráfico | Gráfico: Equipo GGM Data, con cotizaciones de Clarín y El Cronista | Gráfico propio (InfoDataGGM / GGM Data) | `notas/dolar-22-noviembre.html` |
@@ -64,6 +64,13 @@ Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
 | `candida-auris-buenos-aires-noviembre-2026.jpg` | salud, epidemiología, candida auris, hospitales, laboratorio | Shawn Lockhart / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/candida-auris-buenos-aires-noviembre-2026.html` |
 | `ormuz-petroleros-minas-iran-24-noviembre.jpg` | mundo, ormuz, irán, petróleo, omán, internacional | PLBechly / Wikimedia Commons (CC BY-SA 4.0), 07/01/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ormuz-petroleros-minas-iran-24-noviembre.html` |
 | `la-maquinita-coworking-palermo.jpg` | tecnología, software, empleo, coworking, buenos aires, palermo | Ffmendez / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/software-argentino-estancamiento-empleo-demanda-ia.html` |
+| `antibioticos-uso-responsable-ram.jpg` | vida sana, salud, antibióticos, prevención, medicamentos | Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/antibioticos-uso-responsable-ram.html` |
+| `laboulaye-mamografo-esterilizacion-hospital-regional.jpg` | salud, córdoba, laboulaye, mamógrafo, hospital, archivo | Bill Branson / US National Cancer Institute (dominio público) | Dominio público | `portada (index.html)`, `notas/laboulaye-mamografo-esterilizacion-hospital-regional.html` |
+| `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html` |
+| `elena-roger-libertador-cordoba.jpg` | artes, música, córdoba, teatro libertador, elena roger | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014 | CC BY-SA 3.0 | `portada (index.html)`, `notas/elena-roger-libertador-cordoba.html` |
+| `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
+| `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
+| `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html` |
 
 ## Detalle por archivo
 
@@ -85,7 +92,6 @@ Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
 - **Origen:** File:Recinto del Senado de la Nación Argentina.jpg
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Recinto_del_Senado_de_la_Naci%C3%B3n_Argentina.jpg
 - **Uso:**
-  - `portada (index.html)`
   - `notas/senado-ley-discapacidad.html` — El Senado convirtió en ley un régimen permanente de discapacidad, con 71 votos a favor
 
 ### `bombonera.jpg`
@@ -120,6 +126,7 @@ Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/colapinto-las-vegas.html` — Franco Colapinto terminó sexto en Las Vegas y volvió a sumar puntos
+  - `notas/colapinto-qatar-clasificacion-14.html` — Franco Colapinto clasificó 14° en Qatar y largará detrás de Gasly el domingo en Lusail
 
 ### `grossi.jpg`
 
@@ -195,18 +202,18 @@ Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
 - **Origen:** File:Palacio San Martín - 2019.jpg
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Palacio_San_Mart%C3%ADn_-_2019.jpg
 - **Uso:**
-  - `portada (index.html)`
   - `notas/rockhopper-contratistas-sea-lion.html` — Rockhopper informó que dos contratistas del proyecto Sea Lion desistieron de participar
 
 ### `malvinas-monumento.jpg`
 
-- **Etiquetas:** malvinas, diplomacia, buenos aires, política
+- **Etiquetas:** malvinas, diplomacia, buenos aires, política, tidm, sea lion
 - **Autor:** Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0)
 - **Licencia:** CC BY-SA 4.0
 - **Origen:** File:Monumento a los caídos en Malvinas (Buenos Aires).jpg
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Monumento_a_los_ca%C3%ADdos_en_Malvinas_(Buenos_Aires).jpg
 - **Uso:**
   - `portada (index.html)`
+  - `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html` — El Tribunal del Mar rechazó, por 18 votos a 3, las medidas provisionales pedidas por la Argentina para frenar Sea Lion en Malvinas
 
 ### `villa-dolores.jpg`
 
@@ -236,7 +243,6 @@ Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
 - **Origen:** File:Aprender (Entre Ríos) - Villaguay - Municipalidad.jpg
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Aprender_(Entre_R%C3%ADos)_-_Villaguay_-_Municipalidad.jpg
 - **Uso:**
-  - `portada (index.html)`
   - `notas/ajedrez-villaguay-sarli.html` — Con puntaje ideal, Arnoldo Sarli ganó el torneo de ajedrez del 203 aniversario de Villaguay
   - `notas/camion-villaguay.html` — Un camión con fertilizantes volcó en la Ruta 6, en jurisdicción de Villaguay, y cortó el tránsito más de cuatro horas
 
@@ -300,7 +306,7 @@ Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
 
 ### `supermercado.jpg`
 
-- **Etiquetas:** economía, consumo, comercio, precios
+- **Etiquetas:** economía, consumo, comercio, precios, supermercados
 - **Autor:** MewMeowth / Wikimedia Commons (CC0)
 - **Licencia:** CC0
 - **Origen:** File:Disco-Supermarket-Outside.jpg
@@ -308,6 +314,7 @@ Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/came-ventas-minoristas.html` — CAME midió una caída real de 1,6% interanual en las ventas minoristas pyme de octubre
+  - `notas/supermercados-septiembre-2026-indec.html` — Las ventas de supermercados cayeron 3% interanual en septiembre y acumularon nueve meses en baja
 
 ### `tenis-bjk.jpg`
 
@@ -329,6 +336,7 @@ Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/congreso-semana-presupuesto-paso.html` — Semana decisiva en el Congreso: el oficialismo busca quórum para el Presupuesto 2027 y 37 votos para suspender las PASO
+  - `notas/extraordinarias-diciembre-presupuesto-paso.html` — El Gobierno convocó a extraordinarias del 1 al 31 de diciembre para completar el Presupuesto 2027 y la suspensión de las PASO
 
 ### `chart-ipc.jpg`
 
@@ -580,4 +588,81 @@ Total: **48** imágenes catalogadas. Actualizado el 24 de noviembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/software-argentino-estancamiento-empleo-demanda-ia.html` — El software argentino frenó la creación de empleo: perdió 549 puestos en el primer semestre y la demanda pasó a ser el principal problema
+
+### `antibioticos-uso-responsable-ram.jpg`
+
+- **Etiquetas:** vida sana, salud, antibióticos, prevención, medicamentos
+- **Autor:** Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0), 2015
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Antibiotic pills.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Antibiotic_pills.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/antibioticos-uso-responsable-ram.html` — Antibióticos: por qué no sirven para el resfrío y qué hábitos ayudan a que sigan funcionando
+
+### `laboulaye-mamografo-esterilizacion-hospital-regional.jpg`
+
+- **Etiquetas:** salud, córdoba, laboulaye, mamógrafo, hospital, archivo
+- **Autor:** Bill Branson / US National Cancer Institute (dominio público)
+- **Licencia:** Dominio público
+- **Origen:** File:Mammography machine.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Mammography_machine.jpg
+- **Nota:** imagen de archivo; no corresponde al Hospital Regional de Laboulaye.
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/laboulaye-mamografo-esterilizacion-hospital-regional.html` — Laboulaye: el hospital regional sumó un mamógrafo nuevo y renovó su central de esterilización, con una inversión de unos $408 millones
+
+### `bolsa-comercio-buenos-aires.jpg`
+
+- **Etiquetas:** mercados, bolsa, buenos aires, finanzas, riesgo país
+- **Autor:** Antonio García / Wikimedia Commons (CC BY 2.0)
+- **Licencia:** CC BY 2.0
+- **Origen:** File:Buenos Aires - Bolsa de Comercio.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Bolsa_de_Comercio.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/mercados-cierre-semanal-27-noviembre.html` — El riesgo país cerró la semana en 960 puntos y el BCRA retomó la compra de dólares
+
+### `elena-roger-libertador-cordoba.jpg`
+
+- **Etiquetas:** artes, música, córdoba, teatro libertador, elena roger
+- **Autor:** Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Teatro del Libertador General San Martín.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Teatro_del_Libertador_General_San_Mart%C3%ADn.JPG
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/elena-roger-libertador-cordoba.html` — Elena Roger se presenta este sábado y domingo en el Teatro del Libertador, con Nicolás Guerschberg al piano
+
+### `emae-septiembre-2026-indec.jpg`
+
+- **Etiquetas:** economía, emae, actividad, gráfico, indec
+- **Autor:** Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026)
+- **Licencia:** Gráfico propio (InfoDataGGM / GGM Data)
+- **Origen:** Gráfico propio
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/emae-septiembre-2026-indec.html` — La actividad económica cayó 1,2% interanual en septiembre y subió 1,1% respecto de agosto
+
+### `cronograma-haberes-noviembre-entre-rios.jpg`
+
+- **Etiquetas:** provincias, entre ríos, paraná, haberes, administración pública
+- **Autor:** Marcos Combet / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Plaza Carbó - Paraná (Entre Ríos) 001.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Plaza_Carb%C3%B3_-_Paran%C3%A1_(Entre_R%C3%ADos)_001.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cronograma-haberes-noviembre-entre-rios.html` — Entre Ríos pagará los haberes de noviembre en cinco tramos, desde el martes 1 de diciembre
+
+### `c3-centro-cultural-ciencia.jpg`
+
+- **Etiquetas:** tecnología, inteligencia artificial, ciencia, buenos aires, c3
+- **Autor:** Juandedeboca / Wikimedia Commons (CC0), 17/09/2016
+- **Licencia:** CC0
+- **Origen:** File:Entrada al Centro Cultural de la ciencia C3.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Entrada_al_Centro_Cultural_de_la_ciencia_C3.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/segunda-semana-ia-cierre-2026.html` — Cerró la segunda Semana de la IA: el Gobierno pidió pasar del potencial a resultados y las empresas mostraron usos en energía, industria y el agro
 

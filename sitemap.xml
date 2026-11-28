@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://infodataggm.ar/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -21,6 +21,12 @@
   <url>
     <loc>https://infodataggm.ar/notas/alacranes-cordoba.html</loc>
     <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/antibioticos-uso-responsable-ram.html</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -73,6 +79,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://infodataggm.ar/notas/colapinto-qatar-clasificacion-14.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://infodataggm.ar/notas/confianza-consumidor-noviembre.html</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -103,6 +115,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://infodataggm.ar/notas/cronograma-haberes-noviembre-entre-rios.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://infodataggm.ar/notas/dengue-casos-importados-cordoba.html</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -121,8 +139,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://infodataggm.ar/notas/elena-roger-libertador-cordoba.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/emae-septiembre-2026-indec.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://infodataggm.ar/notas/exportaciones-record-octubre.html</loc>
     <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/extraordinarias-diciembre-presupuesto-paso.html</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -175,6 +211,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://infodataggm.ar/notas/laboulaye-mamografo-esterilizacion-hospital-regional.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://infodataggm.ar/notas/llaryora-pullaro-presupuesto.html</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -183,6 +225,12 @@
   <url>
     <loc>https://infodataggm.ar/notas/mep-ccl-reservas.html</loc>
     <lastmod>2026-11-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/mercados-cierre-semanal-27-noviembre.html</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -277,6 +325,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://infodataggm.ar/notas/segunda-semana-ia-cierre-2026.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://infodataggm.ar/notas/senado-ley-discapacidad.html</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -295,8 +349,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://infodataggm.ar/notas/supermercados-septiembre-2026-indec.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://infodataggm.ar/notas/tesla-venta-online.html</loc>
     <lastmod>2026-11-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
