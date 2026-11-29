@@ -373,9 +373,11 @@
     if (abajo && data.abajo) {
       abajo.innerHTML = (data.abajo || []).map(function (it) { return htmlStory(it, "abajo"); }).join("");
     }
-    var hoy = document.getElementById("hoy-grid");
-    if (hoy && data.notas_hoy) {
-      hoy.innerHTML = (data.notas_hoy || []).map(function (it) {
+    var ant = data.anterior || {};
+    var notasAnt = ant.notas || [];
+    var lista = document.getElementById("anterior-grid") || document.getElementById("hoy-grid");
+    if (lista && notasAnt.length) {
+      lista.innerHTML = notasAnt.map(function (it) {
         var href = escapeAttr(it.href || "#");
         return (
           '<article class="lista-nota">' +
@@ -389,9 +391,15 @@
         );
       }).join("");
     }
-    var ed = document.getElementById("hoy-edicion");
-    if (ed && data.edicion) {
-      ed.textContent = "Edición del " + fechaEdicion(data.edicion) + ".";
+    var ed = document.getElementById("anterior-edicion") || document.getElementById("hoy-edicion");
+    if (ed && ant.edicion) {
+      ed.textContent = fechaEdicion(ant.edicion);
+    }
+    var aside = document.getElementById("edicion-anterior") || document.getElementById("notas-hoy");
+    if (aside) {
+      var h2 = aside.querySelector("h2");
+      if (h2) h2.textContent = "Edición anterior";
+      aside.setAttribute("aria-label", "Edición anterior");
     }
   }
 

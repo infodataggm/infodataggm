@@ -105,5 +105,60 @@
       "alt": "Fachada de un supermercado en la Argentina",
       "credito": "Fachada de un supermercado en la Argentina. (MewMeowth/Wikimedia Commons)"
     }
-  ]
+  ],
+  "anterior": {
+    "edicion": "2026-11-24",
+    "notas": [
+      {
+        "slug": "superavit-comercial-octubre-2026",
+        "href": "notas/superavit-comercial-octubre-2026.html",
+        "kicker": "Comercio exterior",
+        "titulo": "El superávit comercial de octubre trepó a USD 3.394 millones, con exportaciones por encima de los USD 10.000 millones",
+        "bajada": "El Instituto Nacional de Estadística y Censos (INDEC) informó que las ventas al exterior crecieron 26,4% interanual y las compras cayeron 6,7%. En los primeros diez meses de 2026, el saldo positivo acumuló USD 24.568 millones.",
+        "imagen": "img/chart-comercio-oct.jpg",
+        "alt": "Gráfico de barras con exportaciones, importaciones y saldo comercial de octubre de 2026",
+        "credito": "Exportaciones, importaciones y saldo comercial de octubre de 2026, en millones de dólares. (GGM DATA)"
+      },
+      {
+        "slug": "congreso-ultima-semana-presupuesto-paso",
+        "href": "notas/congreso-ultima-semana-presupuesto-paso.html",
+        "kicker": "Congreso",
+        "titulo": "El Congreso cierra las ordinarias con el Presupuesto 2027 y la suspensión de las PASO todavía sin sesión convocada",
+        "bajada": "El período ordinario termina el 30 de noviembre. El oficialismo busca la media sanción del Presupuesto en Diputados y una reforma electoral en el Senado que exige mayoría absoluta. A este martes, los recintos no estaban formalmente convocados. En la negociación entran reclamos de provincias, entre ellas Córdoba.",
+        "imagen": "img/congreso-ultima-semana.jpg",
+        "alt": "Palacio del Congreso de la Nación Argentina, en Buenos Aires",
+        "credito": "El Palacio del Congreso, en Buenos Aires, sede de Diputados y del Senado, en el tramo final de las sesiones ordinarias. (Felipe Restrepo Acosta/Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "slug": "dengue-casos-importados-cordoba",
+        "href": "notas/dengue-casos-importados-cordoba.html",
+        "kicker": "Córdoba · Salud",
+        "titulo": "Córdoba confirmó los primeros dos casos importados de dengue y activó las medidas de bloqueo",
+        "bajada": "El Ministerio de Salud de la provincia informó este martes 24 de noviembre de 2026 la confirmación de un varón de 48 años con antecedente de viaje a República Dominicana y una mujer de 29 años con antecedente de viaje a México. Ambos evolucionaron favorablemente. La cartera ya registra más actividad del Aedes aegypti y mantiene la vacunación en 13 departamentos.",
+        "imagen": "img/aedes.jpg",
+        "alt": "Mosquito Aedes aegypti, vector del dengue",
+        "credito": "Mosquito Aedes aegypti, vector del dengue. (JAMES GATHANY/CDC)"
+      },
+      {
+        "slug": "ormuz-petroleros-minas-iran-24-noviembre",
+        "href": "notas/ormuz-petroleros-minas-iran-24-noviembre.html",
+        "kicker": "Estrecho de Ormuz",
+        "titulo": "Irán afirma que tres petroleros escoltados por EE.UU. chocaron con minas en Ormuz, un relato que las agencias no pudieron verificar",
+        "bajada": "La Guardia Revolucionaria dijo que los buques se incendiaron en el estrecho, pero EFE y Reuters no lo confirmaron de forma independiente. La UKMTO informó, en paralelo, que tres embarcaciones fueron alcanzadas el lunes por proyectiles no identificados y siguieron su rumbo, con toda la tripulación a salvo. Teherán ordenó endurecer el cierre y el petróleo tocó mínimos de tres meses antes de rebotar.",
+        "imagen": "img/ormuz-petroleros-minas-iran-24-noviembre.jpg",
+        "alt": "Imagen de archivo de la península de Musandam, en Omán, sobre la orilla del estrecho de Ormuz",
+        "credito": "Imagen de archivo de la península de Musandam, en Omán, sobre la orilla del estrecho de Ormuz, el 7 de enero de 2017. (PLBechly/Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "slug": "argentina-lng-fid-ypf-eni-xrg",
+        "href": "notas/argentina-lng-fid-ypf-eni-xrg.html",
+        "kicker": "Energía · Vaca Muerta",
+        "titulo": "YPF, Eni y XRG firmarán el lunes 30 de noviembre la decisión final de inversión de Argentina LNG, por USD 50.750 millones",
+        "bajada": "El Comité Evaluador del RIGI aprobó el viernes el ingreso del proyecto, según anunció el ministro de Economía, Luis Caputo. La ceremonia está prevista el 30 de noviembre en el Palacio Libertad. El desarrollo apunta a exportar 12 millones de toneladas anuales de GNL y líquidos del gas natural por más de USD 9.000 millones al año.",
+        "imagen": "img/anelo.jpg",
+        "alt": "Vista de Añelo, en la provincia del Neuquén",
+        "credito": "Vista de Añelo, en Neuquén, en el área de influencia de Vaca Muerta, desde donde el proyecto Argentina LNG prevé abastecerse de gas. (Horacio_Fernandez/Wikimedia Commons)"
+      }
+    ]
+  }
 }
