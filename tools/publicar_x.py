@@ -229,7 +229,14 @@ def publicar(item: dict) -> dict:
     r = s.post(TWEETS, json={"text": item["text"]}, timeout=30)
     body = r.text
     if r.status_code not in (200, 201):
-        raise SystemExit(_redact(f"POST /2/tweets falló: {r.status_code} {body[:400]}"))
+        hint = ""
+        if r.status_code == 403 and "oauth1-permissions" in body:
+            hint = (
+                " La app de X no tiene permiso de escritura OAuth 1.0a. "
+                "En el Developer Portal hay que poner User authentication en Read and Write "
+                "y regenerar el Access Token y el Access Token Secret."
+            )
+        raise SystemExit(_redact(f"POST /2/tweets falló: {r.status_code} {body[:400]}{hint}"))
     data = (r.json() or {}).get("data") or {}
     if not data.get("id"):
         raise SystemExit(_redact(f"La API no devolvió id: {body[:400]}"))
