@@ -51,6 +51,15 @@
       "posted_at": "2026-11-29T14:20:52-03:00"
     },
     {
+      "slug": "tapa-2026-11-29",
+      "text": "La tapa de hoy de InfoDataGGM 📰 domingo 29 de noviembre de 2026\n\nhttps://infodataggm.ar",
+      "status": "pending",
+      "posted_id": null,
+      "posted_at": null,
+      "image": "data/tapa_hoy.png",
+      "tipo": "tapa"
+    },
+    {
       "slug": "mercados-cierre-semanal-27-noviembre",
       "text": "El riesgo país cerró la semana en 960 puntos y el BCRA retomó la compra de dólares. El viernes el mayorista quedó en $1.605 y el blue, en $1.695.\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/mercados-cierre-semanal-27-noviembre.html",
       "status": "pending",
