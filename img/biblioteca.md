@@ -12,20 +12,20 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **57** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
+Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
 | `firma-guillermo.jpg` | firma, redacción, portada | Guillermo Monzón / InfoDataGGM | Foto propia | `index.html` (tapa) |
 | `firma-yuliana.jpg` | firma, redacción, portada | InfoDataGGM | Archivo InfoDataGGM | `index.html` (tapa) |
 | `milei-bullrich.jpg` | política, gobierno, congreso | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/tregua-paso-congreso.html` |
-| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html` |
+| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html` |
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html` |
 | `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html` |
 | `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html` |
 | `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
-| `llaryora.jpg` | política, córdoba, gobernadores, provincias | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | _Sin uso en esta edición_ |
+| `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html` |
 | `pullaro.jpg` | política, santa fe, gobernadores, provincias | Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR) | CC BY-SA 2.5 AR | `portada (index.html)` |
 | `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
@@ -73,6 +73,9 @@ Total: **57** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
 | `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html` |
+| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html` |
+| `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
+| `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
 
 ## Detalle por archivo
 
@@ -95,6 +98,7 @@ Total: **57** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Recinto_del_Senado_de_la_Naci%C3%B3n_Argentina.jpg
 - **Uso:**
   - `notas/senado-ley-discapacidad.html` — El Senado convirtió en ley un régimen permanente de discapacidad, con 71 votos a favor
+  - `notas/privatizaciones-demoras-aysa-informe-senado.html` — El Gobierno informó al Senado demoras en las privatizaciones (29/11/2026)
 
 ### `bombonera.jpg`
 
@@ -158,9 +162,9 @@ Total: **57** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 - **Licencia:** CC BY 4.0
 - **Origen:** File:MartinLlaryoraGob.jpg
 - **Fuente:** https://commons.wikimedia.org/wiki/File:MartinLlaryoraGob.jpg
-- **Nota:** archivo disponible; no se usa en esta edición de la portada (se usó pullaro.jpg y pacto-mayo.jpg en las notas de gobernadores).
 - **Uso:**
-  - Sin uso en esta edición.
+  - `portada (index.html)`
+  - `notas/sellos-propuesta-nacion-provincias-cordoba.html` — Sellos: la Nación ofreció compensar el 50% a las provincias que eliminen el impuesto (29/11/2026)
 
 ### `pullaro.jpg`
 
@@ -668,3 +672,35 @@ Total: **57** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
   - `portada (index.html)`
   - `notas/segunda-semana-ia-cierre-2026.html` — Cerró la segunda Semana de la IA: el Gobierno pidió pasar del potencial a resultados y las empresas mostraron usos en energía, industria y el agro
 
+### `bcra-edificio-reconquista.jpg`
+
+- **Etiquetas:** economía, bcra, banco central, deuda, reservas, buenos aires
+- **Autor:** Casa Rosada / Wikimedia Commons (CC BY 2.5 AR)
+- **Licencia:** CC BY 2.5 AR
+- **Origen:** File:Banco Central de la República Argentina en 2016.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Banco_Central_de_la_Rep%C3%BAblica_Argentina_en_2016.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/vencimiento-enero-caputo-fuentes-bcra.html` — Caputo detalló cómo se cubrirá el vencimiento de USD 4.400 millones de enero
+
+### `estadio-centenario-montevideo.jpg`
+
+- **Etiquetas:** deportes, fútbol, libertadores, montevideo, uruguay, estadio
+- **Autor:** Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Estadio Centenario, Montevideo URU.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Estadio_Centenario,_Montevideo_URU.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/palmeiras-estudiantes-final-libertadores-2026.html` — Estudiantes perdió 1-0 con Palmeiras en Montevideo y el equipo brasileño ganó su cuarta Copa Libertadores
+
+### `maanshan-central-nuclear-taiwan.jpg`
+
+- **Etiquetas:** mundo, energía nuclear, taiwán, energía, internacional
+- **Autor:** Taiwankengo / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Maanshan Nuclear Power Plant 2017.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Maanshan_Nuclear_Power_Plant_2017.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/taiwan-referendum-energia-nuclear.html` — Taiwán aprobó en un referéndum volver a la energía nuclear, con el 62% de los votos válidos

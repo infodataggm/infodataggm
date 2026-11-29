@@ -46,7 +46,6 @@ llaryora.jpg (59 KB)
   Foto: Gobierno argentino (CC BY 4.0)
   Origen: File:MartinLlaryoraGob.jpg
   https://commons.wikimedia.org/wiki/File:MartinLlaryoraGob.jpg
-  Nota: archivo disponible; no se usa en esta edición de la portada (se usó pullaro.jpg y pacto-mayo.jpg en las notas de gobernadores).
 
 pullaro.jpg (213 KB)
   Foto: Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR)
@@ -270,6 +269,21 @@ c3-centro-cultural-ciencia.jpg
   Origen: File:Entrada al Centro Cultural de la ciencia C3.jpg
   https://commons.wikimedia.org/wiki/File:Entrada_al_Centro_Cultural_de_la_ciencia_C3.jpg
 
+
+bcra-edificio-reconquista.jpg
+  Foto: Casa Rosada / Wikimedia Commons (CC BY 2.5 AR)
+  Origen: File:Banco Central de la República Argentina en 2016.jpg
+  https://commons.wikimedia.org/wiki/File:Banco_Central_de_la_Rep%C3%BAblica_Argentina_en_2016.jpg
+
+estadio-centenario-montevideo.jpg
+  Foto: Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0)
+  Origen: File:Estadio Centenario, Montevideo URU.jpg
+  https://commons.wikimedia.org/wiki/File:Estadio_Centenario,_Montevideo_URU.jpg
+
+maanshan-central-nuclear-taiwan.jpg
+  Foto: Taiwankengo / Wikimedia Commons (CC BY-SA 4.0)
+  Origen: File:Maanshan Nuclear Power Plant 2017.jpg
+  https://commons.wikimedia.org/wiki/File:Maanshan_Nuclear_Power_Plant_2017.jpg
 
 firma-guillermo.jpg — Foto: Guillermo Monzón / InfoDataGGM
 firma-yuliana.jpg — Foto: archivo InfoDataGGM
