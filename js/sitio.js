@@ -19,6 +19,8 @@
     var larga = fechaLarga(new Date());
     var topbar = document.getElementById("fecha-hoy") || document.querySelector(".topbar-date");
     if (topbar) topbar.textContent = larga + " · Córdoba, Argentina";
+    var tapaFecha = document.getElementById("fecha-tapa");
+    if (tapaFecha) tapaFecha.textContent = larga;
     var edicion = document.getElementById("edicion-fecha") || document.querySelector(".footer-legal span:last-child");
     if (edicion) edicion.textContent = "Edición del " + larga.toLowerCase();
     if (document.title && /Edición del/i.test(document.title)) {
@@ -297,9 +299,112 @@
     });
   }
 
+
+
+  function recortarTapa(texto, n) {
+    texto = String(texto || "").replace(/\s+/g, " ").trim();
+    if (texto.length <= n) return texto;
+    var corte = texto.slice(0, n + 1);
+    var sp = corte.lastIndexOf(" ");
+    if (sp > 0) corte = corte.slice(0, sp);
+    return corte.replace(/[.,;:]+$/, "") + "…";
+  }
+
+  function htmlStory(item, kind) {
+    var href = item.href || "#";
+    var img = item.imagen || "";
+    var alt = item.alt || "";
+    var kicker = item.kicker
+      ? '<p class="tapa-kicker">' + escapeHtml(item.kicker) + "</p>"
+      : "";
+    var cred = item.credito
+      ? '<p class="tapa-credito">' + escapeHtml(item.credito) + "</p>"
+      : "";
+    var titulo = escapeHtml(item.titulo || "");
+    var bajada = escapeHtml(kind === "lead" ? item.bajada || "" : recortarTapa(item.bajada || "", 220));
+    if (kind === "lead") {
+      return (
+        '<article class="tapa-lead">' +
+        kicker +
+        "<h2><a href=\"" + escapeAttr(href) + "\">" + titulo + "</a></h2>" +
+        '<p class="tapa-bajada">' + bajada + "</p>" +
+        '<a class="tapa-foto" href="' + escapeAttr(href) + '"><img src="' + escapeAttr(img) + '" alt="' + escapeAttr(alt) + '"></a>' +
+        cred +
+        "</article>"
+      );
+    }
+    if (kind === "sec") {
+      return (
+        '<article class="tapa-sec">' +
+        kicker +
+        "<h3><a href=\"" + escapeAttr(href) + "\">" + titulo + "</a></h3>" +
+        "<p>" + bajada + "</p>" +
+        "</article>"
+      );
+    }
+    return (
+      '<article class="tapa-abajo-item">' +
+      '<div class="tapa-abajo-texto">' +
+      kicker +
+      "<h3><a href=\"" + escapeAttr(href) + "\">" + titulo + "</a></h3>" +
+      "<p>" + bajada + "</p>" +
+      "</div>" +
+      '<a class="tapa-foto" href="' + escapeAttr(href) + '"><img src="' + escapeAttr(img) + '" alt="' + escapeAttr(alt) + '"></a>' +
+      "</article>"
+    );
+  }
+
+  function fechaEdicion(iso) {
+    if (!iso) return "";
+    var p = iso.split("-");
+    if (p.length < 3) return iso;
+    var d = new Date(Date.UTC(Number(p[0]), Number(p[1]) - 1, Number(p[2]), 12, 0, 0));
+    return fechaLarga(d);
+  }
+
+  function renderTapa(data) {
+    if (!data) return;
+    var grid = document.getElementById("tapa-grid");
+    if (grid && data.lead) {
+      var secs = (data.secundarias || []).map(function (it) { return htmlStory(it, "sec"); }).join("");
+      grid.innerHTML = htmlStory(data.lead, "lead") + '<div class="tapa-side">' + secs + "</div>";
+    }
+    var abajo = document.getElementById("tapa-abajo");
+    if (abajo && data.abajo) {
+      abajo.innerHTML = (data.abajo || []).map(function (it) { return htmlStory(it, "abajo"); }).join("");
+    }
+    var hoy = document.getElementById("hoy-grid");
+    if (hoy && data.notas_hoy) {
+      hoy.innerHTML = (data.notas_hoy || []).map(function (it) {
+        return (
+          '<article class="hoy-card"><a href="' + escapeAttr(it.href || "#") + '">' +
+          '<img src="' + escapeAttr(it.imagen || "") + '" alt="' + escapeAttr(it.alt || "") + '">' +
+          (it.kicker ? '<p class="tapa-kicker">' + escapeHtml(it.kicker) + "</p>" : "") +
+          "<h3>" + escapeHtml(it.titulo || "") + "</h3></a></article>"
+        );
+      }).join("");
+    }
+    var ed = document.getElementById("hoy-edicion");
+    if (ed && data.edicion) {
+      ed.textContent = "Edición del " + fechaEdicion(data.edicion) + ".";
+    }
+  }
+
+  function cargarTapa() {
+    var base = basePath();
+    return fetch(base + "data/tapa.json", { cache: "no-store" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(renderTapa)
+      .catch(function () {});
+  }
+
   aplicarFecha();
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", aplicarFecha);
   }
   cargarIndicadores();
+  cargarTapa();
 })();
