@@ -114,7 +114,6 @@ def html_story(item: dict, kind: str) -> str:
           <h3><a href="{href}">{titulo}</a></h3>
           <p>{bajada}</p>
         </article>'''
-    # abajo
     return f'''      <article class="tapa-abajo-item">
         <div class="tapa-abajo-texto">
           {kicker}
@@ -129,22 +128,28 @@ def html_tapa(data: dict, fecha_visible: str) -> str:
     secs = "\n".join(html_story(s, "sec") for s in data["secundarias"])
     abajo = "\n".join(html_story(s, "abajo") for s in data["abajo"])
     return f'''{MARK_START}
-  <section class="tapa" id="portada" aria-label="Tapa del día">
-    <div class="wrap">
-      <p class="tapa-sello">Tapa del día</p>
+    <div class="tapa" id="portada" aria-label="Tapa del día">
       <div class="tapa-bylines">
         <div class="tapa-byline">
-          <span class="tapa-avatar" aria-hidden="true">GM</span>
-          <span><strong>Guillermo Monzón</strong> · Redactor y Propietario</span>
+          <span class="tapa-foto-firma"><img src="img/firma-guillermo.jpg" alt="Guillermo Monzón" title="Foto: Guillermo Monzón / InfoDataGGM" width="80" height="80"></span>
+          <span class="tapa-byline-txt"><strong>Guillermo Monzón</strong><span class="tapa-rol">Redactor y Propietario</span></span>
         </div>
-        <!-- Segunda firma: completar solo cuando haya una persona confirmada, con foto de la biblioteca y su crédito. No inventar nombres. -->
+        <span class="tapa-byline-div" aria-hidden="true"></span>
+        <div class="tapa-byline">
+          <span class="tapa-foto-firma"><img src="img/firma-yuliana.jpg" alt="Yuliana Prieto" title="Foto: archivo InfoDataGGM" width="80" height="80"></span>
+          <span class="tapa-byline-txt"><strong>Yuliana Prieto</strong><span class="tapa-rol">Redactora</span></span>
+        </div>
       </div>
       <div class="tapa-masthead">
-        <a class="wordmark tapa-wordmark" href="#portada">InfoData<span class="bar" aria-hidden="true"></span><span class="ggm">GGM</span></a>
-        <p class="tapa-lema">
-          <span class="tapa-chart" aria-hidden="true"></span>
-          Diario informativo digital
-        </p>
+        <a class="tapa-nombre" href="#portada">
+          <span>InfoDataGGM</span>
+          <svg class="tapa-bars" viewBox="0 0 28 22" width="28" height="22" aria-hidden="true">
+            <rect x="0" y="10" width="6" height="12" fill="currentColor"/>
+            <rect x="11" y="0" width="6" height="22" fill="currentColor"/>
+            <rect x="22" y="5" width="6" height="17" fill="currentColor"/>
+          </svg>
+        </a>
+        <p class="tapa-lema"><span class="tapa-lema-line"></span> Diario informativo digital <span class="tapa-lema-line"></span></p>
       </div>
       <div class="tapa-dateline">
         <time class="fecha-auto" id="fecha-tapa" data-formato="larga" datetime="{e(data["edicion"])}">{e(fecha_visible)}</time>
@@ -163,35 +168,34 @@ def html_tapa(data: dict, fecha_visible: str) -> str:
 {abajo}
       </div>
     </div>
-  </section>
 {MARK_END}'''
 
 
 def html_hoy(data: dict) -> str:
     cards = []
     for item in data["notas_hoy"]:
+        bajada = e(recortar(item.get("bajada") or "", 180))
         cards.append(
-            f'''        <article class="hoy-card">
-          <a href="{e(item["href"])}">
-            <img src="{e(item["imagen"])}" alt="{e(item["alt"])}">
+            f'''        <article class="lista-nota">
+          <a class="lista-nota-foto" href="{e(item["href"])}"><img src="{e(item["imagen"])}" alt="{e(item["alt"])}"></a>
+          <div class="lista-nota-copy">
             <p class="tapa-kicker">{e(item["kicker"])}</p>
-            <h3>{e(item["titulo"])}</h3>
-          </a>
+            <h3><a href="{e(item["href"])}">{e(item["titulo"])}</a></h3>
+            <p>{bajada}</p>
+            <a class="lista-leer" href="{e(item["href"])}">Leer nota</a>
+          </div>
         </article>'''
         )
     return f'''{HOY_START}
-  <section class="notas-hoy" id="notas-hoy" aria-label="Las notas de hoy">
-    <div class="wrap">
-      <header class="hoy-head">
-        <h2>Las notas de hoy</h2>
-        <p id="hoy-edicion">Edición del {e(fecha_fallback(data["edicion"]))}.</p>
-      </header>
-      <div class="hoy-grid" id="hoy-grid">
+    <aside class="tapa-lista" id="notas-hoy" aria-label="Las notas de hoy">
+      <h2>Las notas de hoy</h2>
+      <p class="lista-edicion" id="hoy-edicion">Edición del {e(fecha_fallback(data["edicion"]))}.</p>
+      <div id="hoy-grid">
 {chr(10).join(cards)}
       </div>
-    </div>
-  </section>
+    </aside>
 {HOY_END}'''
+
 
 
 def fecha_fallback(edicion: str) -> str:

@@ -376,11 +376,16 @@
     var hoy = document.getElementById("hoy-grid");
     if (hoy && data.notas_hoy) {
       hoy.innerHTML = (data.notas_hoy || []).map(function (it) {
+        var href = escapeAttr(it.href || "#");
         return (
-          '<article class="hoy-card"><a href="' + escapeAttr(it.href || "#") + '">' +
-          '<img src="' + escapeAttr(it.imagen || "") + '" alt="' + escapeAttr(it.alt || "") + '">' +
+          '<article class="lista-nota">' +
+          '<a class="lista-nota-foto" href="' + href + '"><img src="' + escapeAttr(it.imagen || "") + '" alt="' + escapeAttr(it.alt || "") + '"></a>' +
+          '<div class="lista-nota-copy">' +
           (it.kicker ? '<p class="tapa-kicker">' + escapeHtml(it.kicker) + "</p>" : "") +
-          "<h3>" + escapeHtml(it.titulo || "") + "</h3></a></article>"
+          "<h3><a href=\"" + href + "\">" + escapeHtml(it.titulo || "") + "</a></h3>" +
+          "<p>" + escapeHtml(recortarTapa(it.bajada || "", 180)) + "</p>" +
+          '<a class="lista-leer" href="' + href + '">Leer nota</a>' +
+          "</div></article>"
         );
       }).join("");
     }

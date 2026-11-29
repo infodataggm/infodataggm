@@ -1313,239 +1313,297 @@
     .dato-copy h3 a { color: inherit; text-decoration: none; }
     .dato-copy h3 a:hover { color: #00b89c; }
   
+
     /* ——— Tapa del día ——— */
-    .tapa {
-      background: #fff;
-      border-top: 4px solid var(--navy);
-      border-bottom: 1px solid var(--navy);
-      padding: 16px 0 26px;
+    :root { --tapa-acento: #007e6b; }
+    .edicion-dia {
+      background: var(--paper);
+      padding: 18px 0 8px;
     }
-    .tapa-sello {
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      color: var(--mint-d);
-      margin-bottom: 10px;
+    .edicion-dia-inner {
+      width: min(var(--max), calc(100% - 32px));
+      margin-inline: auto;
+      display: grid;
+      grid-template-columns: minmax(0, 740px) minmax(260px, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    .tapa {
+      background: #fffaf3;
+      color: var(--navy);
+      padding: 12px 16px 16px;
+      box-shadow: 0 14px 36px rgba(6, 24, 39, .14), 0 0 0 1px rgba(6, 24, 39, .08);
     }
     .tapa-bylines {
       display: flex;
-      flex-wrap: wrap;
-      gap: 16px 28px;
       align-items: center;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--line);
+      justify-content: space-between;
+      gap: 12px;
+      padding: 2px 0 10px;
     }
     .tapa-byline {
       display: flex;
       align-items: center;
       gap: 10px;
-      font-size: 13px;
-      color: var(--body);
+      min-width: 0;
+      flex: 1;
     }
-    .tapa-byline strong { color: var(--navy); font-weight: 800; }
-    .tapa-avatar {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: var(--navy);
-      color: var(--mint-bright);
-      font-size: 11px;
+    .tapa-byline:last-child { justify-content: flex-end; text-align: left; }
+    .tapa-foto-firma {
+      display: block;
+      flex: none;
+      width: 72px;
+      height: 72px;
+      background: #e6e6e6;
+      padding: 3px;
+      box-sizing: border-box;
+    }
+    .tapa-foto-firma img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .tapa-byline-txt {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      min-width: 0;
+    }
+    .tapa-byline-txt strong {
+      font-family: var(--serif);
+      font-size: 15px;
       font-weight: 800;
-      letter-spacing: .04em;
+      color: #1a1a1a;
+      line-height: 1.2;
+    }
+    .tapa-rol {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--tapa-acento);
+      line-height: 1.25;
+    }
+    .tapa-byline-div {
+      flex: none;
+      width: 1px;
+      align-self: stretch;
+      background: #c8c8c8;
+      margin: 4px 6px;
+    }
+    .tapa-masthead {
+      background: var(--tapa-acento);
+      color: #fff;
+      text-align: center;
+      margin: 0 -16px;
+      padding: 16px 16px 14px;
+    }
+    .tapa-nombre {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      border: 2px solid var(--mint);
-      flex: none;
+      gap: 12px;
+      color: #fff;
+      font-family: var(--serif);
+      font-weight: 900;
+      font-size: clamp(2.2rem, 5.6vw, 3.35rem);
+      line-height: 1;
+      letter-spacing: -0.03em;
     }
-    .tapa-masthead { text-align: center; padding: 18px 0 10px; }
-    .tapa-wordmark {
-      font-size: clamp(2.5rem, 7.2vw, 4.35rem);
-      letter-spacing: -0.06em;
-      display: flex;
-      justify-content: center;
-      margin-inline: auto;
-    }
-    .tapa-wordmark .bar { width: 6px; height: 0.64em; }
+    .tapa-nombre:hover { color: #fff; }
+    .tapa-bars { flex: none; color: #fff; }
     .tapa-lema {
-      margin: 10px auto 0;
+      margin-top: 8px;
       display: flex;
-      justify-content: center;
       align-items: center;
-      gap: 8px;
-      font-size: 12.5px;
-      letter-spacing: .18em;
+      justify-content: center;
+      gap: 10px;
+      font-size: 11.5px;
+      letter-spacing: .16em;
       text-transform: uppercase;
-      color: #607383;
+      color: #fff;
       font-weight: 600;
     }
-    .tapa-chart {
-      display: inline-block;
-      width: 16px;
-      height: 12px;
-      background:
-        linear-gradient(var(--mint), var(--mint)) 0 4px / 4px 8px no-repeat,
-        linear-gradient(var(--navy), var(--navy)) 6px 0 / 4px 12px no-repeat,
-        linear-gradient(var(--mint-d), var(--mint-d)) 12px 2px / 4px 10px no-repeat;
+    .tapa-lema-line {
+      display: block;
+      height: 1px;
+      width: 52px;
+      background: #fff;
+      opacity: .85;
+      flex: none;
     }
     .tapa-dateline {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      border-top: 1px solid var(--navy);
-      border-bottom: 1px solid var(--navy);
-      padding: 7px 0;
-      font-size: 13px;
+      border-top: 1px solid #222;
+      border-bottom: 1px solid #222;
+      margin-top: 0;
+      padding: 6px 0;
+      font-size: 12.5px;
       font-weight: 600;
-      color: var(--navy);
-      letter-spacing: .03em;
+      color: #111;
+      letter-spacing: .02em;
     }
     .tapa-soporte {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      color: var(--navy-mid);
+      gap: 7px;
+      color: #111;
       font-weight: 700;
-      letter-spacing: .02em;
     }
-    .tapa-soporte a:hover { color: var(--mint-d); }
-    .tapa-ico { flex: none; color: var(--navy); }
+    .tapa-soporte a:hover { color: var(--tapa-acento); }
+    .tapa-ico { flex: none; }
     .tapa-kicker {
       font-family: var(--sans);
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 800;
       letter-spacing: .12em;
       text-transform: uppercase;
-      color: var(--mint-d);
-      margin-bottom: 6px;
+      color: var(--tapa-acento);
+      margin-bottom: 5px;
     }
     .tapa-grid {
       display: grid;
-      grid-template-columns: 1.3fr 0.85fr;
-      gap: 8px 32px;
-      margin-top: 18px;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 8px 20px;
+      margin-top: 14px;
       align-items: start;
     }
     .tapa-lead h2 {
       font-family: var(--serif);
-      font-size: clamp(1.7rem, 3.1vw, 2.55rem);
+      font-size: clamp(1.45rem, 2.5vw, 2.05rem);
       font-weight: 900;
       line-height: 1.12;
       letter-spacing: -0.025em;
-      color: var(--navy);
+      color: #111;
     }
-    .tapa-lead h2 a:hover { color: var(--mint-d); }
+    .tapa-lead h2 a:hover { color: var(--tapa-acento); }
     .tapa-bajada, .tapa-sec p, .tapa-abajo-texto p {
-      margin-top: 10px;
-      font-size: 16.5px;
-      line-height: 1.45;
-      color: var(--body);
+      margin-top: 8px;
+      font-size: 14.5px;
+      line-height: 1.4;
+      color: #222;
     }
-    .tapa-foto { display: block; margin-top: 14px; }
+    .tapa-foto { display: block; margin-top: 10px; }
     .tapa-foto img {
       width: 100%;
       height: auto;
       aspect-ratio: 16 / 10;
       object-fit: cover;
-      background: var(--ph);
+      background: #e6e6e6;
     }
     .tapa-credito {
-      font-size: 11.5px;
-      color: var(--muted);
-      margin-top: 6px;
-      line-height: 1.35;
+      font-size: 10.5px;
+      color: #666;
+      margin-top: 5px;
+      line-height: 1.3;
     }
     .tapa-side {
-      border-left: 3px solid var(--mint);
-      padding-left: 22px;
+      border-left: 1px solid var(--tapa-acento);
+      padding-left: 16px;
     }
     .tapa-sec + .tapa-sec {
-      border-top: 1px solid var(--navy);
-      margin-top: 18px;
-      padding-top: 16px;
+      border-top: 1px solid var(--tapa-acento);
+      margin-top: 14px;
+      padding-top: 12px;
     }
     .tapa-sec h3, .tapa-abajo-texto h3 {
       font-family: var(--serif);
-      font-size: 1.28rem;
+      font-size: 1.12rem;
       font-weight: 800;
       line-height: 1.2;
       letter-spacing: -0.02em;
-      color: var(--navy);
+      color: #111;
     }
-    .tapa-sec h3 a:hover, .tapa-abajo-texto h3 a:hover { color: var(--mint-d); }
-    .tapa-abajo {
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-      margin-top: 8px;
-    }
+    .tapa-sec h3 a:hover, .tapa-abajo-texto h3 a:hover { color: var(--tapa-acento); }
+    .tapa-abajo { display: flex; flex-direction: column; gap: 0; margin-top: 4px; }
     .tapa-abajo-item {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 22px;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 16px;
       align-items: center;
-      border-top: 2px solid var(--navy);
-      margin-top: 20px;
-      padding-top: 18px;
+      border-top: 2px solid var(--tapa-acento);
+      margin-top: 14px;
+      padding-top: 12px;
     }
     .tapa-abajo-item .tapa-foto { margin-top: 0; }
     .tapa-abajo-item .tapa-foto img { aspect-ratio: 16 / 9; }
 
-    .notas-hoy {
-      padding: 28px 0 10px;
-      background: var(--paper);
+    .tapa-lista {
+      background: #fff;
+      padding: 14px 16px 16px;
+      border: 1px solid var(--line);
     }
-    .hoy-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      margin-bottom: 16px;
-      border-bottom: 2px solid var(--navy);
-      padding-bottom: 8px;
-    }
-    .hoy-head h2 {
+    .tapa-lista h2 {
       font-family: var(--serif);
-      font-size: 1.45rem;
+      font-size: 1.25rem;
       font-weight: 800;
       color: var(--navy);
+      margin-bottom: 2px;
     }
-    .hoy-head p { font-size: 13px; color: var(--muted); }
-    .hoy-grid {
+    .lista-edicion {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--tapa-acento);
+    }
+    .lista-nota {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 18px 16px;
+      grid-template-columns: 88px 1fr;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
     }
-    .hoy-card img {
+    .lista-nota:last-child { border-bottom: 0; padding-bottom: 0; }
+    .lista-nota-foto img {
       width: 100%;
-      aspect-ratio: 16 / 10;
+      aspect-ratio: 1 / 1;
       object-fit: cover;
-      background: var(--ph);
-      margin-bottom: 8px;
+      background: #e6e6e6;
     }
-    .hoy-card h3 {
+    .lista-nota-copy h3 {
       font-family: var(--serif);
-      font-size: 1.02rem;
+      font-size: 1rem;
       font-weight: 800;
       line-height: 1.25;
       color: var(--navy);
     }
-    .hoy-card a:hover h3 { color: var(--mint-d); }
+    .lista-nota-copy h3 a:hover { color: var(--tapa-acento); }
+    .lista-nota-copy p {
+      font-size: 13px;
+      line-height: 1.35;
+      color: var(--body);
+      margin-top: 4px;
+    }
+    .lista-leer {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--tapa-acento);
+      letter-spacing: .02em;
+    }
+    .lista-leer:hover { text-decoration: underline; }
 
     @media (max-width: 980px) {
-      .tapa-grid { grid-template-columns: 1fr; gap: 22px; }
-      .tapa-side { border-left: 0; padding-left: 0; border-top: 2px solid var(--navy); padding-top: 16px; }
-      .tapa-abajo-item { grid-template-columns: 1fr; gap: 12px; }
-      .hoy-grid { grid-template-columns: repeat(2, 1fr); }
+      .edicion-dia-inner { grid-template-columns: 1fr; gap: 18px; }
+      .tapa { max-width: 740px; margin-inline: auto; }
+      .tapa-grid { grid-template-columns: 1fr; gap: 16px; }
+      .tapa-side { border-left: 0; padding-left: 0; border-top: 2px solid var(--tapa-acento); padding-top: 14px; }
+      .tapa-abajo-item { grid-template-columns: 1fr; gap: 10px; }
     }
     @media (max-width: 640px) {
-      .tapa-dateline { flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 0; }
-      .tapa-lead h2 { font-size: 1.55rem; }
-      .tapa-sec h3, .tapa-abajo-texto h3 { font-size: 1.15rem; }
-      .hoy-grid { grid-template-columns: 1fr; }
-      .hoy-head { flex-direction: column; align-items: flex-start; }
+      .tapa-bylines { flex-direction: column; align-items: stretch; }
+      .tapa-byline, .tapa-byline:last-child { justify-content: flex-start; }
+      .tapa-byline-div { width: auto; height: 1px; margin: 4px 0; }
+      .tapa-dateline { flex-direction: column; align-items: flex-start; gap: 4px; }
+      .tapa-nombre { font-size: 2.05rem; gap: 8px; }
+      .tapa-lema-line { width: 28px; }
+      .tapa-lead h2 { font-size: 1.4rem; }
+      .tapa-foto-firma { width: 64px; height: 64px; }
     }
 
   </style>
@@ -1578,23 +1636,31 @@
     </div>
   </div>
 
-  <!-- tapa:start -->
-  <section class="tapa" id="portada" aria-label="Tapa del día">
-    <div class="wrap">
-      <p class="tapa-sello">Tapa del día</p>
+    <section class="edicion-dia" aria-label="Edición del día">
+    <div class="edicion-dia-inner">
+<!-- tapa:start -->
+    <div class="tapa" id="portada" aria-label="Tapa del día">
       <div class="tapa-bylines">
         <div class="tapa-byline">
-          <span class="tapa-avatar" aria-hidden="true">GM</span>
-          <span><strong>Guillermo Monzón</strong> · Redactor y Propietario</span>
+          <span class="tapa-foto-firma"><img src="img/firma-guillermo.jpg" alt="Guillermo Monzón" title="Foto: Guillermo Monzón / InfoDataGGM" width="80" height="80"></span>
+          <span class="tapa-byline-txt"><strong>Guillermo Monzón</strong><span class="tapa-rol">Redactor y Propietario</span></span>
         </div>
-        <!-- Segunda firma: completar solo cuando haya una persona confirmada, con foto de la biblioteca y su crédito. No inventar nombres. -->
+        <span class="tapa-byline-div" aria-hidden="true"></span>
+        <div class="tapa-byline">
+          <span class="tapa-foto-firma"><img src="img/firma-yuliana.jpg" alt="Yuliana Prieto" title="Foto: archivo InfoDataGGM" width="80" height="80"></span>
+          <span class="tapa-byline-txt"><strong>Yuliana Prieto</strong><span class="tapa-rol">Redactora</span></span>
+        </div>
       </div>
       <div class="tapa-masthead">
-        <a class="wordmark tapa-wordmark" href="#portada">InfoData<span class="bar" aria-hidden="true"></span><span class="ggm">GGM</span></a>
-        <p class="tapa-lema">
-          <span class="tapa-chart" aria-hidden="true"></span>
-          Diario informativo digital
-        </p>
+        <a class="tapa-nombre" href="#portada">
+          <span>InfoDataGGM</span>
+          <svg class="tapa-bars" viewBox="0 0 28 22" width="28" height="22" aria-hidden="true">
+            <rect x="0" y="10" width="6" height="12" fill="currentColor"/>
+            <rect x="11" y="0" width="6" height="22" fill="currentColor"/>
+            <rect x="22" y="5" width="6" height="17" fill="currentColor"/>
+          </svg>
+        </a>
+        <p class="tapa-lema"><span class="tapa-lema-line"></span> Diario informativo digital <span class="tapa-lema-line"></span></p>
       </div>
       <div class="tapa-dateline">
         <time class="fecha-auto" id="fecha-tapa" data-formato="larga" datetime="2026-11-28">Sábado 28 de noviembre de 2026</time>
@@ -1643,8 +1709,62 @@
       </article>
       </div>
     </div>
-  </section>
 <!-- tapa:end -->
+<!-- notas-hoy:start -->
+    <aside class="tapa-lista" id="notas-hoy" aria-label="Las notas de hoy">
+      <h2>Las notas de hoy</h2>
+      <p class="lista-edicion" id="hoy-edicion">Edición del Sábado 28 de noviembre de 2026.</p>
+      <div id="hoy-grid">
+        <article class="lista-nota">
+          <a class="lista-nota-foto" href="notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html"><img src="img/malvinas-monumento.jpg" alt="Imagen de archivo del Monumento a los caídos en Malvinas, en Buenos Aires"></a>
+          <div class="lista-nota-copy">
+            <p class="tapa-kicker">Malvinas · TIDM</p>
+            <h3><a href="notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html">El Tribunal del Mar rechazó, por 18 votos a 3, las medidas provisionales pedidas por la Argentina para frenar Sea Lion en Malvinas</a></h3>
+            <p>El TIDM, con sede en Hamburgo, consideró que las normas invocadas no ofrecen, a primera vista, una base de jurisdicción para el tribunal arbitral de la Convención del Mar. El fallo…</p>
+            <a class="lista-leer" href="notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html">Leer nota</a>
+          </div>
+        </article>
+        <article class="lista-nota">
+          <a class="lista-nota-foto" href="notas/emae-septiembre-2026-indec.html"><img src="img/emae-septiembre-2026-indec.jpg" alt="Incidencia de cada sector en la variación interanual del EMAE de septiembre de 2026, en puntos porcentuales"></a>
+          <div class="lista-nota-copy">
+            <p class="tapa-kicker">Actividad económica</p>
+            <h3><a href="notas/emae-septiembre-2026-indec.html">La actividad económica cayó 1,2% interanual en septiembre y subió 1,1% respecto de agosto</a></h3>
+            <p>El Instituto Nacional de Estadística y Censos (INDEC) publicó el martes 24 de noviembre la estimación preliminar del estimador mensual de actividad económica (EMAE). Cinco sectores…</p>
+            <a class="lista-leer" href="notas/emae-septiembre-2026-indec.html">Leer nota</a>
+          </div>
+        </article>
+        <article class="lista-nota">
+          <a class="lista-nota-foto" href="notas/extraordinarias-diciembre-presupuesto-paso.html"><img src="img/congreso.jpg" alt="Palacio del Congreso de la Nación, en Buenos Aires"></a>
+          <div class="lista-nota-copy">
+            <p class="tapa-kicker">Congreso</p>
+            <h3><a href="notas/extraordinarias-diciembre-presupuesto-paso.html">El Gobierno convocó a extraordinarias del 1 al 31 de diciembre para completar el Presupuesto 2027 y la suspensión de las PASO</a></h3>
+            <p>El Decreto 1433/2026 habilita once temas, según la cobertura periodística. El jueves, Diputados dio media sanción al Presupuesto, con 137 votos a favor, 111 en contra y 3…</p>
+            <a class="lista-leer" href="notas/extraordinarias-diciembre-presupuesto-paso.html">Leer nota</a>
+          </div>
+        </article>
+        <article class="lista-nota">
+          <a class="lista-nota-foto" href="notas/mercados-cierre-semanal-27-noviembre.html"><img src="img/bolsa-comercio-buenos-aires.jpg" alt="La sede de la Bolsa de Comercio de Buenos Aires, sobre la avenida Leandro N. Alem"></a>
+          <div class="lista-nota-copy">
+            <p class="tapa-kicker">Mercados</p>
+            <h3><a href="notas/mercados-cierre-semanal-27-noviembre.html">El riesgo país cerró la semana en 960 puntos y el BCRA retomó la compra de dólares</a></h3>
+            <p>En la rueda del viernes 27 de noviembre, el indicador de JP Morgan perforó otra vez los 1.000 puntos básicos y terminó en 960, según BAE Negocios y la agencia EFE. El dólar…</p>
+            <a class="lista-leer" href="notas/mercados-cierre-semanal-27-noviembre.html">Leer nota</a>
+          </div>
+        </article>
+        <article class="lista-nota">
+          <a class="lista-nota-foto" href="notas/supermercados-septiembre-2026-indec.html"><img src="img/supermercado.jpg" alt="Fachada de un supermercado en la Argentina"></a>
+          <div class="lista-nota-copy">
+            <p class="tapa-kicker">Comercio · Consumo</p>
+            <h3><a href="notas/supermercados-septiembre-2026-indec.html">Las ventas de supermercados cayeron 3% interanual en septiembre y acumularon nueve meses en baja</a></h3>
+            <p>El Instituto Nacional de Estadística y Censos (INDEC) informó que, a precios constantes, las operaciones del canal retrocedieron 3,0% frente a septiembre de 2025 y 2,9% en el…</p>
+            <a class="lista-leer" href="notas/supermercados-septiembre-2026-indec.html">Leer nota</a>
+          </div>
+        </article>
+      </div>
+    </aside>
+<!-- notas-hoy:end -->
+    </div>
+  </section>
 
   <nav class="nav" aria-label="Secciones">
     <div class="wrap">
@@ -1672,53 +1792,7 @@
     </a>
   </aside>
 
-  <!-- notas-hoy:start -->
-  <section class="notas-hoy" id="notas-hoy" aria-label="Las notas de hoy">
-    <div class="wrap">
-      <header class="hoy-head">
-        <h2>Las notas de hoy</h2>
-        <p id="hoy-edicion">Edición del Sábado 28 de noviembre de 2026.</p>
-      </header>
-      <div class="hoy-grid" id="hoy-grid">
-        <article class="hoy-card">
-          <a href="notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html">
-            <img src="img/malvinas-monumento.jpg" alt="Imagen de archivo del Monumento a los caídos en Malvinas, en Buenos Aires">
-            <p class="tapa-kicker">Malvinas · TIDM</p>
-            <h3>El Tribunal del Mar rechazó, por 18 votos a 3, las medidas provisionales pedidas por la Argentina para frenar Sea Lion en Malvinas</h3>
-          </a>
-        </article>
-        <article class="hoy-card">
-          <a href="notas/emae-septiembre-2026-indec.html">
-            <img src="img/emae-septiembre-2026-indec.jpg" alt="Incidencia de cada sector en la variación interanual del EMAE de septiembre de 2026, en puntos porcentuales">
-            <p class="tapa-kicker">Actividad económica</p>
-            <h3>La actividad económica cayó 1,2% interanual en septiembre y subió 1,1% respecto de agosto</h3>
-          </a>
-        </article>
-        <article class="hoy-card">
-          <a href="notas/extraordinarias-diciembre-presupuesto-paso.html">
-            <img src="img/congreso.jpg" alt="Palacio del Congreso de la Nación, en Buenos Aires">
-            <p class="tapa-kicker">Congreso</p>
-            <h3>El Gobierno convocó a extraordinarias del 1 al 31 de diciembre para completar el Presupuesto 2027 y la suspensión de las PASO</h3>
-          </a>
-        </article>
-        <article class="hoy-card">
-          <a href="notas/mercados-cierre-semanal-27-noviembre.html">
-            <img src="img/bolsa-comercio-buenos-aires.jpg" alt="La sede de la Bolsa de Comercio de Buenos Aires, sobre la avenida Leandro N. Alem">
-            <p class="tapa-kicker">Mercados</p>
-            <h3>El riesgo país cerró la semana en 960 puntos y el BCRA retomó la compra de dólares</h3>
-          </a>
-        </article>
-        <article class="hoy-card">
-          <a href="notas/supermercados-septiembre-2026-indec.html">
-            <img src="img/supermercado.jpg" alt="Fachada de un supermercado en la Argentina">
-            <p class="tapa-kicker">Comercio · Consumo</p>
-            <h3>Las ventas de supermercados cayeron 3% interanual en septiembre y acumularon nueve meses en baja</h3>
-          </a>
-        </article>
-      </div>
-    </div>
-  </section>
-<!-- notas-hoy:end -->
+  
 
   <section class="temas" id="temas" aria-label="Temas del día">
     <div class="wrap">
