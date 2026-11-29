@@ -252,6 +252,12 @@ def cmd_run(dry_run: bool) -> int:
     if dry_run or not publicar_habilitado():
         motivo = "--dry-run" if dry_run else "PUBLICAR=0 (no se publica hasta habilitarlo)"
         _log(f"Dry run ({motivo}). No se envió nada a X.")
+        needed = ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET")
+        if all(os.environ.get(k) for k in needed):
+            me = verificar_usuario()
+            _log(f"Auth OK: @{me.get('username')} (id {me.get('id')})")
+        else:
+            _log("Auth omitida: faltan las claves de X en el entorno.")
         return 0
 
     if not en_ventana(now):
