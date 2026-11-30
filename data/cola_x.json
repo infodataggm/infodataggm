@@ -1,5 +1,5 @@
 {
-  "last_posted_at": "2026-11-30T09:00:37-03:00",
+  "last_posted_at": "2026-11-30T09:20:42-03:00",
   "items": [
     {
       "slug": "vencimiento-enero-caputo-fuentes-bcra",
@@ -134,9 +134,9 @@
     {
       "slug": "espana-elecciones-pp-vox-mayoria-absoluta",
       "text": "España: el PP ganó las elecciones con 132 escaños y suma mayoría absoluta con Vox (186 de 350); el PSOE de Pedro Sánchez quedó segundo con 116, según el escrutinio informado por EFE.\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/espana-elecciones-pp-vox-mayoria-absoluta.html",
-      "status": "pending",
-      "posted_id": null,
-      "posted_at": null
+      "status": "posted",
+      "posted_id": "2127377282704798023",
+      "posted_at": "2026-11-30T09:20:42-03:00"
     },
     {
       "slug": "inflacion-noviembre-consultoras-1-8-dolar",
