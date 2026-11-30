@@ -109,6 +109,15 @@
       "posted_at": "2026-11-29T18:00:38-03:00"
     },
     {
+      "slug": "tapa-2026-11-30",
+      "text": "La tapa de hoy de InfoDataGGM 📰 lunes 30 de noviembre de 2026\n\nhttps://infodataggm.ar",
+      "status": "pending",
+      "posted_id": null,
+      "posted_at": null,
+      "image": "data/tapa_hoy.png",
+      "tipo": "tapa"
+    },
+    {
       "slug": "combustibles-postergacion-impuestos-enero-2027",
       "text": "El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil: por el Decreto 1434/2026, el aumento acumulado regirá recién desde el 1 de enero de 2027.\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/combustibles-postergacion-impuestos-enero-2027.html",
       "status": "pending",
