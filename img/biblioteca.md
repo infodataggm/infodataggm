@@ -76,6 +76,9 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 | `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
+| `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html` |
+| `motoniveladora-vial.jpg` | provincias, vialidad, maquinaria vial, caminos, rutas, obra pública | Tano4595 / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/entre-rios-vialidad-reparar-o-comprar-maquinas.html` |
+| `congreso-diputados-madrid.jpg` | mundo, españa, madrid, congreso, elecciones, política internacional | AMPERIO / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/espana-elecciones-pp-vox-mayoria-absoluta.html` |
 
 ## Detalle por archivo
 
@@ -110,6 +113,7 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/boca-campeon-sudamericana.html` — Boca Juniors se consagró campeón de la Copa Sudamericana
+  - `notas/clausura-semifinales-boca-rosario-central-river-independiente.html` — Torneo Clausura: Boca y Rosario Central completaron las semifinales
 
 ### `monumental.jpg`
 
@@ -321,6 +325,7 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
   - `portada (index.html)`
   - `notas/came-ventas-minoristas.html` — CAME midió una caída real de 1,6% interanual en las ventas minoristas pyme de octubre
   - `notas/supermercados-septiembre-2026-indec.html` — Las ventas de supermercados cayeron 3% interanual en septiembre y acumularon nueve meses en baja
+  - `notas/inflacion-noviembre-consultoras-1-8-dolar.html` — Inflación de noviembre: las consultoras proyectan entre 1,8% y 2%
 
 ### `tenis-bjk.jpg`
 
@@ -704,3 +709,36 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/taiwan-referendum-energia-nuclear.html` — Taiwán aprobó en un referéndum volver a la energía nuclear, con el 62% de los votos válidos
+
+### `surtidor-combustible-chaco.jpg`
+
+- **Etiquetas:** economía, combustibles, nafta, gasoil, estación de servicio, impuestos
+- **Autor:** Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Moderno surtidor de combustible en la Estación Axion Energy de Puerto Tirol (Provincia del Chaco, Argentina).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Moderno_surtidor_de_combustible_en_la_Estaci%C3%B3n_Axion_Energy_de_Puerto_Tirol_(Provincia_del_Chaco,_Argentina).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/combustibles-postergacion-impuestos-enero-2027.html` — El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil
+
+### `motoniveladora-vial.jpg`
+
+- **Etiquetas:** provincias, vialidad, maquinaria vial, caminos, rutas, obra pública
+- **Autor:** Tano4595 / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Motoniveladora 01.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Motoniveladora_01.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/entre-rios-vialidad-reparar-o-comprar-maquinas.html` — Entre Ríos: ¿conviene reparar las máquinas viales paradas o financiar equipos nuevos?
+
+### `congreso-diputados-madrid.jpg`
+
+- **Etiquetas:** mundo, españa, madrid, congreso, elecciones, política internacional
+- **Autor:** AMPERIO / Wikimedia Commons (CC BY-SA 4.0), recortada
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Congreso de los Diputados, Madrid.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados,_Madrid.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/espana-elecciones-pp-vox-mayoria-absoluta.html` — España: el PP ganó las elecciones generales y suma mayoría absoluta con Vox

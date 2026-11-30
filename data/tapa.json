@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-11-29",
+  "edicion": "2026-11-30",
   "lead": {
-    "slug": "vencimiento-enero-caputo-fuentes-bcra",
-    "href": "notas/vencimiento-enero-caputo-fuentes-bcra.html",
-    "kicker": "Deuda · BCRA",
-    "titulo": "Caputo detalló cómo se cubrirá el vencimiento de USD 4.400 millones de enero: organismos, garantías, AySA y compras al BCRA",
-    "bajada": "El ministro de Economía enumeró desembolsos de organismos internacionales, créditos garantizados por la CAF y Fonplata, ingresos por la venta de AySA y una compra de USD 1.800 millones del Tesoro al Banco Central para pagar intereses, según informó Infobae.",
-    "imagen": "img/bcra-edificio-reconquista.jpg",
-    "alt": "Fachada del edificio del Banco Central de la República Argentina, en Buenos Aires",
-    "credito": "Imagen de archivo de la sede del Banco Central de la República Argentina, en Buenos Aires. (CASA ROSADA/Wikimedia Commons)"
+    "slug": "combustibles-postergacion-impuestos-enero-2027",
+    "href": "notas/combustibles-postergacion-impuestos-enero-2027.html",
+    "kicker": "Combustibles · Boletín Oficial",
+    "titulo": "El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil: el aumento acumulado pasa al 1 de enero de 2027",
+    "bajada": "El Decreto 1434/2026, publicado el domingo en el Boletín Oficial, difiere durante diciembre la actualización pendiente del impuesto a los combustibles líquidos y del impuesto al dióxido de carbono.",
+    "imagen": "img/surtidor-combustible-chaco.jpg",
+    "alt": "Surtidor de combustible en una estación de servicio sobre la Ruta Nacional 16, en Puerto Tirol, Chaco",
+    "credito": "Imagen de archivo de un surtidor en una estación de servicio de Puerto Tirol, Chaco. (Horacio Cambeiro/Wikimedia Commons)"
   },
   "secundarias": [
     {
-      "slug": "sellos-propuesta-nacion-provincias-cordoba",
-      "href": "notas/sellos-propuesta-nacion-provincias-cordoba.html",
-      "kicker": "Córdoba · Impuestos",
-      "titulo": "Sellos: la Nación ofreció compensar el 50% a las provincias que eliminen el impuesto y Córdoba pide una discusión tributaria integral",
-      "bajada": "La propuesta, presentada ante la Comisión Federal de Impuestos en San Juan, alcanza solo a las provincias adheridas al RIGI y al REOR. En Córdoba, Sellos recaudó $329.397 millones entre enero y septiembre, según La Voz.",
-      "imagen": "img/llaryora.jpg",
-      "alt": "Retrato oficial del gobernador de Córdoba, Martín Llaryora",
-      "credito": "Imagen de archivo del gobernador de Córdoba, Martín Llaryora. (GOBIERNO ARGENTINO/Wikimedia Commons)"
+      "slug": "entre-rios-vialidad-reparar-o-comprar-maquinas",
+      "href": "notas/entre-rios-vialidad-reparar-o-comprar-maquinas.html",
+      "kicker": "Entre Ríos · Vialidad",
+      "titulo": "Entre Ríos: ¿conviene reparar las máquinas viales paradas o financiar equipos nuevos? Lo que dicen los datos oficiales",
+      "bajada": "Vialidad recuperó 50 máquinas que estaban abandonadas y compró más de 60 equipos nuevos por más de $15.000 millones. Para los municipios, el BICE abrió una línea de leasing a tasa TAMAR + 6% y 48 meses. Qué se sabe y qué datos faltan.",
+      "imagen": "img/motoniveladora-vial.jpg",
+      "alt": "Motoniveladora trabajando en un camino de tierra",
+      "credito": "Imagen ilustrativa de una motoniveladora en tareas de mantenimiento vial. (Tano4595/Wikimedia Commons)"
     },
     {
-      "slug": "palmeiras-estudiantes-final-libertadores-2026",
-      "href": "notas/palmeiras-estudiantes-final-libertadores-2026.html",
-      "kicker": "Fútbol · Libertadores",
-      "titulo": "Estudiantes perdió 1-0 con Palmeiras en Montevideo y el equipo brasileño ganó su cuarta Copa Libertadores",
-      "bajada": "Ramón Sosa marcó el único gol a los 7 minutos del segundo tiempo en el Estadio Centenario. El arquero Carlos Miguel le negó el empate a Guido Carrillo y a Edwuin Cetré, según la Conmebol.",
-      "imagen": "img/estadio-centenario-montevideo.jpg",
-      "alt": "Vista del Estadio Centenario de Montevideo desde una de sus tribunas",
-      "credito": "Imagen de archivo del Estadio Centenario, en Montevideo, sede de la final. (Stefano Vigorelli/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "espana-elecciones-pp-vox-mayoria-absoluta",
+      "href": "notas/espana-elecciones-pp-vox-mayoria-absoluta.html",
+      "kicker": "España · Elecciones",
+      "titulo": "España: el PP ganó las elecciones generales y suma mayoría absoluta con Vox; termina la etapa de Pedro Sánchez",
+      "bajada": "Con el 99,5% escrutado, el Partido Popular obtuvo 132 escaños y, con los 2 de UPN-PP y los 52 de Vox, alcanza 186 diputados, diez por encima de la mayoría de 176. El PSOE quedó segundo con 116.",
+      "imagen": "img/congreso-diputados-madrid.jpg",
+      "alt": "Columnas y uno de los leones de la fachada del Congreso de los Diputados, en Madrid",
+      "credito": "Imagen de archivo de la fachada del Congreso de los Diputados, en Madrid. (AMPERIO/Wikimedia Commons)"
     }
   ],
   "abajo": [
     {
-      "slug": "privatizaciones-demoras-aysa-informe-senado",
-      "href": "notas/privatizaciones-demoras-aysa-informe-senado.html",
-      "kicker": "Privatizaciones",
-      "titulo": "El Gobierno informó al Senado demoras en las privatizaciones: AySA pasó su traspaso al 17 de diciembre",
-      "bajada": "En el informe de gestión de la Jefatura de Gabinete, el Ejecutivo confirmó que el proceso de Nucleoeléctrica no comenzó, que la licitación de Intercargo quedó desierta y que hubo nuevas postergaciones en Belgrano Cargas, según TN.",
-      "imagen": "img/senado.jpg",
-      "alt": "Recinto del Senado de la Nación Argentina",
-      "credito": "Imagen de archivo del recinto del Senado de la Nación. (Cacen Gymraeg/Wikimedia Commons)"
+      "slug": "inflacion-noviembre-consultoras-1-8-dolar",
+      "href": "notas/inflacion-noviembre-consultoras-1-8-dolar.html",
+      "kicker": "Precios · Consultoras",
+      "titulo": "Inflación de noviembre: las consultoras privadas proyectan entre 1,8% y 2%, por debajo del 2,2% de octubre",
+      "bajada": "Analytica y Eco Go estiman 1,8% e Invecq, 2%. El INDEC publicará el dato oficial el martes 15 de diciembre. El dólar arranca la semana estable: el oficial cerró a $1.625 en el Banco Nación.",
+      "imagen": "img/supermercado.jpg",
+      "alt": "Góndolas de un supermercado con productos de consumo masivo",
+      "credito": "Imagen de archivo de góndolas de un supermercado. (MewMeowth/Wikimedia Commons)"
     },
     {
-      "slug": "taiwan-referendum-energia-nuclear",
-      "href": "notas/taiwan-referendum-energia-nuclear.html",
-      "kicker": "Mundo · Energía",
-      "titulo": "Taiwán aprobó en un referéndum volver a la energía nuclear, con el 62% de los votos válidos",
-      "bajada": "La propuesta obtuvo 7.434.677 votos a favor y 4.557.768 en contra, con una participación récord de 62,79%, según la Comisión Electoral Central. El Gobierno dijo que respeta el resultado y que seguirá impulsando las energías renovables.",
-      "imagen": "img/maanshan-central-nuclear-taiwan.jpg",
-      "alt": "La central nuclear de Maanshan, en el sur de Taiwán, junto a la costa",
-      "credito": "Imagen de archivo de la central nuclear de Maanshan, en el sur de Taiwán, cuyo último reactor dejó de operar en 2025. (Taiwankengo/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "clausura-semifinales-boca-rosario-central-river-independiente",
+      "href": "notas/clausura-semifinales-boca-rosario-central-river-independiente.html",
+      "kicker": "Fútbol · Torneo Clausura",
+      "titulo": "Torneo Clausura: Boca y Rosario Central completaron las semifinales; River recibirá a Independiente",
+      "bajada": "Boca le ganó 1-0 a Gimnasia en el alargue con gol de Enner Valencia y Rosario Central eliminó por penales a Barracas Central. Instituto quedó afuera ante River. La final será el 12 de diciembre en La Plata.",
+      "imagen": "img/bombonera.jpg",
+      "alt": "Vista del estadio Alberto J. Armando, La Bombonera, en Buenos Aires",
+      "credito": "Imagen de archivo del estadio Alberto J. Armando, La Bombonera. (Matibro/Wikimedia Commons)"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "vencimiento-enero-caputo-fuentes-bcra",
-      "href": "notas/vencimiento-enero-caputo-fuentes-bcra.html",
-      "kicker": "Deuda · BCRA",
-      "titulo": "Caputo detalló cómo se cubrirá el vencimiento de USD 4.400 millones de enero: organismos, garantías, AySA y compras al BCRA",
-      "bajada": "El ministro de Economía enumeró desembolsos de organismos internacionales, créditos garantizados por la CAF y Fonplata, ingresos por la venta de AySA y una compra de USD 1.800 millones del Tesoro al Banco Central para pagar intereses, según informó Infobae.",
-      "imagen": "img/bcra-edificio-reconquista.jpg",
-      "alt": "Fachada del edificio del Banco Central de la República Argentina, en Buenos Aires",
-      "credito": "Imagen de archivo de la sede del Banco Central de la República Argentina, en Buenos Aires. (CASA ROSADA/Wikimedia Commons)"
+      "slug": "combustibles-postergacion-impuestos-enero-2027",
+      "href": "notas/combustibles-postergacion-impuestos-enero-2027.html",
+      "kicker": "Combustibles · Boletín Oficial",
+      "titulo": "El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil: el aumento acumulado pasa al 1 de enero de 2027",
+      "bajada": "El Decreto 1434/2026, publicado el domingo en el Boletín Oficial, difiere durante diciembre la actualización pendiente del impuesto a los combustibles líquidos y del impuesto al dióxido de carbono.",
+      "imagen": "img/surtidor-combustible-chaco.jpg",
+      "alt": "Surtidor de combustible en una estación de servicio sobre la Ruta Nacional 16, en Puerto Tirol, Chaco",
+      "credito": "Imagen de archivo de un surtidor en una estación de servicio de Puerto Tirol, Chaco. (Horacio Cambeiro/Wikimedia Commons)"
     },
     {
-      "slug": "sellos-propuesta-nacion-provincias-cordoba",
-      "href": "notas/sellos-propuesta-nacion-provincias-cordoba.html",
-      "kicker": "Córdoba · Impuestos",
-      "titulo": "Sellos: la Nación ofreció compensar el 50% a las provincias que eliminen el impuesto y Córdoba pide una discusión tributaria integral",
-      "bajada": "La propuesta, presentada ante la Comisión Federal de Impuestos en San Juan, alcanza solo a las provincias adheridas al RIGI y al REOR. En Córdoba, Sellos recaudó $329.397 millones entre enero y septiembre, según La Voz.",
-      "imagen": "img/llaryora.jpg",
-      "alt": "Retrato oficial del gobernador de Córdoba, Martín Llaryora",
-      "credito": "Imagen de archivo del gobernador de Córdoba, Martín Llaryora. (GOBIERNO ARGENTINO/Wikimedia Commons)"
+      "slug": "entre-rios-vialidad-reparar-o-comprar-maquinas",
+      "href": "notas/entre-rios-vialidad-reparar-o-comprar-maquinas.html",
+      "kicker": "Entre Ríos · Vialidad",
+      "titulo": "Entre Ríos: ¿conviene reparar las máquinas viales paradas o financiar equipos nuevos? Lo que dicen los datos oficiales",
+      "bajada": "Vialidad recuperó 50 máquinas que estaban abandonadas y compró más de 60 equipos nuevos por más de $15.000 millones. Para los municipios, el BICE abrió una línea de leasing a tasa TAMAR + 6% y 48 meses. Qué se sabe y qué datos faltan.",
+      "imagen": "img/motoniveladora-vial.jpg",
+      "alt": "Motoniveladora trabajando en un camino de tierra",
+      "credito": "Imagen ilustrativa de una motoniveladora en tareas de mantenimiento vial. (Tano4595/Wikimedia Commons)"
     },
     {
-      "slug": "palmeiras-estudiantes-final-libertadores-2026",
-      "href": "notas/palmeiras-estudiantes-final-libertadores-2026.html",
-      "kicker": "Fútbol · Libertadores",
-      "titulo": "Estudiantes perdió 1-0 con Palmeiras en Montevideo y el equipo brasileño ganó su cuarta Copa Libertadores",
-      "bajada": "Ramón Sosa marcó el único gol a los 7 minutos del segundo tiempo en el Estadio Centenario. El arquero Carlos Miguel le negó el empate a Guido Carrillo y a Edwuin Cetré, según la Conmebol.",
-      "imagen": "img/estadio-centenario-montevideo.jpg",
-      "alt": "Vista del Estadio Centenario de Montevideo desde una de sus tribunas",
-      "credito": "Imagen de archivo del Estadio Centenario, en Montevideo, sede de la final. (Stefano Vigorelli/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "espana-elecciones-pp-vox-mayoria-absoluta",
+      "href": "notas/espana-elecciones-pp-vox-mayoria-absoluta.html",
+      "kicker": "España · Elecciones",
+      "titulo": "España: el PP ganó las elecciones generales y suma mayoría absoluta con Vox; termina la etapa de Pedro Sánchez",
+      "bajada": "Con el 99,5% escrutado, el Partido Popular obtuvo 132 escaños y, con los 2 de UPN-PP y los 52 de Vox, alcanza 186 diputados, diez por encima de la mayoría de 176. El PSOE quedó segundo con 116.",
+      "imagen": "img/congreso-diputados-madrid.jpg",
+      "alt": "Columnas y uno de los leones de la fachada del Congreso de los Diputados, en Madrid",
+      "credito": "Imagen de archivo de la fachada del Congreso de los Diputados, en Madrid. (AMPERIO/Wikimedia Commons)"
     },
     {
-      "slug": "privatizaciones-demoras-aysa-informe-senado",
-      "href": "notas/privatizaciones-demoras-aysa-informe-senado.html",
-      "kicker": "Privatizaciones",
-      "titulo": "El Gobierno informó al Senado demoras en las privatizaciones: AySA pasó su traspaso al 17 de diciembre",
-      "bajada": "En el informe de gestión de la Jefatura de Gabinete, el Ejecutivo confirmó que el proceso de Nucleoeléctrica no comenzó, que la licitación de Intercargo quedó desierta y que hubo nuevas postergaciones en Belgrano Cargas, según TN.",
-      "imagen": "img/senado.jpg",
-      "alt": "Recinto del Senado de la Nación Argentina",
-      "credito": "Imagen de archivo del recinto del Senado de la Nación. (Cacen Gymraeg/Wikimedia Commons)"
+      "slug": "inflacion-noviembre-consultoras-1-8-dolar",
+      "href": "notas/inflacion-noviembre-consultoras-1-8-dolar.html",
+      "kicker": "Precios · Consultoras",
+      "titulo": "Inflación de noviembre: las consultoras privadas proyectan entre 1,8% y 2%, por debajo del 2,2% de octubre",
+      "bajada": "Analytica y Eco Go estiman 1,8% e Invecq, 2%. El INDEC publicará el dato oficial el martes 15 de diciembre. El dólar arranca la semana estable: el oficial cerró a $1.625 en el Banco Nación.",
+      "imagen": "img/supermercado.jpg",
+      "alt": "Góndolas de un supermercado con productos de consumo masivo",
+      "credito": "Imagen de archivo de góndolas de un supermercado. (MewMeowth/Wikimedia Commons)"
     },
     {
-      "slug": "taiwan-referendum-energia-nuclear",
-      "href": "notas/taiwan-referendum-energia-nuclear.html",
-      "kicker": "Mundo · Energía",
-      "titulo": "Taiwán aprobó en un referéndum volver a la energía nuclear, con el 62% de los votos válidos",
-      "bajada": "La propuesta obtuvo 7.434.677 votos a favor y 4.557.768 en contra, con una participación récord de 62,79%, según la Comisión Electoral Central. El Gobierno dijo que respeta el resultado y que seguirá impulsando las energías renovables.",
-      "imagen": "img/maanshan-central-nuclear-taiwan.jpg",
-      "alt": "La central nuclear de Maanshan, en el sur de Taiwán, junto a la costa",
-      "credito": "Imagen de archivo de la central nuclear de Maanshan, en el sur de Taiwán, cuyo último reactor dejó de operar en 2025. (Taiwankengo/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "clausura-semifinales-boca-rosario-central-river-independiente",
+      "href": "notas/clausura-semifinales-boca-rosario-central-river-independiente.html",
+      "kicker": "Fútbol · Torneo Clausura",
+      "titulo": "Torneo Clausura: Boca y Rosario Central completaron las semifinales; River recibirá a Independiente",
+      "bajada": "Boca le ganó 1-0 a Gimnasia en el alargue con gol de Enner Valencia y Rosario Central eliminó por penales a Barracas Central. Instituto quedó afuera ante River. La final será el 12 de diciembre en La Plata.",
+      "imagen": "img/bombonera.jpg",
+      "alt": "Vista del estadio Alberto J. Armando, La Bombonera, en Buenos Aires",
+      "credito": "Imagen de archivo del estadio Alberto J. Armando, La Bombonera. (Matibro/Wikimedia Commons)"
     }
   ],
   "anterior": {
-    "edicion": "2026-11-28",
+    "edicion": "2026-11-29",
     "notas": [
       {
-        "slug": "tidm-rechazo-medidas-sea-lion-28-noviembre",
-        "href": "notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html",
-        "kicker": "Malvinas · TIDM",
-        "titulo": "El Tribunal del Mar rechazó, por 18 votos a 3, las medidas provisionales pedidas por la Argentina para frenar Sea Lion en Malvinas",
-        "bajada": "El TIDM, con sede en Hamburgo, consideró que las normas invocadas no ofrecen, a primera vista, una base de jurisdicción para el tribunal arbitral de la Convención del Mar. El fallo de este sábado no resuelve el fondo. Buenos Aires dijo que “esta decisión no es la última palabra” y Londres lo celebró. La nota actualiza la cobertura previa de InfoDataGGM, que había consignado que el tribunal preveía resolver el 28 de noviembre.",
-        "imagen": "img/malvinas-monumento.jpg",
-        "alt": "Imagen de archivo del Monumento a los caídos en Malvinas, en Buenos Aires",
-        "credito": "Imagen de archivo del Monumento a los caídos en Malvinas, en Buenos Aires. (Eugenio Hansen, OFS/Wikimedia Commons, CC BY-SA 4.0)"
+        "slug": "vencimiento-enero-caputo-fuentes-bcra",
+        "href": "notas/vencimiento-enero-caputo-fuentes-bcra.html",
+        "kicker": "Deuda · BCRA",
+        "titulo": "Caputo detalló cómo se cubrirá el vencimiento de USD 4.400 millones de enero: organismos, garantías, AySA y compras al BCRA",
+        "bajada": "El ministro de Economía enumeró desembolsos de organismos internacionales, créditos garantizados por la CAF y Fonplata, ingresos por la venta de AySA y una compra de USD 1.800 millones del Tesoro al Banco Central para pagar intereses, según informó Infobae.",
+        "imagen": "img/bcra-edificio-reconquista.jpg",
+        "alt": "Fachada del edificio del Banco Central de la República Argentina, en Buenos Aires",
+        "credito": "Imagen de archivo de la sede del Banco Central de la República Argentina, en Buenos Aires. (CASA ROSADA/Wikimedia Commons)"
       },
       {
-        "slug": "emae-septiembre-2026-indec",
-        "href": "notas/emae-septiembre-2026-indec.html",
-        "kicker": "Actividad económica",
-        "titulo": "La actividad económica cayó 1,2% interanual en septiembre y subió 1,1% respecto de agosto",
-        "bajada": "El Instituto Nacional de Estadística y Censos (INDEC) publicó el martes 24 de noviembre la estimación preliminar del estimador mensual de actividad económica (EMAE). Cinco sectores crecieron, con la minería a la cabeza (11,1%). En los primeros nueve meses de 2026, el indicador acumula un alza de 1,0%.",
-        "imagen": "img/emae-septiembre-2026-indec.jpg",
-        "alt": "Incidencia de cada sector en la variación interanual del EMAE de septiembre de 2026, en puntos porcentuales",
-        "credito": "Incidencia de cada sector en la variación interanual del EMAE de septiembre de 2026, en puntos porcentuales. (GRÁFICO GGM DATA/INDEC)"
+        "slug": "sellos-propuesta-nacion-provincias-cordoba",
+        "href": "notas/sellos-propuesta-nacion-provincias-cordoba.html",
+        "kicker": "Córdoba · Impuestos",
+        "titulo": "Sellos: la Nación ofreció compensar el 50% a las provincias que eliminen el impuesto y Córdoba pide una discusión tributaria integral",
+        "bajada": "La propuesta, presentada ante la Comisión Federal de Impuestos en San Juan, alcanza solo a las provincias adheridas al RIGI y al REOR. En Córdoba, Sellos recaudó $329.397 millones entre enero y septiembre, según La Voz.",
+        "imagen": "img/llaryora.jpg",
+        "alt": "Retrato oficial del gobernador de Córdoba, Martín Llaryora",
+        "credito": "Imagen de archivo del gobernador de Córdoba, Martín Llaryora. (GOBIERNO ARGENTINO/Wikimedia Commons)"
       },
       {
-        "slug": "extraordinarias-diciembre-presupuesto-paso",
-        "href": "notas/extraordinarias-diciembre-presupuesto-paso.html",
-        "kicker": "Congreso",
-        "titulo": "El Gobierno convocó a extraordinarias del 1 al 31 de diciembre para completar el Presupuesto 2027 y la suspensión de las PASO",
-        "bajada": "El Decreto 1433/2026 habilita once temas, según la cobertura periodística. El jueves, Diputados dio media sanción al Presupuesto, con 137 votos a favor, 111 en contra y 3 abstenciones, y el Senado aprobó la reforma electoral, por 43 a 29. Ninguna de las dos iniciativas es todavía ley.",
-        "imagen": "img/congreso.jpg",
-        "alt": "Palacio del Congreso de la Nación, en Buenos Aires",
-        "credito": "Palacio del Congreso de la Nación, en Buenos Aires, donde Diputados y el Senado deberán completar en diciembre el Presupuesto 2027 y la reforma electoral. (Ezarate/Wikimedia Commons)"
+        "slug": "palmeiras-estudiantes-final-libertadores-2026",
+        "href": "notas/palmeiras-estudiantes-final-libertadores-2026.html",
+        "kicker": "Fútbol · Libertadores",
+        "titulo": "Estudiantes perdió 1-0 con Palmeiras en Montevideo y el equipo brasileño ganó su cuarta Copa Libertadores",
+        "bajada": "Ramón Sosa marcó el único gol a los 7 minutos del segundo tiempo en el Estadio Centenario. El arquero Carlos Miguel le negó el empate a Guido Carrillo y a Edwuin Cetré, según la Conmebol.",
+        "imagen": "img/estadio-centenario-montevideo.jpg",
+        "alt": "Vista del Estadio Centenario de Montevideo desde una de sus tribunas",
+        "credito": "Imagen de archivo del Estadio Centenario, en Montevideo, sede de la final. (Stefano Vigorelli/Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
-        "slug": "mercados-cierre-semanal-27-noviembre",
-        "href": "notas/mercados-cierre-semanal-27-noviembre.html",
-        "kicker": "Mercados",
-        "titulo": "El riesgo país cerró la semana en 960 puntos y el BCRA retomó la compra de dólares",
-        "bajada": "En la rueda del viernes 27 de noviembre, el indicador de JP Morgan perforó otra vez los 1.000 puntos básicos y terminó en 960, según BAE Negocios y la agencia EFE. El dólar mayorista subió a $1.605, el blue cerró en $1.695 y el Banco Central compró USD 61 millones, tras cuatro sesiones sin intervenir.",
-        "imagen": "img/bolsa-comercio-buenos-aires.jpg",
-        "alt": "La sede de la Bolsa de Comercio de Buenos Aires, sobre la avenida Leandro N. Alem",
-        "credito": "La sede de la Bolsa de Comercio de Buenos Aires, sobre la avenida Leandro N. Alem. (Antonio García/Wikimedia Commons, CC BY 2.0)"
+        "slug": "privatizaciones-demoras-aysa-informe-senado",
+        "href": "notas/privatizaciones-demoras-aysa-informe-senado.html",
+        "kicker": "Privatizaciones",
+        "titulo": "El Gobierno informó al Senado demoras en las privatizaciones: AySA pasó su traspaso al 17 de diciembre",
+        "bajada": "En el informe de gestión de la Jefatura de Gabinete, el Ejecutivo confirmó que el proceso de Nucleoeléctrica no comenzó, que la licitación de Intercargo quedó desierta y que hubo nuevas postergaciones en Belgrano Cargas, según TN.",
+        "imagen": "img/senado.jpg",
+        "alt": "Recinto del Senado de la Nación Argentina",
+        "credito": "Imagen de archivo del recinto del Senado de la Nación. (Cacen Gymraeg/Wikimedia Commons)"
       },
       {
-        "slug": "supermercados-septiembre-2026-indec",
-        "href": "notas/supermercados-septiembre-2026-indec.html",
-        "kicker": "Comercio · Consumo",
-        "titulo": "Las ventas de supermercados cayeron 3% interanual en septiembre y acumularon nueve meses en baja",
-        "bajada": "El Instituto Nacional de Estadística y Censos (INDEC) informó que, a precios constantes, las operaciones del canal retrocedieron 3,0% frente a septiembre de 2025 y 2,9% en el acumulado de los primeros nueve meses. El personal ocupado se redujo 4,5% interanual, hasta 95.067 asalariados.",
-        "imagen": "img/supermercado.jpg",
-        "alt": "Fachada de un supermercado en la Argentina",
-        "credito": "Fachada de un supermercado en la Argentina. (MewMeowth/Wikimedia Commons)"
+        "slug": "taiwan-referendum-energia-nuclear",
+        "href": "notas/taiwan-referendum-energia-nuclear.html",
+        "kicker": "Mundo · Energía",
+        "titulo": "Taiwán aprobó en un referéndum volver a la energía nuclear, con el 62% de los votos válidos",
+        "bajada": "La propuesta obtuvo 7.434.677 votos a favor y 4.557.768 en contra, con una participación récord de 62,79%, según la Comisión Electoral Central. El Gobierno dijo que respeta el resultado y que seguirá impulsando las energías renovables.",
+        "imagen": "img/maanshan-central-nuclear-taiwan.jpg",
+        "alt": "La central nuclear de Maanshan, en el sur de Taiwán, junto a la costa",
+        "credito": "Imagen de archivo de la central nuclear de Maanshan, en el sur de Taiwán, cuyo último reactor dejó de operar en 2025. (Taiwankengo/Wikimedia Commons, CC BY-SA 4.0)"
       }
     ]
   }

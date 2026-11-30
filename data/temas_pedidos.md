@@ -1,6 +1,2 @@
 # Temas pedidos por Guillermo (pendientes)
 La rutina diaria incluye estos temas en la edición indicada y los borra de acá al publicarlos.
-
-- Para el 30/11/2026: Entre Ríos, depósito de máquinas de Vialidad provincial convertido en un "cementerio" de máquinas rotas: qué debería hacer el Estado con ellas (reparación, subasta, desguace, inventario), con datos verificables. Vincularlo con el anuncio del gobernador sobre la compra/presentación de máquinas y camiones para los más de 25.000 km de rutas entrerrianas (buscar la noticia oficial y citarla como fuente; sin enlaces externos). Pedido el 29/11/2026.
-  - Enfoque pedido por Guillermo (29/11): la nota debe ser un ANÁLISIS de si conviene reparar las máquinas paradas o endeudarse con crédito externo (como hizo el gobernador) para comprar nuevas. Incluir: monto, prestamista, tasa y plazo del crédito; cantidad/estado de máquinas paradas si hay datos; costos de reparación de referencia y vida útil; costo de oportunidad. Si un dato no existe en fuentes verificables, decirlo explícitamente; nunca inventar cifras. Tono no confrontativo.
-  - Separar claramente datos de opinión: la parte de opinión va bajo un subtítulo "Análisis InfoDataGGM" (aprobado por Guillermo el 29/11).
