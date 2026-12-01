@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
+Total: **62** imágenes catalogadas. Actualizado el 1 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -27,13 +27,13 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
 | `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html` |
 | `pullaro.jpg` | política, santa fe, gobernadores, provincias | Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR) | CC BY-SA 2.5 AR | `portada (index.html)` |
-| `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html` |
+| `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
 | `palacio-san-martin.jpg` | diplomacia, cancillería, malvinas, política | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/rockhopper-contratistas-sea-lion.html` |
 | `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política, tidm, sea lion | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html` |
 | `villa-dolores.jpg` | córdoba, clima, granizo, traslasierra | Gabriel79 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/granizo-traslasierra.html` |
 | `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)` |
-| `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html` |
+| `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html` |
 | `tesla.jpg` | tecnología, autos, tesla, negocios | Alexander-93 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesla-venta-online.html` |
 | `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html` |
 | `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html` |
@@ -59,7 +59,7 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 | `chart-alacranes-cordoba.jpg` | salud, alacranes, córdoba, gráfico | Gráfico: Equipo GGM Data, con datos del Ministerio de Salud de la Nación (BIV 2015-2016; BEN N°745 y N°792) | Gráfico propio (InfoDataGGM / GGM Data) | `notas/alacranes-cordoba.html` |
 | `acueducto-canos-coronda.jpg` | acueducto, agua, córdoba, santa fe, infraestructura, obras | Prensa Gobierno de Santa Fe, 27/06/2026 | Comunicado oficial (Prensa Gobierno de Santa Fe) | `portada (index.html)`, `notas/acueducto-parana.html` |
 | `chart-acueducto-parana.jpg` | acueducto, agua, córdoba, santa fe, gráfico, infraestructura | Gráfico: Equipo GGM Data, con anuncios oficiales de las provincias de Santa Fe y Córdoba (Unidad Ejecutora Biprovincial) | Gráfico propio (InfoDataGGM / GGM Data) | `notas/acueducto-parana.html` |
-| `congreso-ultima-semana.jpg` | congreso, política, presupuesto, paso, buenos aires | Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-ultima-semana-presupuesto-paso.html` |
+| `congreso-ultima-semana.jpg` | congreso, política, presupuesto, paso, buenos aires | Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-ultima-semana-presupuesto-paso.html`, `notas/extraordinarias-decreto-1433-temario-once-asuntos.html` |
 | `obesidad-oms-aplanar-curva-2030.jpg` | vida sana, obesidad, alimentación, salud, oms, santa fe, feria | Berna Gaitán Otarán / Wikimedia Commons (CC BY-SA 4.0), 12/06/2021 | CC BY-SA 4.0 | `portada (index.html)`, `notas/obesidad-oms-aplanar-curva-2030.html` |
 | `instituto-river-cuartos-alta-cordoba.jpg` | deportes, fútbol, instituto, córdoba, alta córdoba, estadio | Javier Zengaro / Wikimedia Commons (CC BY-SA 4.0), 23/03/2007 | CC BY-SA 4.0 | `portada (index.html)`, `notas/instituto-river-cuartos-alta-cordoba.html` |
 | `pulso-urbano-2026.jpg` | artes, danza, córdoba, teatro comedia, cultura, pulso urbano | Santi Cba / Wikimedia Commons (CC0), julio de 2023 | CC0 | `portada (index.html)`, `notas/pulso-urbano-2026.html` |
@@ -79,6 +79,8 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 | `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html` |
 | `motoniveladora-vial.jpg` | provincias, vialidad, maquinaria vial, caminos, rutas, obra pública | Tano4595 / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/entre-rios-vialidad-reparar-o-comprar-maquinas.html` |
 | `congreso-diputados-madrid.jpg` | mundo, españa, madrid, congreso, elecciones, política internacional | AMPERIO / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/espana-elecciones-pp-vox-mayoria-absoluta.html` |
+| `medidor-gas-bonificaciones-diciembre.jpg` | economía, tarifas, gas, luz, subsidios, energía, buenos aires | Defensoría del Pueblo de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/bonificaciones-luz-gas-diciembre-resolucion-327-2026.html` |
+| `tca-anorexia-bulimia-gbd-2023.jpg` | salud, salud mental, medicina, estetoscopio, ilustrativa | Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/anorexia-bulimia-carga-global-gbd-2023-jama-psychiatry.html` |
 
 ## Detalle por archivo
 
@@ -193,6 +195,7 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
   - `notas/halliburton-vaca-muerta.html` — Halliburton había pedido recortes de hasta 23% en contratos de Vaca Muerta; las pymes reclaman negociar
   - `notas/pluspetrol-salud-anelo.html` — Pluspetrol destinará hasta USD 490.000 a obras de salud en Añelo y Rincón de los Sauces
   - `notas/pymes-anelo-vaca-muerta.html` — Pymes de Añelo advierten rebajas de contratos y demoras de pago en Vaca Muerta
+  - `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html` — Argentina LNG: YPF, Eni y XRG aprobaron la decisión final de inversión
 
 ### `quirno.jpg`
 
@@ -255,6 +258,7 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 - **Uso:**
   - `notas/ajedrez-villaguay-sarli.html` — Con puntaje ideal, Arnoldo Sarli ganó el torneo de ajedrez del 203 aniversario de Villaguay
   - `notas/camion-villaguay.html` — Un camión con fertilizantes volcó en la Ruta 6, en jurisdicción de Villaguay, y cortó el tránsito más de cuatro horas
+  - `notas/villaguay-homicidio-avenida-rocamora-investigacion.html` — Villaguay: investigan un homicidio en avenida Rocamora
 
 ### `tesla.jpg`
 
@@ -533,6 +537,7 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/congreso-ultima-semana-presupuesto-paso.html` — El Congreso cierra las ordinarias con el Presupuesto 2027 y la suspensión de las PASO todavía sin sesión convocada
+  - `notas/extraordinarias-decreto-1433-temario-once-asuntos.html` — Arrancan las sesiones extraordinarias: el Decreto 1433/2026 habilita 11 asuntos
 
 ### `obesidad-oms-aplanar-curva-2030.jpg`
 
@@ -742,3 +747,26 @@ Total: **60** imágenes catalogadas. Actualizado el 29 de noviembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/espana-elecciones-pp-vox-mayoria-absoluta.html` — España: el PP ganó las elecciones generales y suma mayoría absoluta con Vox
+
+### `medidor-gas-bonificaciones-diciembre.jpg`
+
+- **Etiquetas:** economía, tarifas, gas, luz, subsidios, energía, buenos aires
+- **Autor:** Defensoría del Pueblo de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:DefPuebloCABA - medidor gas (1).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:DefPuebloCABA_-_medidor_gas_(1).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/bonificaciones-luz-gas-diciembre-resolucion-327-2026.html` — Luz y gas en diciembre: bonificación del 50% en gas y adicional del 25% sobre el consumo base
+
+### `tca-anorexia-bulimia-gbd-2023.jpg`
+
+- **Etiquetas:** salud, salud mental, medicina, estetoscopio, ilustrativa
+- **Autor:** Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:2023 Stetoskop.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg
+- **Nota:** imagen ilustrativa y neutra, elegida para temas de salud mental sin mostrar personas ni conductas.
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/anorexia-bulimia-carga-global-gbd-2023-jama-psychiatry.html` — Anorexia y bulimia: el GBD estima 18,1 millones de personas afectadas en 2023
