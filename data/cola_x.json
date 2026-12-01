@@ -153,6 +153,15 @@
       "posted_at": "2026-11-30T10:40:30-03:00"
     },
     {
+      "slug": "tapa-2026-12-01",
+      "text": "La tapa de hoy de InfoDataGGM 📰 martes 1 de diciembre de 2026\n\nhttps://infodataggm.ar",
+      "status": "pending",
+      "posted_id": null,
+      "posted_at": null,
+      "image": "data/tapa_hoy.png",
+      "tipo": "tapa"
+    },
+    {
       "slug": "argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias",
       "text": "Argentina LNG: YPF, Eni y XRG aprobaron la decisión final de inversión, estimada por YPF en unos USD 50.750 millones, para exportar GNL desde el Golfo San Matías desde 2030-2031.\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html",
       "status": "pending",
