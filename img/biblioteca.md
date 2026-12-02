@@ -81,6 +81,7 @@ Total: **62** imágenes catalogadas. Actualizado el 1 de diciembre de 2026.
 | `congreso-diputados-madrid.jpg` | mundo, españa, madrid, congreso, elecciones, política internacional | AMPERIO / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/espana-elecciones-pp-vox-mayoria-absoluta.html` |
 | `medidor-gas-bonificaciones-diciembre.jpg` | economía, tarifas, gas, luz, subsidios, energía, buenos aires | Defensoría del Pueblo de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/bonificaciones-luz-gas-diciembre-resolucion-327-2026.html` |
 | `tca-anorexia-bulimia-gbd-2023.jpg` | salud, salud mental, medicina, estetoscopio, ilustrativa | Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/anorexia-bulimia-carga-global-gbd-2023-jama-psychiatry.html` |
+| `recaudacion-noviembre-2026-arca.jpg` | economía, impuestos, recaudación, arca, gráfico, inflación | Gráfico: Equipo GGM Data, con datos de ARCA (recaudación de noviembre de 2026) y del INDEC (IPC de octubre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/recaudacion-noviembre-2026-arca-31-4.html` |
 
 ## Detalle por archivo
 
@@ -770,3 +771,13 @@ Total: **62** imágenes catalogadas. Actualizado el 1 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/anorexia-bulimia-carga-global-gbd-2023-jama-psychiatry.html` — Anorexia y bulimia: el GBD estima 18,1 millones de personas afectadas en 2023
+
+### `recaudacion-noviembre-2026-arca.jpg`
+
+- **Etiquetas:** economía, impuestos, recaudación, arca, gráfico, inflación
+- **Autor:** Gráfico: Equipo GGM Data, con datos de ARCA (recaudación de noviembre de 2026) y del INDEC (IPC de octubre de 2026)
+- **Licencia:** Gráfico propio (InfoDataGGM / GGM Data)
+- **Origen:** Gráfico propio
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/recaudacion-noviembre-2026-arca-31-4.html` — La recaudación de noviembre fue de $20,5 billones y creció 31,4% interanual
