@@ -1,5 +1,5 @@
 {
-  "last_posted_at": "2026-12-02T10:01:40-03:00",
+  "last_posted_at": "2026-12-02T10:40:28-03:00",
   "items": [
     {
       "slug": "vencimiento-enero-caputo-fuentes-bcra",
@@ -236,9 +236,9 @@
     {
       "slug": "semifinales-clausura-horarios-arbitros-mastrangelo-tello",
       "text": "Semifinales del Clausura, domingo 6: River-Independiente a las 19 (árbitro Hernán Mastrángelo) y Rosario Central-Boca a las 22 (Facundo Tello).\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/semifinales-clausura-horarios-arbitros-mastrangelo-tello.html",
-      "status": "pending",
-      "posted_id": null,
-      "posted_at": null
+      "status": "posted",
+      "posted_id": "2128122135554187316",
+      "posted_at": "2026-12-02T10:40:28-03:00"
     }
   ]
 }
