@@ -197,6 +197,15 @@
       "posted_at": "2026-12-01T11:00:31-03:00"
     },
     {
+      "slug": "tapa-2026-12-02",
+      "text": "La tapa de hoy de InfoDataGGM 📰 miércoles 2 de diciembre de 2026\n\nhttps://infodataggm.ar",
+      "status": "pending",
+      "posted_id": null,
+      "posted_at": null,
+      "image": "data/tapa_hoy.png",
+      "tipo": "tapa"
+    },
+    {
       "slug": "bid-6000-millones-2027-garantias-riesgo-pais",
       "text": "El BID proyecta USD 6.000 millones para la Argentina en 2027: USD 4.000 millones con garantía soberana y USD 2.000 millones para empresas. El riesgo país bajó a 968 puntos.\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/bid-6000-millones-2027-garantias-riesgo-pais.html",
       "status": "pending",
