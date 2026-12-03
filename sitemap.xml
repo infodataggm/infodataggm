@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://infodataggm.ar/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -513,6 +513,36 @@
   <url>
     <loc>https://infodataggm.ar/notas/semifinales-clausura-horarios-arbitros-mastrangelo-tello.html</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/milei-rigi-segunda-ronda-no-voy-a-defaultear-caputo-132000-millones.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/dolar-mayorista-record-1623-bcra-compro-38-millones-reservas.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/senado-dictamen-presupuesto-2027-universidades-11-billones.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/boca-campeon-copa-argentina-2026-platense-3-0.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **62** imágenes catalogadas. Actualizado el 1 de diciembre de 2026.
+Total: **63** imágenes catalogadas. Actualizado el 3 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -82,6 +82,7 @@ Total: **62** imágenes catalogadas. Actualizado el 1 de diciembre de 2026.
 | `medidor-gas-bonificaciones-diciembre.jpg` | economía, tarifas, gas, luz, subsidios, energía, buenos aires | Defensoría del Pueblo de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/bonificaciones-luz-gas-diciembre-resolucion-327-2026.html` |
 | `tca-anorexia-bulimia-gbd-2023.jpg` | salud, salud mental, medicina, estetoscopio, ilustrativa | Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/anorexia-bulimia-carga-global-gbd-2023-jama-psychiatry.html` |
 | `recaudacion-noviembre-2026-arca.jpg` | economía, impuestos, recaudación, arca, gráfico, inflación | Gráfico: Equipo GGM Data, con datos de ARCA (recaudación de noviembre de 2026) y del INDEC (IPC de octubre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/recaudacion-noviembre-2026-arca-31-4.html` |
+| `gran-palacio-pueblo-pekin.jpg` | mundo, china, pekín, corea del norte, diplomacia, internacional | N509FZ / Wikimedia Commons (CC BY-SA 4.0), 25/08/2020 | CC BY-SA 4.0 | `portada (index.html)`, `notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html` |
 
 ## Detalle por archivo
 
@@ -781,3 +782,13 @@ Total: **62** imágenes catalogadas. Actualizado el 1 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/recaudacion-noviembre-2026-arca-31-4.html` — La recaudación de noviembre fue de $20,5 billones y creció 31,4% interanual
+
+### `gran-palacio-pueblo-pekin.jpg`
+
+- **Etiquetas:** mundo, china, pekín, corea del norte, diplomacia, internacional
+- **Autor:** N509FZ / Wikimedia Commons (CC BY-SA 4.0), 25/08/2020
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Great Hall of the People (20200825114146).jpg — https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(20200825114146).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html` — Kim Jong-un cerró en Pekín su primera visita de Estado a China
