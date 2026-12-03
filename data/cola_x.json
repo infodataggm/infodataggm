@@ -1,5 +1,5 @@
 {
-  "last_posted_at": "2026-12-03T08:40:44-03:00",
+  "last_posted_at": "2026-12-03T09:20:24-03:00",
   "items": [
     {
       "slug": "vencimiento-enero-caputo-fuentes-bcra",
@@ -259,9 +259,9 @@
     {
       "slug": "dolar-mayorista-record-1623-bcra-compro-38-millones-reservas",
       "text": "El dólar mayorista tocó un récord nominal de $1.623 y el BCRA compró USD 38 millones. Las reservas bajaron USD 570 millones, a USD 48.803 millones (dato provisorio).\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/dolar-mayorista-record-1623-bcra-compro-38-millones-reservas.html",
-      "status": "pending",
-      "posted_id": null,
-      "posted_at": null
+      "status": "posted",
+      "posted_id": "2128464370015637692",
+      "posted_at": "2026-12-03T09:20:24-03:00"
     },
     {
       "slug": "senado-dictamen-presupuesto-2027-universidades-11-billones",
