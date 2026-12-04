@@ -321,3 +321,17 @@ gran-palacio-pueblo-pekin.jpg
   Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)
   Origen: File:Great Hall of the People (20200825114146).jpg
   https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(20200825114146).jpg
+
+pobreza-indec-uca-2026.jpg
+  Gráfico: Equipo GGM Data, con datos del INDEC (EPH) y del ODSA-UCA (EDSA)
+  Origen: Gráfico propio
+
+aeropuerto-maiquetia-caracas.jpg
+  Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 3.0), recortada
+  Origen: File:Simón Bolívar International Airport (Venezuela).jpg
+  https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar_International_Airport_(Venezuela).jpg
+
+estadio-khalifa-doha.jpg
+  Foto: Hanson K Joseph / Wikimedia Commons (CC BY-SA 4.0), recortada
+  Origen: File:Hanson K Joseph Khalifa Stadium.jpg
+  https://commons.wikimedia.org/wiki/File:Hanson_K_Joseph_Khalifa_Stadium.jpg

@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-12-03",
+  "edicion": "2026-12-04",
   "lead": {
-    "slug": "milei-rigi-segunda-ronda-no-voy-a-defaultear-caputo-132000-millones",
-    "href": "notas/milei-rigi-segunda-ronda-no-voy-a-defaultear-caputo-132000-millones.html",
-    "kicker": "Inversiones · RIGI",
-    "titulo": "Milei abrió la segunda ronda de negocios del RIGI y dijo «no voy a defaultear»; Caputo habló de 32 proyectos aprobados por USD 132.000 millones",
-    "bajada": "En el Hipódromo de San Isidro, ante empresarios y gobernadores, el Presidente buscó despejar dudas sobre los vencimientos de deuda de 2027 y pidió al Congreso el Súper RIGI. El ministro de Economía informó USD 9.100 millones ya ejecutados bajo el régimen.",
-    "imagen": "img/anelo.jpg",
-    "alt": "Vista de Añelo, en la provincia del Neuquén",
-    "credito": "Vista de Añelo, en Neuquén, en el área de influencia de Vaca Muerta, una de las zonas con proyectos de inversión de gran escala. Imagen de archivo. (Horacio_Fernandez/Wikimedia Commons)"
+    "slug": "senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre",
+    "href": "notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html",
+    "kicker": "Congreso · Presupuesto 2027",
+    "titulo": "El Senado postergó el dictamen del Presupuesto 2027 hasta el jueves 10 y el oficialismo negocia una cifra intermedia para las universidades",
+    "bajada": "La comisión de Presupuesto y Hacienda pasó a un cuarto intermedio sin firmar el despacho. El Gobierno busca bajar la partida universitaria de $11 billones que votó Diputados; Hacienda advirtió que, con esos cambios, el superávit financiero de 0,2% del PBI pasaría a un déficit de 0,6%.",
+    "imagen": "img/senado.jpg",
+    "alt": "Recinto del Senado de la Nación Argentina",
+    "credito": "Recinto del Senado de la Nación, donde el oficialismo aspira a votar el Presupuesto 2027 el 17 de diciembre. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
   },
   "secundarias": [
     {
-      "slug": "dolar-mayorista-record-1623-bcra-compro-38-millones-reservas",
-      "href": "notas/dolar-mayorista-record-1623-bcra-compro-38-millones-reservas.html",
-      "kicker": "Dólar · BCRA",
-      "titulo": "El dólar mayorista tocó un récord nominal de $1.623 y el BCRA volvió a comprar: USD 38 millones en el día",
-      "bajada": "Las compras del Banco Central suman unos USD 16.500 millones en 2026, pero las reservas brutas bajaron USD 570 millones el miércoles, a US$ 48.803 millones según el dato provisorio. La brecha con el MEP es de 2,4%.",
-      "imagen": "img/bcra-edificio-reconquista.jpg",
-      "alt": "Fachada del edificio del Banco Central de la República Argentina, en Buenos Aires",
-      "credito": "Imagen de archivo de la sede del Banco Central de la República Argentina, en Buenos Aires. (CASA ROSADA/Wikimedia Commons)"
+      "slug": "pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3",
+      "href": "notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html",
+      "kicker": "Pobreza · Estadísticas",
+      "titulo": "La UCA estimó una pobreza por ingresos de 43,4% y el Gobierno respondió que la serie del INDEC, con 32,3%, es la referencia oficial",
+      "bajada": "El Observatorio de la Deuda Social midió además una indigencia de 9,8% en el tercer trimestre. El Ministerio de Capital Humano objetó el tamaño y el diseño de la muestra: 713 hogares efectivos frente a las 52.895 viviendas que relevó la EPH en el primer semestre.",
+      "imagen": "img/pobreza-indec-uca-2026.jpg",
+      "alt": "Gráfico de barras con la pobreza por ingresos según el INDEC (32,3%) y según el ODSA-UCA (43,4%)",
+      "credito": "Pobreza por ingresos según el INDEC (EPH, primer semestre de 2026) y según el ODSA-UCA (EDSA, tercer trimestre de 2026). Son mediciones con metodologías, muestras y períodos distintos. (Gráfico: Equipo GGM Data)"
     },
     {
-      "slug": "senado-dictamen-presupuesto-2027-universidades-11-billones",
-      "href": "notas/senado-dictamen-presupuesto-2027-universidades-11-billones.html",
-      "kicker": "Congreso · Presupuesto 2027",
-      "titulo": "El Senado busca dictaminar hoy el Presupuesto 2027 sin cambios, con la partida universitaria de $11 billones que votó Diputados",
-      "bajada": "La comisión de Presupuesto y Hacienda se reúne este jueves a las 12. La intención del oficialismo es llevar el proyecto al recinto el 17 de diciembre; el Gobierno rechaza el aumento para universidades y Milei no descarta vetos parciales.",
-      "imagen": "img/senado.jpg",
-      "alt": "Recinto del Senado de la Nación Argentina",
-      "credito": "Imagen de archivo del recinto del Senado de la Nación. (Cacen Gymraeg/Wikimedia Commons)"
+      "slug": "biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10",
+      "href": "notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html",
+      "kicker": "Córdoba · Biocombustibles",
+      "titulo": "Biocombustibles: la ley que impulsan Córdoba y Santa Fe consiguió dictamen en Diputados con 61 firmas y podría votarse a mediados de diciembre",
+      "bajada": "El texto, que ya tiene media sanción del Senado, lleva el corte de bioetanol al 15% y el de biodiésel al 10% al año de sancionada la ley. El PRO y el MID firmaron un dictamen de minoría por el cupo de las pymes de biodiésel.",
+      "imagen": "img/surtidor-combustible-chaco.jpg",
+      "alt": "Surtidor de combustible en una estación de servicio",
+      "credito": "Surtidor de combustible en una estación de servicio. El proyecto eleva la proporción de bioetanol en las naftas y de biodiésel en el gasoil. Imagen de archivo. (Horacio Cambeiro/Wikimedia Commons)"
     }
   ],
   "abajo": [
     {
-      "slug": "boca-campeon-copa-argentina-2026-platense-3-0",
-      "href": "notas/boca-campeon-copa-argentina-2026-platense-3-0.html",
-      "kicker": "Fútbol · Copa Argentina",
-      "titulo": "Boca le ganó 3-0 a Platense en Santiago del Estero y es campeón de la Copa Argentina 2026",
-      "bajada": "Marcaron Villa en el primer tiempo y Velasco y Bareiro en el complemento, en el estadio Único Madre de Ciudades. El equipo de Rodolfo Arruabarrena llegó a la final tras eliminar a Vélez por penales, a Racing y a Banfield.",
-      "imagen": "img/bombonera.jpg",
-      "alt": "Vista del estadio Alberto J. Armando, La Bombonera, en Buenos Aires",
-      "credito": "Imagen de archivo del estadio Alberto J. Armando, La Bombonera. La final se jugó en Santiago del Estero. (Matibro/Wikimedia Commons)"
+      "slug": "edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado",
+      "href": "notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html",
+      "kicker": "Venezuela",
+      "titulo": "Edmundo González volvió a Venezuela tras más de dos años de exilio en España y fue recibido por María Corina Machado",
+      "bajada": "El excandidato opositor llegó el jueves por la noche a Maiquetía en un vuelo comercial desde Madrid. No hizo declaraciones; en un mensaje grabado dijo que la etapa que vive el país «exige especial prudencia».",
+      "imagen": "img/aeropuerto-maiquetia-caracas.jpg",
+      "alt": "Terminal del Aeropuerto Internacional Simón Bolívar de Maiquetía, en Venezuela",
+      "credito": "Aeropuerto Internacional Simón Bolívar de Maiquetía, que sirve a Caracas. Imagen de archivo. (Wilfredo Rodríguez/Wikimedia Commons)"
     },
     {
-      "slug": "kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion",
-      "href": "notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html",
-      "kicker": "China · Corea del Norte",
-      "titulo": "Kim Jong-un cerró en Pekín su primera visita de Estado a China: acuerdos para profundizar la cooperación, sin menciones a la desnuclearización",
-      "bajada": "Es la primera visita de Estado de un líder norcoreano a China desde 1982. Xi Jinping y Kim se comprometieron a mantener contactos de alto nivel; los comunicados oficiales no hablaron de armas nucleares.",
-      "imagen": "img/gran-palacio-pueblo-pekin.jpg",
-      "alt": "Fachada del Gran Palacio del Pueblo, en la plaza de Tiananmen, Pekín",
-      "credito": "Imagen de archivo del Gran Palacio del Pueblo, sobre la plaza de Tiananmen, en Pekín. (N509FZ/Wikimedia Commons)"
+      "slug": "sub-17-argentina-4-2-croacia-salinas-cuartos-espana",
+      "href": "notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html",
+      "kicker": "Fútbol · Mundial Sub-17",
+      "titulo": "Mundial Sub-17: Argentina le ganó 4-2 a Croacia con tres goles de Facundo Salinas y jugará los cuartos de final ante España",
+      "bajada": "El delantero de Vélez entró en el entretiempo, con el equipo de Diego Placente abajo 2-1, y dio vuelta el partido en Qatar. El cruce con España será el lunes.",
+      "imagen": "img/estadio-khalifa-doha.jpg",
+      "alt": "Estadio Internacional Khalifa, en el complejo Aspire Zone de Doha",
+      "credito": "Estadio Internacional Khalifa, en el complejo deportivo Aspire Zone de Doha, sede del Mundial Sub-17. Imagen de archivo ilustrativa. (Hanson K Joseph/Wikimedia Commons)"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "milei-rigi-segunda-ronda-no-voy-a-defaultear-caputo-132000-millones",
-      "href": "notas/milei-rigi-segunda-ronda-no-voy-a-defaultear-caputo-132000-millones.html",
-      "kicker": "Inversiones · RIGI",
-      "titulo": "Milei abrió la segunda ronda de negocios del RIGI y dijo «no voy a defaultear»; Caputo habló de 32 proyectos aprobados por USD 132.000 millones",
-      "bajada": "En el Hipódromo de San Isidro, ante empresarios y gobernadores, el Presidente buscó despejar dudas sobre los vencimientos de deuda de 2027 y pidió al Congreso el Súper RIGI. El ministro de Economía informó USD 9.100 millones ya ejecutados bajo el régimen.",
-      "imagen": "img/anelo.jpg",
-      "alt": "Vista de Añelo, en la provincia del Neuquén",
-      "credito": "Vista de Añelo, en Neuquén, en el área de influencia de Vaca Muerta, una de las zonas con proyectos de inversión de gran escala. Imagen de archivo. (Horacio_Fernandez/Wikimedia Commons)"
-    },
-    {
-      "slug": "dolar-mayorista-record-1623-bcra-compro-38-millones-reservas",
-      "href": "notas/dolar-mayorista-record-1623-bcra-compro-38-millones-reservas.html",
-      "kicker": "Dólar · BCRA",
-      "titulo": "El dólar mayorista tocó un récord nominal de $1.623 y el BCRA volvió a comprar: USD 38 millones en el día",
-      "bajada": "Las compras del Banco Central suman unos USD 16.500 millones en 2026, pero las reservas brutas bajaron USD 570 millones el miércoles, a US$ 48.803 millones según el dato provisorio. La brecha con el MEP es de 2,4%.",
-      "imagen": "img/bcra-edificio-reconquista.jpg",
-      "alt": "Fachada del edificio del Banco Central de la República Argentina, en Buenos Aires",
-      "credito": "Imagen de archivo de la sede del Banco Central de la República Argentina, en Buenos Aires. (CASA ROSADA/Wikimedia Commons)"
-    },
-    {
-      "slug": "senado-dictamen-presupuesto-2027-universidades-11-billones",
-      "href": "notas/senado-dictamen-presupuesto-2027-universidades-11-billones.html",
+      "slug": "senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre",
+      "href": "notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html",
       "kicker": "Congreso · Presupuesto 2027",
-      "titulo": "El Senado busca dictaminar hoy el Presupuesto 2027 sin cambios, con la partida universitaria de $11 billones que votó Diputados",
-      "bajada": "La comisión de Presupuesto y Hacienda se reúne este jueves a las 12. La intención del oficialismo es llevar el proyecto al recinto el 17 de diciembre; el Gobierno rechaza el aumento para universidades y Milei no descarta vetos parciales.",
+      "titulo": "El Senado postergó el dictamen del Presupuesto 2027 hasta el jueves 10 y el oficialismo negocia una cifra intermedia para las universidades",
+      "bajada": "La comisión de Presupuesto y Hacienda pasó a un cuarto intermedio sin firmar el despacho. El Gobierno busca bajar la partida universitaria de $11 billones que votó Diputados; Hacienda advirtió que, con esos cambios, el superávit financiero de 0,2% del PBI pasaría a un déficit de 0,6%.",
       "imagen": "img/senado.jpg",
       "alt": "Recinto del Senado de la Nación Argentina",
-      "credito": "Imagen de archivo del recinto del Senado de la Nación. (Cacen Gymraeg/Wikimedia Commons)"
+      "credito": "Recinto del Senado de la Nación, donde el oficialismo aspira a votar el Presupuesto 2027 el 17 de diciembre. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
     },
     {
-      "slug": "boca-campeon-copa-argentina-2026-platense-3-0",
-      "href": "notas/boca-campeon-copa-argentina-2026-platense-3-0.html",
-      "kicker": "Fútbol · Copa Argentina",
-      "titulo": "Boca le ganó 3-0 a Platense en Santiago del Estero y es campeón de la Copa Argentina 2026",
-      "bajada": "Marcaron Villa en el primer tiempo y Velasco y Bareiro en el complemento, en el estadio Único Madre de Ciudades. El equipo de Rodolfo Arruabarrena llegó a la final tras eliminar a Vélez por penales, a Racing y a Banfield.",
-      "imagen": "img/bombonera.jpg",
-      "alt": "Vista del estadio Alberto J. Armando, La Bombonera, en Buenos Aires",
-      "credito": "Imagen de archivo del estadio Alberto J. Armando, La Bombonera. La final se jugó en Santiago del Estero. (Matibro/Wikimedia Commons)"
+      "slug": "pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3",
+      "href": "notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html",
+      "kicker": "Pobreza · Estadísticas",
+      "titulo": "La UCA estimó una pobreza por ingresos de 43,4% y el Gobierno respondió que la serie del INDEC, con 32,3%, es la referencia oficial",
+      "bajada": "El Observatorio de la Deuda Social midió además una indigencia de 9,8% en el tercer trimestre. El Ministerio de Capital Humano objetó el tamaño y el diseño de la muestra: 713 hogares efectivos frente a las 52.895 viviendas que relevó la EPH en el primer semestre.",
+      "imagen": "img/pobreza-indec-uca-2026.jpg",
+      "alt": "Gráfico de barras con la pobreza por ingresos según el INDEC (32,3%) y según el ODSA-UCA (43,4%)",
+      "credito": "Pobreza por ingresos según el INDEC (EPH, primer semestre de 2026) y según el ODSA-UCA (EDSA, tercer trimestre de 2026). Son mediciones con metodologías, muestras y períodos distintos. (Gráfico: Equipo GGM Data)"
     },
     {
-      "slug": "kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion",
-      "href": "notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html",
-      "kicker": "China · Corea del Norte",
-      "titulo": "Kim Jong-un cerró en Pekín su primera visita de Estado a China: acuerdos para profundizar la cooperación, sin menciones a la desnuclearización",
-      "bajada": "Es la primera visita de Estado de un líder norcoreano a China desde 1982. Xi Jinping y Kim se comprometieron a mantener contactos de alto nivel; los comunicados oficiales no hablaron de armas nucleares.",
-      "imagen": "img/gran-palacio-pueblo-pekin.jpg",
-      "alt": "Fachada del Gran Palacio del Pueblo, en la plaza de Tiananmen, Pekín",
-      "credito": "Imagen de archivo del Gran Palacio del Pueblo, sobre la plaza de Tiananmen, en Pekín. (N509FZ/Wikimedia Commons)"
+      "slug": "biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10",
+      "href": "notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html",
+      "kicker": "Córdoba · Biocombustibles",
+      "titulo": "Biocombustibles: la ley que impulsan Córdoba y Santa Fe consiguió dictamen en Diputados con 61 firmas y podría votarse a mediados de diciembre",
+      "bajada": "El texto, que ya tiene media sanción del Senado, lleva el corte de bioetanol al 15% y el de biodiésel al 10% al año de sancionada la ley. El PRO y el MID firmaron un dictamen de minoría por el cupo de las pymes de biodiésel.",
+      "imagen": "img/surtidor-combustible-chaco.jpg",
+      "alt": "Surtidor de combustible en una estación de servicio",
+      "credito": "Surtidor de combustible en una estación de servicio. El proyecto eleva la proporción de bioetanol en las naftas y de biodiésel en el gasoil. Imagen de archivo. (Horacio Cambeiro/Wikimedia Commons)"
+    },
+    {
+      "slug": "edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado",
+      "href": "notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html",
+      "kicker": "Venezuela",
+      "titulo": "Edmundo González volvió a Venezuela tras más de dos años de exilio en España y fue recibido por María Corina Machado",
+      "bajada": "El excandidato opositor llegó el jueves por la noche a Maiquetía en un vuelo comercial desde Madrid. No hizo declaraciones; en un mensaje grabado dijo que la etapa que vive el país «exige especial prudencia».",
+      "imagen": "img/aeropuerto-maiquetia-caracas.jpg",
+      "alt": "Terminal del Aeropuerto Internacional Simón Bolívar de Maiquetía, en Venezuela",
+      "credito": "Aeropuerto Internacional Simón Bolívar de Maiquetía, que sirve a Caracas. Imagen de archivo. (Wilfredo Rodríguez/Wikimedia Commons)"
+    },
+    {
+      "slug": "sub-17-argentina-4-2-croacia-salinas-cuartos-espana",
+      "href": "notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html",
+      "kicker": "Fútbol · Mundial Sub-17",
+      "titulo": "Mundial Sub-17: Argentina le ganó 4-2 a Croacia con tres goles de Facundo Salinas y jugará los cuartos de final ante España",
+      "bajada": "El delantero de Vélez entró en el entretiempo, con el equipo de Diego Placente abajo 2-1, y dio vuelta el partido en Qatar. El cruce con España será el lunes.",
+      "imagen": "img/estadio-khalifa-doha.jpg",
+      "alt": "Estadio Internacional Khalifa, en el complejo Aspire Zone de Doha",
+      "credito": "Estadio Internacional Khalifa, en el complejo deportivo Aspire Zone de Doha, sede del Mundial Sub-17. Imagen de archivo ilustrativa. (Hanson K Joseph/Wikimedia Commons)"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-02",
+    "edicion": "2026-12-03",
     "notas": [
       {
-        "slug": "bid-6000-millones-2027-garantias-riesgo-pais",
-        "href": "notas/bid-6000-millones-2027-garantias-riesgo-pais.html",
-        "kicker": "Financiamiento · BID",
-        "titulo": "El BID proyecta USD 6.000 millones para la Argentina en 2027 y el riesgo país volvió a bajar de los 1.000 puntos",
-        "bajada": "El programa combina unos USD 4.000 millones en operaciones con garantía soberana para la Nación y las provincias y una meta de USD 2.000 millones para empresas a través de BID Invest. No es un desembolso inmediato para el Tesoro.",
-        "imagen": "img/bolsa-comercio-buenos-aires.jpg",
-        "alt": "La sede de la Bolsa de Comercio de Buenos Aires, sobre la avenida Leandro N. Alem",
-        "credito": "La sede de la Bolsa de Comercio de Buenos Aires, sobre la avenida Leandro N. Alem. (Antonio García/Wikimedia Commons, CC BY 2.0)"
+        "slug": "milei-rigi-segunda-ronda-no-voy-a-defaultear-caputo-132000-millones",
+        "href": "notas/milei-rigi-segunda-ronda-no-voy-a-defaultear-caputo-132000-millones.html",
+        "kicker": "Inversiones · RIGI",
+        "titulo": "Milei abrió la segunda ronda de negocios del RIGI y dijo «no voy a defaultear»; Caputo habló de 32 proyectos aprobados por USD 132.000 millones",
+        "bajada": "En el Hipódromo de San Isidro, ante empresarios y gobernadores, el Presidente buscó despejar dudas sobre los vencimientos de deuda de 2027 y pidió al Congreso el Súper RIGI. El ministro de Economía informó USD 9.100 millones ya ejecutados bajo el régimen.",
+        "imagen": "img/anelo.jpg",
+        "alt": "Vista de Añelo, en la provincia del Neuquén",
+        "credito": "Vista de Añelo, en Neuquén, en el área de influencia de Vaca Muerta, una de las zonas con proyectos de inversión de gran escala. Imagen de archivo. (Horacio_Fernandez/Wikimedia Commons)"
       },
       {
-        "slug": "recaudacion-noviembre-2026-arca-31-4",
-        "href": "notas/recaudacion-noviembre-2026-arca-31-4.html",
-        "kicker": "Impuestos · ARCA",
-        "titulo": "La recaudación de noviembre fue de $20,5 billones y creció 31,4% interanual, por debajo de la inflación de los últimos doce meses",
-        "bajada": "Según ARCA, el IVA neto subió 19,1% y Ganancias 35,2%. Los derechos de exportación aumentaron 292,5%. La comparación con el 33,1% de inflación interanual a octubre del INDEC sugiere una leve caída real.",
-        "imagen": "img/recaudacion-noviembre-2026-arca.jpg",
-        "alt": "Gráfico de barras con la variación interanual de la recaudación de noviembre de 2026 por impuesto y del IPC de octubre",
-        "credito": "Variación interanual de los principales tributos en noviembre de 2026 y del IPC a octubre. Gráfico: Equipo GGM Data, con datos de ARCA y del INDEC."
+        "slug": "dolar-mayorista-record-1623-bcra-compro-38-millones-reservas",
+        "href": "notas/dolar-mayorista-record-1623-bcra-compro-38-millones-reservas.html",
+        "kicker": "Dólar · BCRA",
+        "titulo": "El dólar mayorista tocó un récord nominal de $1.623 y el BCRA volvió a comprar: USD 38 millones en el día",
+        "bajada": "Las compras del Banco Central suman unos USD 16.500 millones en 2026, pero las reservas brutas bajaron USD 570 millones el miércoles, a US$ 48.803 millones según el dato provisorio. La brecha con el MEP es de 2,4%.",
+        "imagen": "img/bcra-edificio-reconquista.jpg",
+        "alt": "Fachada del edificio del Banco Central de la República Argentina, en Buenos Aires",
+        "credito": "Imagen de archivo de la sede del Banco Central de la República Argentina, en Buenos Aires. (CASA ROSADA/Wikimedia Commons)"
       },
       {
-        "slug": "ley-alianza-estrategica-argentina-estados-unidos-senado",
-        "href": "notas/ley-alianza-estrategica-argentina-estados-unidos-senado.html",
-        "kicker": "Senado · Comercio exterior",
-        "titulo": "El Gobierno envió al Senado el acuerdo comercial con Estados Unidos: preferencias para 1.675 productos argentinos y baja de aranceles en 221",
-        "bajada": "El proyecto de «Ley de Fortalecimiento de la Alianza Estratégica República Argentina-Estados Unidos» llegó a la Cámara alta en plenas sesiones extraordinarias. Incluye cambios en patentes, reconocimiento de autorizaciones de la FDA y otros tratados.",
+        "slug": "senado-dictamen-presupuesto-2027-universidades-11-billones",
+        "href": "notas/senado-dictamen-presupuesto-2027-universidades-11-billones.html",
+        "kicker": "Congreso · Presupuesto 2027",
+        "titulo": "El Senado busca dictaminar hoy el Presupuesto 2027 sin cambios, con la partida universitaria de $11 billones que votó Diputados",
+        "bajada": "La comisión de Presupuesto y Hacienda se reúne este jueves a las 12. La intención del oficialismo es llevar el proyecto al recinto el 17 de diciembre; el Gobierno rechaza el aumento para universidades y Milei no descarta vetos parciales.",
         "imagen": "img/senado.jpg",
         "alt": "Recinto del Senado de la Nación Argentina",
         "credito": "Imagen de archivo del recinto del Senado de la Nación. (Cacen Gymraeg/Wikimedia Commons)"
       },
       {
-        "slug": "frente-frio-cordoba-rafagas-129-kmh-jovita-alerta",
-        "href": "notas/frente-frio-cordoba-rafagas-129-kmh-jovita-alerta.html",
-        "kicker": "Córdoba · Clima",
-        "titulo": "Frente frío en Córdoba: ráfagas de hasta 129 km/h en Jovita, daños en el sur provincial y alerta amarilla para este miércoles",
-        "bajada": "Hubo caídas de árboles, cortes de luz y una voladura de techo en Coronel Moldes. El Servicio Meteorológico Nacional mantiene alertas por tormentas y vientos, y en la capital se espera una máxima de 22 grados, unos 10 menos que el martes.",
-        "imagen": "img/tormenta-cordoba.jpg",
-        "alt": "Nubes de tormenta sobre la ciudad de Córdoba",
-        "credito": "Imagen de archivo de una tormenta sobre la ciudad de Córdoba. (Nahuel Patiño/Wikimedia Commons)"
+        "slug": "boca-campeon-copa-argentina-2026-platense-3-0",
+        "href": "notas/boca-campeon-copa-argentina-2026-platense-3-0.html",
+        "kicker": "Fútbol · Copa Argentina",
+        "titulo": "Boca le ganó 3-0 a Platense en Santiago del Estero y es campeón de la Copa Argentina 2026",
+        "bajada": "Marcaron Villa en el primer tiempo y Velasco y Bareiro en el complemento, en el estadio Único Madre de Ciudades. El equipo de Rodolfo Arruabarrena llegó a la final tras eliminar a Vélez por penales, a Racing y a Banfield.",
+        "imagen": "img/bombonera.jpg",
+        "alt": "Vista del estadio Alberto J. Armando, La Bombonera, en Buenos Aires",
+        "credito": "Imagen de archivo del estadio Alberto J. Armando, La Bombonera. La final se jugó en Santiago del Estero. (Matibro/Wikimedia Commons)"
       },
       {
-        "slug": "semifinales-clausura-horarios-arbitros-mastrangelo-tello",
-        "href": "notas/semifinales-clausura-horarios-arbitros-mastrangelo-tello.html",
-        "kicker": "Fútbol · Torneo Clausura",
-        "titulo": "Semifinales del Clausura: River-Independiente y Rosario Central-Boca, el domingo 6 con Mastrángelo y Tello como árbitros",
-        "bajada": "La Liga Profesional confirmó horarios y ternas: River recibe a Independiente a las 19 en el Monumental y Rosario Central a Boca a las 22 en el Gigante de Arroyito. Si hay empate, habrá alargue y penales.",
-        "imagen": "img/monumental.jpg",
-        "alt": "Vista aérea del Estadio Monumental de River Plate, en Buenos Aires",
-        "credito": "Imagen de archivo del Estadio Monumental, en Buenos Aires. (Py4nf/Wikimedia Commons)"
+        "slug": "kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion",
+        "href": "notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html",
+        "kicker": "China · Corea del Norte",
+        "titulo": "Kim Jong-un cerró en Pekín su primera visita de Estado a China: acuerdos para profundizar la cooperación, sin menciones a la desnuclearización",
+        "bajada": "Es la primera visita de Estado de un líder norcoreano a China desde 1982. Xi Jinping y Kim se comprometieron a mantener contactos de alto nivel; los comunicados oficiales no hablaron de armas nucleares.",
+        "imagen": "img/gran-palacio-pueblo-pekin.jpg",
+        "alt": "Fachada del Gran Palacio del Pueblo, en la plaza de Tiananmen, Pekín",
+        "credito": "Imagen de archivo del Gran Palacio del Pueblo, sobre la plaza de Tiananmen, en Pekín. (N509FZ/Wikimedia Commons)"
       }
     ]
   }

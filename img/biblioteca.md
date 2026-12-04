@@ -12,14 +12,14 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **63** imágenes catalogadas. Actualizado el 3 de diciembre de 2026.
+Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
 | `firma-guillermo.jpg` | firma, redacción, portada | Guillermo Monzón / InfoDataGGM | Foto propia | `index.html` (tapa) |
 | `firma-yuliana.jpg` | firma, redacción, portada | InfoDataGGM | Archivo InfoDataGGM | `index.html` (tapa) |
 | `milei-bullrich.jpg` | política, gobierno, congreso | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/tregua-paso-congreso.html` |
-| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html` |
+| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html` |
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html` |
 | `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html` |
 | `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html` |
@@ -76,13 +76,16 @@ Total: **63** imágenes catalogadas. Actualizado el 3 de diciembre de 2026.
 | `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
-| `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html` |
+| `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html`, `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html` |
 | `motoniveladora-vial.jpg` | provincias, vialidad, maquinaria vial, caminos, rutas, obra pública | Tano4595 / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/entre-rios-vialidad-reparar-o-comprar-maquinas.html` |
 | `congreso-diputados-madrid.jpg` | mundo, españa, madrid, congreso, elecciones, política internacional | AMPERIO / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/espana-elecciones-pp-vox-mayoria-absoluta.html` |
 | `medidor-gas-bonificaciones-diciembre.jpg` | economía, tarifas, gas, luz, subsidios, energía, buenos aires | Defensoría del Pueblo de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/bonificaciones-luz-gas-diciembre-resolucion-327-2026.html` |
 | `tca-anorexia-bulimia-gbd-2023.jpg` | salud, salud mental, medicina, estetoscopio, ilustrativa | Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/anorexia-bulimia-carga-global-gbd-2023-jama-psychiatry.html` |
 | `recaudacion-noviembre-2026-arca.jpg` | economía, impuestos, recaudación, arca, gráfico, inflación | Gráfico: Equipo GGM Data, con datos de ARCA (recaudación de noviembre de 2026) y del INDEC (IPC de octubre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/recaudacion-noviembre-2026-arca-31-4.html` |
 | `gran-palacio-pueblo-pekin.jpg` | mundo, china, pekín, corea del norte, diplomacia, internacional | N509FZ / Wikimedia Commons (CC BY-SA 4.0), 25/08/2020 | CC BY-SA 4.0 | `portada (index.html)`, `notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html` |
+| `pobreza-indec-uca-2026.jpg` | economía, pobreza, indec, uca, estadísticas, gráfico | Gráfico: Equipo GGM Data, con datos del INDEC (EPH, primer semestre de 2026) y del ODSA-UCA (EDSA, tercer trimestre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html` |
+| `aeropuerto-maiquetia-caracas.jpg` | mundo, venezuela, caracas, maiquetía, aeropuerto, internacional | Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 3.0), recortada | CC BY-SA 3.0 | `portada (index.html)`, `notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html` |
+| `estadio-khalifa-doha.jpg` | deportes, fútbol, qatar, doha, estadio, aspire zone, mundial sub-17 | Hanson K Joseph / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html` |
 
 ## Detalle por archivo
 
@@ -106,6 +109,7 @@ Total: **63** imágenes catalogadas. Actualizado el 3 de diciembre de 2026.
 - **Uso:**
   - `notas/senado-ley-discapacidad.html` — El Senado convirtió en ley un régimen permanente de discapacidad, con 71 votos a favor
   - `notas/privatizaciones-demoras-aysa-informe-senado.html` — El Gobierno informó al Senado demoras en las privatizaciones (29/11/2026)
+  - `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html` — El Senado postergó el dictamen del Presupuesto 2027 hasta el jueves 10 (04/12/2026)
 
 ### `bombonera.jpg`
 
@@ -727,6 +731,7 @@ Total: **63** imágenes catalogadas. Actualizado el 3 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/combustibles-postergacion-impuestos-enero-2027.html` — El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil
+  - `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html` — Biocombustibles: dictamen en Diputados con 61 firmas (04/12/2026)
 
 ### `motoniveladora-vial.jpg`
 
@@ -792,3 +797,35 @@ Total: **63** imágenes catalogadas. Actualizado el 3 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html` — Kim Jong-un cerró en Pekín su primera visita de Estado a China
+
+### `pobreza-indec-uca-2026.jpg`
+
+- **Etiquetas:** economía, pobreza, indec, uca, estadísticas, gráfico
+- **Autor:** Gráfico: Equipo GGM Data, con datos del INDEC (EPH, primer semestre de 2026) y del ODSA-UCA (EDSA, tercer trimestre de 2026)
+- **Licencia:** Gráfico propio (InfoDataGGM / GGM Data)
+- **Origen:** Gráfico propio
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html` — La UCA estimó una pobreza por ingresos de 43,4% y el Gobierno respondió que la serie del INDEC es la referencia oficial
+
+### `aeropuerto-maiquetia-caracas.jpg`
+
+- **Etiquetas:** mundo, venezuela, caracas, maiquetía, aeropuerto, internacional
+- **Autor:** Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 3.0), recortada
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Simón Bolívar International Airport (Venezuela).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar_International_Airport_(Venezuela).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html` — Edmundo González volvió a Venezuela tras más de dos años de exilio
+
+### `estadio-khalifa-doha.jpg`
+
+- **Etiquetas:** deportes, fútbol, qatar, doha, estadio, aspire zone, mundial sub-17
+- **Autor:** Hanson K Joseph / Wikimedia Commons (CC BY-SA 4.0), recortada
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Hanson K Joseph Khalifa Stadium.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Hanson_K_Joseph_Khalifa_Stadium.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html` — Mundial Sub-17: Argentina le ganó 4-2 a Croacia y jugará los cuartos ante España
