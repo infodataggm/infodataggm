@@ -85,7 +85,7 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 | `gran-palacio-pueblo-pekin.jpg` | mundo, china, pekín, corea del norte, diplomacia, internacional | N509FZ / Wikimedia Commons (CC BY-SA 4.0), 25/08/2020 | CC BY-SA 4.0 | `portada (index.html)`, `notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html` |
 | `pobreza-indec-uca-2026.jpg` | economía, pobreza, indec, uca, estadísticas, gráfico | Gráfico: Equipo GGM Data, con datos del INDEC (EPH, primer semestre de 2026) y del ODSA-UCA (EDSA, tercer trimestre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html` |
 | `aeropuerto-maiquetia-caracas.jpg` | mundo, venezuela, caracas, maiquetía, aeropuerto, internacional | Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 3.0), recortada | CC BY-SA 3.0 | `portada (index.html)`, `notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html` |
-| `estadio-khalifa-doha.jpg` | deportes, fútbol, qatar, doha, estadio, aspire zone, mundial sub-17 | Hanson K Joseph / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html` |
+| `estadio-khalifa-doha.jpg` | deportes, fútbol, qatar, doha, estadio, aspire zone, mundial sub-17 | daly3d abd / Wikimedia Commons (CC BY 2.0), 16/05/2009, recortada | CC BY 2.0 | `portada (index.html)`, `notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html` |
 
 ## Detalle por archivo
 
@@ -822,10 +822,10 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 ### `estadio-khalifa-doha.jpg`
 
 - **Etiquetas:** deportes, fútbol, qatar, doha, estadio, aspire zone, mundial sub-17
-- **Autor:** Hanson K Joseph / Wikimedia Commons (CC BY-SA 4.0), recortada
-- **Licencia:** CC BY-SA 4.0
-- **Origen:** File:Hanson K Joseph Khalifa Stadium.jpg
-- **Fuente:** https://commons.wikimedia.org/wiki/File:Hanson_K_Joseph_Khalifa_Stadium.jpg
+- **Autor:** daly3d abd / Wikimedia Commons (CC BY 2.0), 16/05/2009, recortada
+- **Licencia:** CC BY 2.0
+- **Origen:** File:Khalifa International Stadium interior night 2009 Emir Cup.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Khalifa_International_Stadium_interior_night_2009_Emir_Cup.jpg
 - **Uso:**
   - `portada (index.html)`
   - `notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html` — Mundial Sub-17: Argentina le ganó 4-2 a Croacia y jugará los cuartos ante España
