@@ -329,6 +329,15 @@
       "posted_at": "2026-12-04T10:40:44-03:00"
     },
     {
+      "slug": "tapa-2026-12-05",
+      "text": "La tapa de hoy de InfoDataGGM 📰 sábado 5 de diciembre de 2026\n\nhttps://infodataggm.ar",
+      "status": "pending",
+      "posted_id": null,
+      "posted_at": null,
+      "image": "data/tapa_hoy.png",
+      "tipo": "tapa"
+    },
+    {
       "slug": "milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades",
       "text": "La Argentina asumió la presidencia pro tempore del Mercosur en Montevideo: Milei propuso más libertad para negociar con el mundo, revisar el arancel externo común y combatir el crimen organizado.\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html",
       "status": "pending",
