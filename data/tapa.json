@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-12-04",
+  "edicion": "2026-12-05",
   "lead": {
-    "slug": "senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre",
-    "href": "notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html",
-    "kicker": "Congreso · Presupuesto 2027",
-    "titulo": "El Senado postergó el dictamen del Presupuesto 2027 hasta el jueves 10 y el oficialismo negocia una cifra intermedia para las universidades",
-    "bajada": "La comisión de Presupuesto y Hacienda pasó a un cuarto intermedio sin firmar el despacho. El Gobierno busca bajar la partida universitaria de $11 billones que votó Diputados; Hacienda advirtió que, con esos cambios, el superávit financiero de 0,2% del PBI pasaría a un déficit de 0,6%.",
-    "imagen": "img/senado.jpg",
-    "alt": "Recinto del Senado de la Nación Argentina",
-    "credito": "Recinto del Senado de la Nación, donde el oficialismo aspira a votar el Presupuesto 2027 el 17 de diciembre. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
+    "slug": "milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades",
+    "href": "notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html",
+    "kicker": "Mercosur · Cumbre de Montevideo",
+    "titulo": "Milei asumió la presidencia pro tempore del Mercosur y propuso tres prioridades: negociación con el mundo, libre comercio y lucha contra el crimen organizado",
+    "bajada": "Uruguay traspasó el mando del bloque a la Argentina en la LXIX Cumbre de Jefes de Estado, celebrada el viernes en Montevideo. El Presidente planteó revisar el arancel externo común y ratificó el reclamo por Malvinas.",
+    "imagen": "img/palacio-san-martin.jpg",
+    "alt": "Fachada del Palacio San Martín, sede ceremonial de la Cancillería argentina",
+    "credito": "Palacio San Martín, sede ceremonial de la Cancillería argentina. Imagen de archivo ilustrativa. (Cacen Gymraeg/Wikimedia Commons)"
   },
   "secundarias": [
     {
-      "slug": "pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3",
-      "href": "notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html",
-      "kicker": "Pobreza · Estadísticas",
-      "titulo": "La UCA estimó una pobreza por ingresos de 43,4% y el Gobierno respondió que la serie del INDEC, con 32,3%, es la referencia oficial",
-      "bajada": "El Observatorio de la Deuda Social midió además una indigencia de 9,8% en el tercer trimestre. El Ministerio de Capital Humano objetó el tamaño y el diseño de la muestra: 713 hogares efectivos frente a las 52.895 viviendas que relevó la EPH en el primer semestre.",
-      "imagen": "img/pobreza-indec-uca-2026.jpg",
-      "alt": "Gráfico de barras con la pobreza por ingresos según el INDEC (32,3%) y según el ODSA-UCA (43,4%)",
-      "credito": "Pobreza por ingresos según el INDEC (EPH, primer semestre de 2026) y según el ODSA-UCA (EDSA, tercer trimestre de 2026). Son mediciones con metodologías, muestras y períodos distintos. (Gráfico: Equipo GGM Data)"
+      "slug": "rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6",
+      "href": "notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html",
+      "kicker": "BCRA · Expectativas de mercado",
+      "titulo": "REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6%",
+      "bajada": "El Relevamiento de Expectativas de Mercado de noviembre estimó una inflación de 1,8% para el mes, un dólar mayorista promedio de $1.616 en diciembre y una desocupación de 7,8% en el cuarto trimestre.",
+      "imagen": "img/bcra-edificio-reconquista.jpg",
+      "alt": "Edificio del Banco Central de la República Argentina en la calle Reconquista",
+      "credito": "Sede del Banco Central de la República Argentina, que elabora mensualmente el REM. Imagen de archivo. (Casa Rosada/Wikimedia Commons)"
     },
     {
-      "slug": "biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10",
-      "href": "notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html",
-      "kicker": "Córdoba · Biocombustibles",
-      "titulo": "Biocombustibles: la ley que impulsan Córdoba y Santa Fe consiguió dictamen en Diputados con 61 firmas y podría votarse a mediados de diciembre",
-      "bajada": "El texto, que ya tiene media sanción del Senado, lleva el corte de bioetanol al 15% y el de biodiésel al 10% al año de sancionada la ley. El PRO y el MID firmaron un dictamen de minoría por el cupo de las pymes de biodiésel.",
-      "imagen": "img/surtidor-combustible-chaco.jpg",
-      "alt": "Surtidor de combustible en una estación de servicio",
-      "credito": "Surtidor de combustible en una estación de servicio. El proyecto eleva la proporción de bioetanol en las naftas y de biodiésel en el gasoil. Imagen de archivo. (Horacio Cambeiro/Wikimedia Commons)"
+      "slug": "riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251",
+      "href": "notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html",
+      "kicker": "Mercados · Cierre semanal",
+      "titulo": "El riesgo país bajó a 923 puntos y el BCRA cerró la semana con compras por USD 241 millones",
+      "bajada": "El indicador de JP Morgan cayó 61 puntos el viernes. Las reservas brutas subieron a USD 49.251 millones y el dólar mayorista marcó un nuevo máximo nominal de $1.621.",
+      "imagen": "img/bolsa-comercio-buenos-aires.jpg",
+      "alt": "Edificio de la Bolsa de Comercio de Buenos Aires",
+      "credito": "Bolsa de Comercio de Buenos Aires. Imagen de archivo. (Antonio García/Wikimedia Commons)"
     }
   ],
   "abajo": [
     {
-      "slug": "edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado",
-      "href": "notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html",
-      "kicker": "Venezuela",
-      "titulo": "Edmundo González volvió a Venezuela tras más de dos años de exilio en España y fue recibido por María Corina Machado",
-      "bajada": "El excandidato opositor llegó el jueves por la noche a Maiquetía en un vuelo comercial desde Madrid. No hizo declaraciones; en un mensaje grabado dijo que la etapa que vive el país «exige especial prudencia».",
-      "imagen": "img/aeropuerto-maiquetia-caracas.jpg",
-      "alt": "Terminal del Aeropuerto Internacional Simón Bolívar de Maiquetía, en Venezuela",
-      "credito": "Aeropuerto Internacional Simón Bolívar de Maiquetía, que sirve a Caracas. Imagen de archivo. (Wilfredo Rodríguez/Wikimedia Commons)"
+      "slug": "cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora",
+      "href": "notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html",
+      "kicker": "Córdoba · Obra pública local",
+      "titulo": "Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas",
+      "bajada": "El gobernador Martín Llaryora entregó anticipos por $3.128,5 millones a intendentes y jefes comunales. El programa Córdoba Hogar prevé 124 viviendas en 26 localidades.",
+      "imagen": "img/llaryora.jpg",
+      "alt": "Retrato del gobernador de Córdoba, Martín Llaryora",
+      "credito": "Martín Llaryora, gobernador de Córdoba. Imagen de archivo. (Gobierno argentino/Wikimedia Commons)"
     },
     {
-      "slug": "sub-17-argentina-4-2-croacia-salinas-cuartos-espana",
-      "href": "notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html",
-      "kicker": "Fútbol · Mundial Sub-17",
-      "titulo": "Mundial Sub-17: Argentina le ganó 4-2 a Croacia con tres goles de Facundo Salinas y jugará los cuartos de final ante España",
-      "bajada": "El delantero de Vélez entró en el entretiempo, con el equipo de Diego Placente abajo 2-1, y dio vuelta el partido en Qatar. El cruce con España será el lunes.",
-      "imagen": "img/estadio-khalifa-doha.jpg",
-      "alt": "Estadio Internacional Khalifa, en el complejo Aspire Zone de Doha",
-      "credito": "Estadio Internacional Khalifa, en el complejo deportivo Aspire Zone de Doha, sede del Mundial Sub-17. Imagen de archivo ilustrativa. (daly3d abd/Wikimedia Commons)"
+      "slug": "colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado",
+      "href": "notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html",
+      "kicker": "Fórmula 1 · GP de Abu Dhabi",
+      "titulo": "Colapinto fue 15° y 12° en las prácticas de Abu Dhabi y hoy clasifica en la última fecha de la temporada",
+      "bajada": "El piloto de Alpine mejoró más de un segundo entre la primera y la segunda sesión en Yas Marina. La clasificación será a las 11 y la carrera, el domingo a las 10 (hora argentina).",
+      "imagen": "img/colapinto.jpg",
+      "alt": "Franco Colapinto al volante del Alpine en una sesión de clasificación",
+      "credito": "Imagen de archivo de Franco Colapinto en el Gran Premio de China 2026. (Liauzh/Wikimedia Commons)"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre",
-      "href": "notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html",
-      "kicker": "Congreso · Presupuesto 2027",
-      "titulo": "El Senado postergó el dictamen del Presupuesto 2027 hasta el jueves 10 y el oficialismo negocia una cifra intermedia para las universidades",
-      "bajada": "La comisión de Presupuesto y Hacienda pasó a un cuarto intermedio sin firmar el despacho. El Gobierno busca bajar la partida universitaria de $11 billones que votó Diputados; Hacienda advirtió que, con esos cambios, el superávit financiero de 0,2% del PBI pasaría a un déficit de 0,6%.",
-      "imagen": "img/senado.jpg",
-      "alt": "Recinto del Senado de la Nación Argentina",
-      "credito": "Recinto del Senado de la Nación, donde el oficialismo aspira a votar el Presupuesto 2027 el 17 de diciembre. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
+      "slug": "milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades",
+      "href": "notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html",
+      "kicker": "Mercosur · Cumbre de Montevideo",
+      "titulo": "Milei asumió la presidencia pro tempore del Mercosur y propuso tres prioridades: negociación con el mundo, libre comercio y lucha contra el crimen organizado",
+      "bajada": "Uruguay traspasó el mando del bloque a la Argentina en la LXIX Cumbre de Jefes de Estado, celebrada el viernes en Montevideo. El Presidente planteó revisar el arancel externo común y ratificó el reclamo por Malvinas.",
+      "imagen": "img/palacio-san-martin.jpg",
+      "alt": "Fachada del Palacio San Martín, sede ceremonial de la Cancillería argentina",
+      "credito": "Palacio San Martín, sede ceremonial de la Cancillería argentina. Imagen de archivo ilustrativa. (Cacen Gymraeg/Wikimedia Commons)"
     },
     {
-      "slug": "pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3",
-      "href": "notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html",
-      "kicker": "Pobreza · Estadísticas",
-      "titulo": "La UCA estimó una pobreza por ingresos de 43,4% y el Gobierno respondió que la serie del INDEC, con 32,3%, es la referencia oficial",
-      "bajada": "El Observatorio de la Deuda Social midió además una indigencia de 9,8% en el tercer trimestre. El Ministerio de Capital Humano objetó el tamaño y el diseño de la muestra: 713 hogares efectivos frente a las 52.895 viviendas que relevó la EPH en el primer semestre.",
-      "imagen": "img/pobreza-indec-uca-2026.jpg",
-      "alt": "Gráfico de barras con la pobreza por ingresos según el INDEC (32,3%) y según el ODSA-UCA (43,4%)",
-      "credito": "Pobreza por ingresos según el INDEC (EPH, primer semestre de 2026) y según el ODSA-UCA (EDSA, tercer trimestre de 2026). Son mediciones con metodologías, muestras y períodos distintos. (Gráfico: Equipo GGM Data)"
+      "slug": "rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6",
+      "href": "notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html",
+      "kicker": "BCRA · Expectativas de mercado",
+      "titulo": "REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6%",
+      "bajada": "El Relevamiento de Expectativas de Mercado de noviembre estimó una inflación de 1,8% para el mes, un dólar mayorista promedio de $1.616 en diciembre y una desocupación de 7,8% en el cuarto trimestre.",
+      "imagen": "img/bcra-edificio-reconquista.jpg",
+      "alt": "Edificio del Banco Central de la República Argentina en la calle Reconquista",
+      "credito": "Sede del Banco Central de la República Argentina, que elabora mensualmente el REM. Imagen de archivo. (Casa Rosada/Wikimedia Commons)"
     },
     {
-      "slug": "biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10",
-      "href": "notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html",
-      "kicker": "Córdoba · Biocombustibles",
-      "titulo": "Biocombustibles: la ley que impulsan Córdoba y Santa Fe consiguió dictamen en Diputados con 61 firmas y podría votarse a mediados de diciembre",
-      "bajada": "El texto, que ya tiene media sanción del Senado, lleva el corte de bioetanol al 15% y el de biodiésel al 10% al año de sancionada la ley. El PRO y el MID firmaron un dictamen de minoría por el cupo de las pymes de biodiésel.",
-      "imagen": "img/surtidor-combustible-chaco.jpg",
-      "alt": "Surtidor de combustible en una estación de servicio",
-      "credito": "Surtidor de combustible en una estación de servicio. El proyecto eleva la proporción de bioetanol en las naftas y de biodiésel en el gasoil. Imagen de archivo. (Horacio Cambeiro/Wikimedia Commons)"
+      "slug": "riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251",
+      "href": "notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html",
+      "kicker": "Mercados · Cierre semanal",
+      "titulo": "El riesgo país bajó a 923 puntos y el BCRA cerró la semana con compras por USD 241 millones",
+      "bajada": "El indicador de JP Morgan cayó 61 puntos el viernes. Las reservas brutas subieron a USD 49.251 millones y el dólar mayorista marcó un nuevo máximo nominal de $1.621.",
+      "imagen": "img/bolsa-comercio-buenos-aires.jpg",
+      "alt": "Edificio de la Bolsa de Comercio de Buenos Aires",
+      "credito": "Bolsa de Comercio de Buenos Aires. Imagen de archivo. (Antonio García/Wikimedia Commons)"
     },
     {
-      "slug": "edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado",
-      "href": "notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html",
-      "kicker": "Venezuela",
-      "titulo": "Edmundo González volvió a Venezuela tras más de dos años de exilio en España y fue recibido por María Corina Machado",
-      "bajada": "El excandidato opositor llegó el jueves por la noche a Maiquetía en un vuelo comercial desde Madrid. No hizo declaraciones; en un mensaje grabado dijo que la etapa que vive el país «exige especial prudencia».",
-      "imagen": "img/aeropuerto-maiquetia-caracas.jpg",
-      "alt": "Terminal del Aeropuerto Internacional Simón Bolívar de Maiquetía, en Venezuela",
-      "credito": "Aeropuerto Internacional Simón Bolívar de Maiquetía, que sirve a Caracas. Imagen de archivo. (Wilfredo Rodríguez/Wikimedia Commons)"
+      "slug": "cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora",
+      "href": "notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html",
+      "kicker": "Córdoba · Obra pública local",
+      "titulo": "Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas",
+      "bajada": "El gobernador Martín Llaryora entregó anticipos por $3.128,5 millones a intendentes y jefes comunales. El programa Córdoba Hogar prevé 124 viviendas en 26 localidades.",
+      "imagen": "img/llaryora.jpg",
+      "alt": "Retrato del gobernador de Córdoba, Martín Llaryora",
+      "credito": "Martín Llaryora, gobernador de Córdoba. Imagen de archivo. (Gobierno argentino/Wikimedia Commons)"
     },
     {
-      "slug": "sub-17-argentina-4-2-croacia-salinas-cuartos-espana",
-      "href": "notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html",
-      "kicker": "Fútbol · Mundial Sub-17",
-      "titulo": "Mundial Sub-17: Argentina le ganó 4-2 a Croacia con tres goles de Facundo Salinas y jugará los cuartos de final ante España",
-      "bajada": "El delantero de Vélez entró en el entretiempo, con el equipo de Diego Placente abajo 2-1, y dio vuelta el partido en Qatar. El cruce con España será el lunes.",
-      "imagen": "img/estadio-khalifa-doha.jpg",
-      "alt": "Estadio Internacional Khalifa, en el complejo Aspire Zone de Doha",
-      "credito": "Estadio Internacional Khalifa, en el complejo deportivo Aspire Zone de Doha, sede del Mundial Sub-17. Imagen de archivo ilustrativa. (daly3d abd/Wikimedia Commons)"
+      "slug": "colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado",
+      "href": "notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html",
+      "kicker": "Fórmula 1 · GP de Abu Dhabi",
+      "titulo": "Colapinto fue 15° y 12° en las prácticas de Abu Dhabi y hoy clasifica en la última fecha de la temporada",
+      "bajada": "El piloto de Alpine mejoró más de un segundo entre la primera y la segunda sesión en Yas Marina. La clasificación será a las 11 y la carrera, el domingo a las 10 (hora argentina).",
+      "imagen": "img/colapinto.jpg",
+      "alt": "Franco Colapinto al volante del Alpine en una sesión de clasificación",
+      "credito": "Imagen de archivo de Franco Colapinto en el Gran Premio de China 2026. (Liauzh/Wikimedia Commons)"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-03",
+    "edicion": "2026-12-04",
     "notas": [
       {
-        "slug": "milei-rigi-segunda-ronda-no-voy-a-defaultear-caputo-132000-millones",
-        "href": "notas/milei-rigi-segunda-ronda-no-voy-a-defaultear-caputo-132000-millones.html",
-        "kicker": "Inversiones · RIGI",
-        "titulo": "Milei abrió la segunda ronda de negocios del RIGI y dijo «no voy a defaultear»; Caputo habló de 32 proyectos aprobados por USD 132.000 millones",
-        "bajada": "En el Hipódromo de San Isidro, ante empresarios y gobernadores, el Presidente buscó despejar dudas sobre los vencimientos de deuda de 2027 y pidió al Congreso el Súper RIGI. El ministro de Economía informó USD 9.100 millones ya ejecutados bajo el régimen.",
-        "imagen": "img/anelo.jpg",
-        "alt": "Vista de Añelo, en la provincia del Neuquén",
-        "credito": "Vista de Añelo, en Neuquén, en el área de influencia de Vaca Muerta, una de las zonas con proyectos de inversión de gran escala. Imagen de archivo. (Horacio_Fernandez/Wikimedia Commons)"
-      },
-      {
-        "slug": "dolar-mayorista-record-1623-bcra-compro-38-millones-reservas",
-        "href": "notas/dolar-mayorista-record-1623-bcra-compro-38-millones-reservas.html",
-        "kicker": "Dólar · BCRA",
-        "titulo": "El dólar mayorista tocó un récord nominal de $1.623 y el BCRA volvió a comprar: USD 38 millones en el día",
-        "bajada": "Las compras del Banco Central suman unos USD 16.500 millones en 2026, pero las reservas brutas bajaron USD 570 millones el miércoles, a US$ 48.803 millones según el dato provisorio. La brecha con el MEP es de 2,4%.",
-        "imagen": "img/bcra-edificio-reconquista.jpg",
-        "alt": "Fachada del edificio del Banco Central de la República Argentina, en Buenos Aires",
-        "credito": "Imagen de archivo de la sede del Banco Central de la República Argentina, en Buenos Aires. (CASA ROSADA/Wikimedia Commons)"
-      },
-      {
-        "slug": "senado-dictamen-presupuesto-2027-universidades-11-billones",
-        "href": "notas/senado-dictamen-presupuesto-2027-universidades-11-billones.html",
+        "slug": "senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre",
+        "href": "notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html",
         "kicker": "Congreso · Presupuesto 2027",
-        "titulo": "El Senado busca dictaminar hoy el Presupuesto 2027 sin cambios, con la partida universitaria de $11 billones que votó Diputados",
-        "bajada": "La comisión de Presupuesto y Hacienda se reúne este jueves a las 12. La intención del oficialismo es llevar el proyecto al recinto el 17 de diciembre; el Gobierno rechaza el aumento para universidades y Milei no descarta vetos parciales.",
+        "titulo": "El Senado postergó el dictamen del Presupuesto 2027 hasta el jueves 10 y el oficialismo negocia una cifra intermedia para las universidades",
+        "bajada": "La comisión de Presupuesto y Hacienda pasó a un cuarto intermedio sin firmar el despacho. El Gobierno busca bajar la partida universitaria de $11 billones que votó Diputados; Hacienda advirtió que, con esos cambios, el superávit financiero de 0,2% del PBI pasaría a un déficit de 0,6%.",
         "imagen": "img/senado.jpg",
         "alt": "Recinto del Senado de la Nación Argentina",
-        "credito": "Imagen de archivo del recinto del Senado de la Nación. (Cacen Gymraeg/Wikimedia Commons)"
+        "credito": "Recinto del Senado de la Nación, donde el oficialismo aspira a votar el Presupuesto 2027 el 17 de diciembre. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
       },
       {
-        "slug": "boca-campeon-copa-argentina-2026-platense-3-0",
-        "href": "notas/boca-campeon-copa-argentina-2026-platense-3-0.html",
-        "kicker": "Fútbol · Copa Argentina",
-        "titulo": "Boca le ganó 3-0 a Platense en Santiago del Estero y es campeón de la Copa Argentina 2026",
-        "bajada": "Marcaron Villa en el primer tiempo y Velasco y Bareiro en el complemento, en el estadio Único Madre de Ciudades. El equipo de Rodolfo Arruabarrena llegó a la final tras eliminar a Vélez por penales, a Racing y a Banfield.",
-        "imagen": "img/bombonera.jpg",
-        "alt": "Vista del estadio Alberto J. Armando, La Bombonera, en Buenos Aires",
-        "credito": "Imagen de archivo del estadio Alberto J. Armando, La Bombonera. La final se jugó en Santiago del Estero. (Matibro/Wikimedia Commons)"
+        "slug": "pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3",
+        "href": "notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html",
+        "kicker": "Pobreza · Estadísticas",
+        "titulo": "La UCA estimó una pobreza por ingresos de 43,4% y el Gobierno respondió que la serie del INDEC, con 32,3%, es la referencia oficial",
+        "bajada": "El Observatorio de la Deuda Social midió además una indigencia de 9,8% en el tercer trimestre. El Ministerio de Capital Humano objetó el tamaño y el diseño de la muestra: 713 hogares efectivos frente a las 52.895 viviendas que relevó la EPH en el primer semestre.",
+        "imagen": "img/pobreza-indec-uca-2026.jpg",
+        "alt": "Gráfico de barras con la pobreza por ingresos según el INDEC (32,3%) y según el ODSA-UCA (43,4%)",
+        "credito": "Pobreza por ingresos según el INDEC (EPH, primer semestre de 2026) y según el ODSA-UCA (EDSA, tercer trimestre de 2026). Son mediciones con metodologías, muestras y períodos distintos. (Gráfico: Equipo GGM Data)"
       },
       {
-        "slug": "kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion",
-        "href": "notas/kim-jong-un-xi-jinping-visita-estado-pekin-sin-desnuclearizacion.html",
-        "kicker": "China · Corea del Norte",
-        "titulo": "Kim Jong-un cerró en Pekín su primera visita de Estado a China: acuerdos para profundizar la cooperación, sin menciones a la desnuclearización",
-        "bajada": "Es la primera visita de Estado de un líder norcoreano a China desde 1982. Xi Jinping y Kim se comprometieron a mantener contactos de alto nivel; los comunicados oficiales no hablaron de armas nucleares.",
-        "imagen": "img/gran-palacio-pueblo-pekin.jpg",
-        "alt": "Fachada del Gran Palacio del Pueblo, en la plaza de Tiananmen, Pekín",
-        "credito": "Imagen de archivo del Gran Palacio del Pueblo, sobre la plaza de Tiananmen, en Pekín. (N509FZ/Wikimedia Commons)"
+        "slug": "biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10",
+        "href": "notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html",
+        "kicker": "Córdoba · Biocombustibles",
+        "titulo": "Biocombustibles: la ley que impulsan Córdoba y Santa Fe consiguió dictamen en Diputados con 61 firmas y podría votarse a mediados de diciembre",
+        "bajada": "El texto, que ya tiene media sanción del Senado, lleva el corte de bioetanol al 15% y el de biodiésel al 10% al año de sancionada la ley. El PRO y el MID firmaron un dictamen de minoría por el cupo de las pymes de biodiésel.",
+        "imagen": "img/surtidor-combustible-chaco.jpg",
+        "alt": "Surtidor de combustible en una estación de servicio",
+        "credito": "Surtidor de combustible en una estación de servicio. El proyecto eleva la proporción de bioetanol en las naftas y de biodiésel en el gasoil. Imagen de archivo. (Horacio Cambeiro/Wikimedia Commons)"
+      },
+      {
+        "slug": "edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado",
+        "href": "notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html",
+        "kicker": "Venezuela",
+        "titulo": "Edmundo González volvió a Venezuela tras más de dos años de exilio en España y fue recibido por María Corina Machado",
+        "bajada": "El excandidato opositor llegó el jueves por la noche a Maiquetía en un vuelo comercial desde Madrid. No hizo declaraciones; en un mensaje grabado dijo que la etapa que vive el país «exige especial prudencia».",
+        "imagen": "img/aeropuerto-maiquetia-caracas.jpg",
+        "alt": "Terminal del Aeropuerto Internacional Simón Bolívar de Maiquetía, en Venezuela",
+        "credito": "Aeropuerto Internacional Simón Bolívar de Maiquetía, que sirve a Caracas. Imagen de archivo. (Wilfredo Rodríguez/Wikimedia Commons)"
+      },
+      {
+        "slug": "sub-17-argentina-4-2-croacia-salinas-cuartos-espana",
+        "href": "notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html",
+        "kicker": "Fútbol · Mundial Sub-17",
+        "titulo": "Mundial Sub-17: Argentina le ganó 4-2 a Croacia con tres goles de Facundo Salinas y jugará los cuartos de final ante España",
+        "bajada": "El delantero de Vélez entró en el entretiempo, con el equipo de Diego Placente abajo 2-1, y dio vuelta el partido en Qatar. El cruce con España será el lunes.",
+        "imagen": "img/estadio-khalifa-doha.jpg",
+        "alt": "Estadio Internacional Khalifa, en el complejo Aspire Zone de Doha",
+        "credito": "Estadio Internacional Khalifa, en el complejo deportivo Aspire Zone de Doha, sede del Mundial Sub-17. Imagen de archivo ilustrativa. (daly3d abd/Wikimedia Commons)"
       }
     ]
   }

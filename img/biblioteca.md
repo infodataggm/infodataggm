@@ -22,14 +22,14 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 | `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html` |
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html` |
 | `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html` |
-| `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html` |
+| `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html` |
 | `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
-| `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html` |
+| `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html` |
 | `pullaro.jpg` | política, santa fe, gobernadores, provincias | Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR) | CC BY-SA 2.5 AR | `portada (index.html)` |
 | `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
-| `palacio-san-martin.jpg` | diplomacia, cancillería, malvinas, política | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/rockhopper-contratistas-sea-lion.html` |
+| `palacio-san-martin.jpg` | diplomacia, cancillería, malvinas, política | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/rockhopper-contratistas-sea-lion.html`, `notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html` |
 | `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política, tidm, sea lion | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html` |
 | `villa-dolores.jpg` | córdoba, clima, granizo, traslasierra | Gabriel79 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/granizo-traslasierra.html` |
 | `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)` |
@@ -68,12 +68,12 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 | `la-maquinita-coworking-palermo.jpg` | tecnología, software, empleo, coworking, buenos aires, palermo | Ffmendez / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/software-argentino-estancamiento-empleo-demanda-ia.html` |
 | `antibioticos-uso-responsable-ram.jpg` | vida sana, salud, antibióticos, prevención, medicamentos | Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/antibioticos-uso-responsable-ram.html` |
 | `laboulaye-mamografo-esterilizacion-hospital-regional.jpg` | salud, córdoba, laboulaye, mamógrafo, hospital, archivo | Bill Branson / US National Cancer Institute (dominio público) | Dominio público | `portada (index.html)`, `notas/laboulaye-mamografo-esterilizacion-hospital-regional.html` |
-| `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html` |
+| `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html`, `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html` |
 | `elena-roger-libertador-cordoba.jpg` | artes, música, córdoba, teatro libertador, elena roger | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014 | CC BY-SA 3.0 | `portada (index.html)`, `notas/elena-roger-libertador-cordoba.html` |
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
 | `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html` |
-| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html` |
+| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
 | `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html`, `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html` |
@@ -145,6 +145,8 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/colapinto-las-vegas.html` — Franco Colapinto terminó sexto en Las Vegas y volvió a sumar puntos
   - `notas/colapinto-qatar-clasificacion-14.html` — Franco Colapinto clasificó 14° en Qatar y largará detrás de Gasly el domingo en Lusail
+  - `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html` — Colapinto fue 15° y 12° en las prácticas de Abu Dhabi y hoy clasifica en la última fecha de la temporada (05/12/2026)
+
 
 ### `grossi.jpg`
 
@@ -177,6 +179,8 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/sellos-propuesta-nacion-provincias-cordoba.html` — Sellos: la Nación ofreció compensar el 50% a las provincias que eliminen el impuesto (29/11/2026)
+  - `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html` — Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas (05/12/2026)
+
 
 ### `pullaro.jpg`
 
@@ -222,6 +226,8 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Palacio_San_Mart%C3%ADn_-_2019.jpg
 - **Uso:**
   - `notas/rockhopper-contratistas-sea-lion.html` — Rockhopper informó que dos contratistas del proyecto Sea Lion desistieron de participar
+  - `notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html` — Milei asumió la presidencia pro tempore del Mercosur y propuso tres prioridades: negociación con el mundo, libre comercio y lucha contra el crimen organizado (05/12/2026)
+
 
 ### `malvinas-monumento.jpg`
 
@@ -644,6 +650,8 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/mercados-cierre-semanal-27-noviembre.html` — El riesgo país cerró la semana en 960 puntos y el BCRA retomó la compra de dólares
+  - `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html` — El riesgo país bajó a 923 puntos y el BCRA cerró la semana con compras por USD 241 millones (05/12/2026)
+
 
 ### `elena-roger-libertador-cordoba.jpg`
 
@@ -698,6 +706,8 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/vencimiento-enero-caputo-fuentes-bcra.html` — Caputo detalló cómo se cubrirá el vencimiento de USD 4.400 millones de enero
+  - `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html` — REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6% (05/12/2026)
+
 
 ### `estadio-centenario-montevideo.jpg`
 
