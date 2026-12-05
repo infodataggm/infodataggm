@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
+Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 | `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)` |
 | `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html` |
 | `tesla.jpg` | tecnología, autos, tesla, negocios | Alexander-93 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesla-venta-online.html` |
-| `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html` |
+| `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html`, `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html` |
 | `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html` |
 | `hidratacion.jpg` | vida sana, calor, salud, prevención | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/recomendaciones-calor.html` |
 | `recoleta.jpg` | artes, cultura, buenos aires | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/fidba-cierre.html`, `notas/guia-cultural-semana.html` |
@@ -66,13 +66,13 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 | `candida-auris-buenos-aires-noviembre-2026.jpg` | salud, epidemiología, candida auris, hospitales, laboratorio | Shawn Lockhart / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/candida-auris-buenos-aires-noviembre-2026.html` |
 | `ormuz-petroleros-minas-iran-24-noviembre.jpg` | mundo, ormuz, irán, petróleo, omán, internacional | PLBechly / Wikimedia Commons (CC BY-SA 4.0), 07/01/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ormuz-petroleros-minas-iran-24-noviembre.html` |
 | `la-maquinita-coworking-palermo.jpg` | tecnología, software, empleo, coworking, buenos aires, palermo | Ffmendez / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/software-argentino-estancamiento-empleo-demanda-ia.html` |
-| `antibioticos-uso-responsable-ram.jpg` | vida sana, salud, antibióticos, prevención, medicamentos | Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/antibioticos-uso-responsable-ram.html` |
+| `antibioticos-uso-responsable-ram.jpg` | vida sana, salud, antibióticos, prevención, medicamentos | Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/antibioticos-uso-responsable-ram.html`, `notas/medicamentos-alto-costo-resolucion-1758-2026-dinadic.html` |
 | `laboulaye-mamografo-esterilizacion-hospital-regional.jpg` | salud, córdoba, laboulaye, mamógrafo, hospital, archivo | Bill Branson / US National Cancer Institute (dominio público) | Dominio público | `portada (index.html)`, `notas/laboulaye-mamografo-esterilizacion-hospital-regional.html` |
 | `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html`, `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html` |
 | `elena-roger-libertador-cordoba.jpg` | artes, música, córdoba, teatro libertador, elena roger | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014 | CC BY-SA 3.0 | `portada (index.html)`, `notas/elena-roger-libertador-cordoba.html` |
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
-| `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html` |
+| `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html` |
 | `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
@@ -86,6 +86,9 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 | `pobreza-indec-uca-2026.jpg` | economía, pobreza, indec, uca, estadísticas, gráfico | Gráfico: Equipo GGM Data, con datos del INDEC (EPH, primer semestre de 2026) y del ODSA-UCA (EDSA, tercer trimestre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html` |
 | `aeropuerto-maiquetia-caracas.jpg` | mundo, venezuela, caracas, maiquetía, aeropuerto, internacional | Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 3.0), recortada | CC BY-SA 3.0 | `portada (index.html)`, `notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html` |
 | `estadio-khalifa-doha.jpg` | deportes, fútbol, qatar, doha, estadio, aspire zone, mundial sub-17 | daly3d abd / Wikimedia Commons (CC BY 2.0), 16/05/2009, recortada | CC BY 2.0 | `portada (index.html)`, `notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html` |
+| `sarov-monasterio-nizhni-novgorod.jpg` | mundo, rusia, sarov, energía nuclear, internacional | Воропинова Наталья (Voropinova Natalya) / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `notas/sarov-accidente-centro-nuclear-cinco-muertos.html` |
+| `toyota-hilux-archivo.jpg` | negocios, industria, automotriz, toyota, hilux, zárate | Captainmorlypogi1959 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/toyota-hilux-novena-generacion-zarate-400-millones.html` |
+| `museo-emilio-caraffa-poeta-lugones.jpg` | artes, córdoba, ilustración, museo caraffa, centro cultural córdoba | Lassabias / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ilustrazo-festival-cordoba-feria-100-puestos.html` |
 
 ## Detalle por archivo
 
@@ -294,7 +297,7 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/dengue-casos-importados-cordoba.html` — Córdoba confirmó los primeros dos casos importados de dengue y activó las medidas de bloqueo
   - `notas/prevencion-dengue.html` — El Ministerio de Salud recuerda cómo prevenir el dengue al inicio de la temporada de calor
-
+  - `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html` — El Ministerio de Salud emitió recomendaciones para viajeros ante el aumento de dengue en la región
 ### `vacunacion.jpg`
 
 - **Etiquetas:** salud, vacunación, córdoba
@@ -627,7 +630,7 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/antibioticos-uso-responsable-ram.html` — Antibióticos: por qué no sirven para el resfrío y qué hábitos ayudan a que sigan funcionando
-
+  - `notas/medicamentos-alto-costo-resolucion-1758-2026-dinadic.html` — El Ministerio de Salud fijó plazos y nuevos controles para la cobertura de medicamentos de alto costo
 ### `laboulaye-mamografo-esterilizacion-hospital-regional.jpg`
 
 - **Etiquetas:** salud, córdoba, laboulaye, mamógrafo, hospital, archivo
@@ -695,7 +698,7 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/segunda-semana-ia-cierre-2026.html` — Cerró la segunda Semana de la IA: el Gobierno pidió pasar del potencial a resultados y las empresas mostraron usos en energía, industria y el agro
-
+  - `notas/personal-masia-plataforma-ia-empresa.html` — Personal lanzó MásIA, una plataforma propia de inteligencia artificial para todos sus equipos
 ### `bcra-edificio-reconquista.jpg`
 
 - **Etiquetas:** economía, bcra, banco central, deuda, reservas, buenos aires
@@ -839,3 +842,33 @@ Total: **66** imágenes catalogadas. Actualizado el 4 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html` — Mundial Sub-17: Argentina le ganó 4-2 a Croacia y jugará los cuartos ante España
+
+### `sarov-monasterio-nizhni-novgorod.jpg`
+
+- **Etiquetas:** mundo, rusia, sarov, energía nuclear, internacional
+- **Autor:** Воропинова Наталья (Voropinova Natalya) / Wikimedia Commons (CC BY-SA 4.0), recortada
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Колокольня Свято-Успенского мужского монастыря Саровская Пустынь. Город Саров, Нижегородская область.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8F_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8F_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C._%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2,_%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg
+- **Uso:**
+  - `notas/sarov-accidente-centro-nuclear-cinco-muertos.html` — Cinco personas murieron en un accidente en el centro nuclear de Sarov, Rusia
+
+### `toyota-hilux-archivo.jpg`
+
+- **Etiquetas:** negocios, industria, automotriz, toyota, hilux, zárate
+- **Autor:** Captainmorlypogi1959 / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Toyota Hilux 4x2 G 2019.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Toyota_Hilux_4x2_G_2019.jpg
+- **Uso:**
+  - `notas/toyota-hilux-novena-generacion-zarate-400-millones.html` — Toyota presentó en Zárate el inicio de producción de la novena generación de la Hilux
+
+### `museo-emilio-caraffa-poeta-lugones.jpg`
+
+- **Etiquetas:** artes, córdoba, ilustración, museo caraffa, centro cultural córdoba
+- **Autor:** Lassabias / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Cara principal del Museo Provincial de Bellas Artes Emilio Caraffa.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Cara_principal_del_Museo_Provincial_de_Bellas_Artes_Emilio_Caraffa.JPG
+- **Uso:**
+  - `notas/ilustrazo-festival-cordoba-feria-100-puestos.html` — Ilustrazo, el festival de ilustración de Córdoba, continúa este sábado y domingo en el Centro Cultural Córdoba
