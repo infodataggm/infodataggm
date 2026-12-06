@@ -415,6 +415,15 @@
       "posted_at": "2026-12-05T13:40:46-03:00"
     },
     {
+      "slug": "tapa-2026-12-06",
+      "text": "La tapa de hoy de InfoDataGGM 📰 domingo 6 de diciembre de 2026\n\nhttps://infodataggm.ar",
+      "status": "pending",
+      "posted_id": null,
+      "posted_at": null,
+      "image": "data/tapa_hoy.png",
+      "tipo": "tapa"
+    },
+    {
       "slug": "milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027",
       "text": "Milei cerró en Rosario el congreso de la juventud de La Libertad Avanza: dijo que buscará ganar «en primera vuelta» en 2027, prometió bajar impuestos sin déficit y habló de reelección hasta 2031.\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html",
       "status": "pending",
