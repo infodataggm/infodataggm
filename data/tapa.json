@@ -1,54 +1,54 @@
 {
-  "edicion": "2026-12-05",
+  "edicion": "2026-12-06",
   "lead": {
-    "slug": "milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades",
-    "href": "notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html",
-    "kicker": "Mercosur · Cumbre de Montevideo",
-    "titulo": "Milei asumió la presidencia pro tempore del Mercosur y propuso tres prioridades: negociación con el mundo, libre comercio y lucha contra el crimen organizado",
-    "bajada": "Uruguay traspasó el mando del bloque a la Argentina en la LXIX Cumbre de Jefes de Estado, celebrada el viernes en Montevideo. El Presidente planteó revisar el arancel externo común y ratificó el reclamo por Malvinas.",
-    "imagen": "img/palacio-san-martin.jpg",
-    "alt": "Fachada del Palacio San Martín, sede ceremonial de la Cancillería argentina",
-    "credito": "Palacio San Martín, sede ceremonial de la Cancillería argentina. Imagen de archivo ilustrativa. (Cacen Gymraeg/Wikimedia Commons)"
+    "slug": "milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027",
+    "href": "notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html",
+    "kicker": "Política · La Libertad Avanza",
+    "titulo": "Milei cerró en Rosario el congreso de la juventud libertaria y anticipó que buscará ganar «en primera vuelta» en 2027",
+    "bajada": "En un discurso de 53 minutos en el Parque España, el Presidente reivindicó su gestión económica, prometió seguir bajando impuestos sin déficit fiscal y habló de una reelección que lo lleve hasta 2031.",
+    "imagen": "img/milei-bullrich.jpg",
+    "alt": "Javier Milei en un acto en la Casa Rosada",
+    "credito": "Imagen de archivo de Javier Milei y Patricia Bullrich, en Casa Rosada. (CASA ROSADA)"
   },
   "secundarias": [
     {
-      "slug": "rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6",
-      "href": "notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html",
-      "kicker": "BCRA · Expectativas de mercado",
-      "titulo": "REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6%",
-      "bajada": "El Relevamiento de Expectativas de Mercado de noviembre estimó una inflación de 1,8% para el mes, un dólar mayorista promedio de $1.616 en diciembre y una desocupación de 7,8% en el cuarto trimestre.",
-      "imagen": "img/bcra-edificio-reconquista.jpg",
-      "alt": "Edificio del Banco Central de la República Argentina en la calle Reconquista",
-      "credito": "Sede del Banco Central de la República Argentina, que elabora mensualmente el REM. Imagen de archivo. (Casa Rosada/Wikimedia Commons)"
+      "slug": "ypf-buffer-precios-garrafas-descuento-10-app",
+      "href": "notas/ypf-buffer-precios-garrafas-descuento-10-app.html",
+      "kicker": "Energía · Gas envasado",
+      "titulo": "YPF extendió a las garrafas su sistema de «buffer de precios» para evitar que la volatilidad internacional llegue de golpe al consumidor",
+      "bajada": "El esquema, que la petrolera aplica a la nafta y al gasoil desde abril, rige desde este sábado. Quienes compren la garrafa por la aplicación de YPF tendrán un 10% de descuento adicional.",
+      "imagen": "img/surtidor-combustible-chaco.jpg",
+      "alt": "Surtidor de combustible en una estación de servicio",
+      "credito": "Surtidor de combustible en una estación de servicio. YPF aplica el mismo sistema de amortiguación de precios a la nafta y el gasoil. Imagen de archivo. (Horacio Cambeiro/Wikimedia Commons)"
     },
     {
-      "slug": "riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251",
-      "href": "notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html",
-      "kicker": "Mercados · Cierre semanal",
-      "titulo": "El riesgo país bajó a 923 puntos y el BCRA cerró la semana con compras por USD 241 millones",
-      "bajada": "El indicador de JP Morgan cayó 61 puntos el viernes. Las reservas brutas subieron a USD 49.251 millones y el dólar mayorista marcó un nuevo máximo nominal de $1.621.",
-      "imagen": "img/bolsa-comercio-buenos-aires.jpg",
-      "alt": "Edificio de la Bolsa de Comercio de Buenos Aires",
-      "credito": "Bolsa de Comercio de Buenos Aires. Imagen de archivo. (Antonio García/Wikimedia Commons)"
+      "slug": "emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027",
+      "href": "notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html",
+      "kicker": "Patagonia · Parques Nacionales",
+      "titulo": "Emergencia ígnea en los Parques Nacionales de la Patagonia: prohíben hacer fuego hasta el 30 de abril de 2027",
+      "bajada": "La Administración de Parques Nacionales aprobó la medida ante el pronóstico de un verano con El Niño, lluvias por debajo de lo normal y temperaturas superiores a las históricas. Las infracciones tendrán las sanciones máximas y denuncia penal.",
+      "imagen": "img/parque-nacional-nahuel-huapi.jpg",
+      "alt": "Bosque y lago en el Parque Nacional Nahuel Huapi",
+      "credito": "Bosque y lago en el Parque Nacional Nahuel Huapi, uno de los alcanzados por la emergencia ígnea. Imagen de archivo de 1994. (LBM1948/Wikimedia Commons)"
     }
   ],
   "abajo": [
     {
-      "slug": "cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora",
-      "href": "notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html",
-      "kicker": "Córdoba · Obra pública local",
-      "titulo": "Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas",
-      "bajada": "El gobernador Martín Llaryora entregó anticipos por $3.128,5 millones a intendentes y jefes comunales. El programa Córdoba Hogar prevé 124 viviendas en 26 localidades.",
-      "imagen": "img/llaryora.jpg",
-      "alt": "Retrato del gobernador de Córdoba, Martín Llaryora",
-      "credito": "Martín Llaryora, gobernador de Córdoba. Imagen de archivo. (Gobierno argentino/Wikimedia Commons)"
+      "slug": "araghchi-doha-forum-ormuz-siete-condiciones-dialogo-golfo",
+      "href": "notas/araghchi-doha-forum-ormuz-siete-condiciones-dialogo-golfo.html",
+      "kicker": "Medio Oriente · Estrecho de Ormuz",
+      "titulo": "Irán ratificó en el Foro de Doha sus condiciones para reabrir Ormuz y dijo que inició un diálogo con los países del Golfo",
+      "bajada": "El canciller Abbas Araghchi afirmó que «el camino está abierto» si Estados Unidos acepta las demandas iraníes, describió la situación como «muy peligrosa» y propuso un nuevo esquema de seguridad regional.",
+      "imagen": "img/ormuz-petroleros-minas-iran-24-noviembre.jpg",
+      "alt": "Imagen de archivo de la península de Musandam, en Omán, sobre la orilla del estrecho de Ormuz",
+      "credito": "Imagen de archivo de la península de Musandam, en Omán, sobre la orilla del estrecho de Ormuz, el 7 de enero de 2017. (PLBechly/Wikimedia Commons, CC BY-SA 4.0)"
     },
     {
-      "slug": "colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado",
-      "href": "notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html",
+      "slug": "colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10",
+      "href": "notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html",
       "kicker": "Fórmula 1 · GP de Abu Dhabi",
-      "titulo": "Colapinto fue 15° y 12° en las prácticas de Abu Dhabi y hoy clasifica en la última fecha de la temporada",
-      "bajada": "El piloto de Alpine mejoró más de un segundo entre la primera y la segunda sesión en Yas Marina. La clasificación será a las 11 y la carrera, el domingo a las 10 (hora argentina).",
+      "titulo": "Colapinto largará 13° en Abu Dhabi, la última carrera de la temporada, que tendrá a Isack Hadjar en la pole",
+      "bajada": "El piloto de Alpine quedó eliminado en la Q2, a dos puestos de Pierre Gasly. La carrera en Yas Marina se corre este domingo a las 10, hora argentina.",
       "imagen": "img/colapinto.jpg",
       "alt": "Franco Colapinto al volante del Alpine en una sesión de clasificación",
       "credito": "Imagen de archivo de Franco Colapinto en el Gran Premio de China 2026. (Liauzh/Wikimedia Commons)"
@@ -56,108 +56,108 @@
   ],
   "notas_hoy": [
     {
-      "slug": "milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades",
-      "href": "notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html",
-      "kicker": "Mercosur · Cumbre de Montevideo",
-      "titulo": "Milei asumió la presidencia pro tempore del Mercosur y propuso tres prioridades: negociación con el mundo, libre comercio y lucha contra el crimen organizado",
-      "bajada": "Uruguay traspasó el mando del bloque a la Argentina en la LXIX Cumbre de Jefes de Estado, celebrada el viernes en Montevideo. El Presidente planteó revisar el arancel externo común y ratificó el reclamo por Malvinas.",
-      "imagen": "img/palacio-san-martin.jpg",
-      "alt": "Fachada del Palacio San Martín, sede ceremonial de la Cancillería argentina",
-      "credito": "Palacio San Martín, sede ceremonial de la Cancillería argentina. Imagen de archivo ilustrativa. (Cacen Gymraeg/Wikimedia Commons)"
+      "slug": "milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027",
+      "href": "notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html",
+      "kicker": "Política · La Libertad Avanza",
+      "titulo": "Milei cerró en Rosario el congreso de la juventud libertaria y anticipó que buscará ganar «en primera vuelta» en 2027",
+      "bajada": "En un discurso de 53 minutos en el Parque España, el Presidente reivindicó su gestión económica, prometió seguir bajando impuestos sin déficit fiscal y habló de una reelección que lo lleve hasta 2031.",
+      "imagen": "img/milei-bullrich.jpg",
+      "alt": "Javier Milei en un acto en la Casa Rosada",
+      "credito": "Imagen de archivo de Javier Milei y Patricia Bullrich, en Casa Rosada. (CASA ROSADA)"
     },
     {
-      "slug": "rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6",
-      "href": "notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html",
-      "kicker": "BCRA · Expectativas de mercado",
-      "titulo": "REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6%",
-      "bajada": "El Relevamiento de Expectativas de Mercado de noviembre estimó una inflación de 1,8% para el mes, un dólar mayorista promedio de $1.616 en diciembre y una desocupación de 7,8% en el cuarto trimestre.",
-      "imagen": "img/bcra-edificio-reconquista.jpg",
-      "alt": "Edificio del Banco Central de la República Argentina en la calle Reconquista",
-      "credito": "Sede del Banco Central de la República Argentina, que elabora mensualmente el REM. Imagen de archivo. (Casa Rosada/Wikimedia Commons)"
+      "slug": "ypf-buffer-precios-garrafas-descuento-10-app",
+      "href": "notas/ypf-buffer-precios-garrafas-descuento-10-app.html",
+      "kicker": "Energía · Gas envasado",
+      "titulo": "YPF extendió a las garrafas su sistema de «buffer de precios» para evitar que la volatilidad internacional llegue de golpe al consumidor",
+      "bajada": "El esquema, que la petrolera aplica a la nafta y al gasoil desde abril, rige desde este sábado. Quienes compren la garrafa por la aplicación de YPF tendrán un 10% de descuento adicional.",
+      "imagen": "img/surtidor-combustible-chaco.jpg",
+      "alt": "Surtidor de combustible en una estación de servicio",
+      "credito": "Surtidor de combustible en una estación de servicio. YPF aplica el mismo sistema de amortiguación de precios a la nafta y el gasoil. Imagen de archivo. (Horacio Cambeiro/Wikimedia Commons)"
     },
     {
-      "slug": "riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251",
-      "href": "notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html",
-      "kicker": "Mercados · Cierre semanal",
-      "titulo": "El riesgo país bajó a 923 puntos y el BCRA cerró la semana con compras por USD 241 millones",
-      "bajada": "El indicador de JP Morgan cayó 61 puntos el viernes. Las reservas brutas subieron a USD 49.251 millones y el dólar mayorista marcó un nuevo máximo nominal de $1.621.",
-      "imagen": "img/bolsa-comercio-buenos-aires.jpg",
-      "alt": "Edificio de la Bolsa de Comercio de Buenos Aires",
-      "credito": "Bolsa de Comercio de Buenos Aires. Imagen de archivo. (Antonio García/Wikimedia Commons)"
+      "slug": "emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027",
+      "href": "notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html",
+      "kicker": "Patagonia · Parques Nacionales",
+      "titulo": "Emergencia ígnea en los Parques Nacionales de la Patagonia: prohíben hacer fuego hasta el 30 de abril de 2027",
+      "bajada": "La Administración de Parques Nacionales aprobó la medida ante el pronóstico de un verano con El Niño, lluvias por debajo de lo normal y temperaturas superiores a las históricas. Las infracciones tendrán las sanciones máximas y denuncia penal.",
+      "imagen": "img/parque-nacional-nahuel-huapi.jpg",
+      "alt": "Bosque y lago en el Parque Nacional Nahuel Huapi",
+      "credito": "Bosque y lago en el Parque Nacional Nahuel Huapi, uno de los alcanzados por la emergencia ígnea. Imagen de archivo de 1994. (LBM1948/Wikimedia Commons)"
     },
     {
-      "slug": "cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora",
-      "href": "notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html",
-      "kicker": "Córdoba · Obra pública local",
-      "titulo": "Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas",
-      "bajada": "El gobernador Martín Llaryora entregó anticipos por $3.128,5 millones a intendentes y jefes comunales. El programa Córdoba Hogar prevé 124 viviendas en 26 localidades.",
-      "imagen": "img/llaryora.jpg",
-      "alt": "Retrato del gobernador de Córdoba, Martín Llaryora",
-      "credito": "Martín Llaryora, gobernador de Córdoba. Imagen de archivo. (Gobierno argentino/Wikimedia Commons)"
+      "slug": "araghchi-doha-forum-ormuz-siete-condiciones-dialogo-golfo",
+      "href": "notas/araghchi-doha-forum-ormuz-siete-condiciones-dialogo-golfo.html",
+      "kicker": "Medio Oriente · Estrecho de Ormuz",
+      "titulo": "Irán ratificó en el Foro de Doha sus condiciones para reabrir Ormuz y dijo que inició un diálogo con los países del Golfo",
+      "bajada": "El canciller Abbas Araghchi afirmó que «el camino está abierto» si Estados Unidos acepta las demandas iraníes, describió la situación como «muy peligrosa» y propuso un nuevo esquema de seguridad regional.",
+      "imagen": "img/ormuz-petroleros-minas-iran-24-noviembre.jpg",
+      "alt": "Imagen de archivo de la península de Musandam, en Omán, sobre la orilla del estrecho de Ormuz",
+      "credito": "Imagen de archivo de la península de Musandam, en Omán, sobre la orilla del estrecho de Ormuz, el 7 de enero de 2017. (PLBechly/Wikimedia Commons, CC BY-SA 4.0)"
     },
     {
-      "slug": "colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado",
-      "href": "notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html",
+      "slug": "colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10",
+      "href": "notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html",
       "kicker": "Fórmula 1 · GP de Abu Dhabi",
-      "titulo": "Colapinto fue 15° y 12° en las prácticas de Abu Dhabi y hoy clasifica en la última fecha de la temporada",
-      "bajada": "El piloto de Alpine mejoró más de un segundo entre la primera y la segunda sesión en Yas Marina. La clasificación será a las 11 y la carrera, el domingo a las 10 (hora argentina).",
+      "titulo": "Colapinto largará 13° en Abu Dhabi, la última carrera de la temporada, que tendrá a Isack Hadjar en la pole",
+      "bajada": "El piloto de Alpine quedó eliminado en la Q2, a dos puestos de Pierre Gasly. La carrera en Yas Marina se corre este domingo a las 10, hora argentina.",
       "imagen": "img/colapinto.jpg",
       "alt": "Franco Colapinto al volante del Alpine en una sesión de clasificación",
       "credito": "Imagen de archivo de Franco Colapinto en el Gran Premio de China 2026. (Liauzh/Wikimedia Commons)"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-04",
+    "edicion": "2026-12-05",
     "notas": [
       {
-        "slug": "senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre",
-        "href": "notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html",
-        "kicker": "Congreso · Presupuesto 2027",
-        "titulo": "El Senado postergó el dictamen del Presupuesto 2027 hasta el jueves 10 y el oficialismo negocia una cifra intermedia para las universidades",
-        "bajada": "La comisión de Presupuesto y Hacienda pasó a un cuarto intermedio sin firmar el despacho. El Gobierno busca bajar la partida universitaria de $11 billones que votó Diputados; Hacienda advirtió que, con esos cambios, el superávit financiero de 0,2% del PBI pasaría a un déficit de 0,6%.",
-        "imagen": "img/senado.jpg",
-        "alt": "Recinto del Senado de la Nación Argentina",
-        "credito": "Recinto del Senado de la Nación, donde el oficialismo aspira a votar el Presupuesto 2027 el 17 de diciembre. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
+        "slug": "milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades",
+        "href": "notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html",
+        "kicker": "Mercosur · Cumbre de Montevideo",
+        "titulo": "Milei asumió la presidencia pro tempore del Mercosur y propuso tres prioridades: negociación con el mundo, libre comercio y lucha contra el crimen organizado",
+        "bajada": "Uruguay traspasó el mando del bloque a la Argentina en la LXIX Cumbre de Jefes de Estado, celebrada el viernes en Montevideo. El Presidente planteó revisar el arancel externo común y ratificó el reclamo por Malvinas.",
+        "imagen": "img/palacio-san-martin.jpg",
+        "alt": "Fachada del Palacio San Martín, sede ceremonial de la Cancillería argentina",
+        "credito": "Palacio San Martín, sede ceremonial de la Cancillería argentina. Imagen de archivo ilustrativa. (Cacen Gymraeg/Wikimedia Commons)"
       },
       {
-        "slug": "pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3",
-        "href": "notas/pobreza-uca-43-4-tercer-trimestre-gobierno-defiende-indec-32-3.html",
-        "kicker": "Pobreza · Estadísticas",
-        "titulo": "La UCA estimó una pobreza por ingresos de 43,4% y el Gobierno respondió que la serie del INDEC, con 32,3%, es la referencia oficial",
-        "bajada": "El Observatorio de la Deuda Social midió además una indigencia de 9,8% en el tercer trimestre. El Ministerio de Capital Humano objetó el tamaño y el diseño de la muestra: 713 hogares efectivos frente a las 52.895 viviendas que relevó la EPH en el primer semestre.",
-        "imagen": "img/pobreza-indec-uca-2026.jpg",
-        "alt": "Gráfico de barras con la pobreza por ingresos según el INDEC (32,3%) y según el ODSA-UCA (43,4%)",
-        "credito": "Pobreza por ingresos según el INDEC (EPH, primer semestre de 2026) y según el ODSA-UCA (EDSA, tercer trimestre de 2026). Son mediciones con metodologías, muestras y períodos distintos. (Gráfico: Equipo GGM Data)"
+        "slug": "rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6",
+        "href": "notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html",
+        "kicker": "BCRA · Expectativas de mercado",
+        "titulo": "REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6%",
+        "bajada": "El Relevamiento de Expectativas de Mercado de noviembre estimó una inflación de 1,8% para el mes, un dólar mayorista promedio de $1.616 en diciembre y una desocupación de 7,8% en el cuarto trimestre.",
+        "imagen": "img/bcra-edificio-reconquista.jpg",
+        "alt": "Edificio del Banco Central de la República Argentina en la calle Reconquista",
+        "credito": "Sede del Banco Central de la República Argentina, que elabora mensualmente el REM. Imagen de archivo. (Casa Rosada/Wikimedia Commons)"
       },
       {
-        "slug": "biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10",
-        "href": "notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html",
-        "kicker": "Córdoba · Biocombustibles",
-        "titulo": "Biocombustibles: la ley que impulsan Córdoba y Santa Fe consiguió dictamen en Diputados con 61 firmas y podría votarse a mediados de diciembre",
-        "bajada": "El texto, que ya tiene media sanción del Senado, lleva el corte de bioetanol al 15% y el de biodiésel al 10% al año de sancionada la ley. El PRO y el MID firmaron un dictamen de minoría por el cupo de las pymes de biodiésel.",
-        "imagen": "img/surtidor-combustible-chaco.jpg",
-        "alt": "Surtidor de combustible en una estación de servicio",
-        "credito": "Surtidor de combustible en una estación de servicio. El proyecto eleva la proporción de bioetanol en las naftas y de biodiésel en el gasoil. Imagen de archivo. (Horacio Cambeiro/Wikimedia Commons)"
+        "slug": "riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251",
+        "href": "notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html",
+        "kicker": "Mercados · Cierre semanal",
+        "titulo": "El riesgo país bajó a 923 puntos y el BCRA cerró la semana con compras por USD 241 millones",
+        "bajada": "El indicador de JP Morgan cayó 61 puntos el viernes. Las reservas brutas subieron a USD 49.251 millones y el dólar mayorista marcó un nuevo máximo nominal de $1.621.",
+        "imagen": "img/bolsa-comercio-buenos-aires.jpg",
+        "alt": "Edificio de la Bolsa de Comercio de Buenos Aires",
+        "credito": "Bolsa de Comercio de Buenos Aires. Imagen de archivo. (Antonio García/Wikimedia Commons)"
       },
       {
-        "slug": "edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado",
-        "href": "notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html",
-        "kicker": "Venezuela",
-        "titulo": "Edmundo González volvió a Venezuela tras más de dos años de exilio en España y fue recibido por María Corina Machado",
-        "bajada": "El excandidato opositor llegó el jueves por la noche a Maiquetía en un vuelo comercial desde Madrid. No hizo declaraciones; en un mensaje grabado dijo que la etapa que vive el país «exige especial prudencia».",
-        "imagen": "img/aeropuerto-maiquetia-caracas.jpg",
-        "alt": "Terminal del Aeropuerto Internacional Simón Bolívar de Maiquetía, en Venezuela",
-        "credito": "Aeropuerto Internacional Simón Bolívar de Maiquetía, que sirve a Caracas. Imagen de archivo. (Wilfredo Rodríguez/Wikimedia Commons)"
+        "slug": "cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora",
+        "href": "notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html",
+        "kicker": "Córdoba · Obra pública local",
+        "titulo": "Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas",
+        "bajada": "El gobernador Martín Llaryora entregó anticipos por $3.128,5 millones a intendentes y jefes comunales. El programa Córdoba Hogar prevé 124 viviendas en 26 localidades.",
+        "imagen": "img/llaryora.jpg",
+        "alt": "Retrato del gobernador de Córdoba, Martín Llaryora",
+        "credito": "Martín Llaryora, gobernador de Córdoba. Imagen de archivo. (Gobierno argentino/Wikimedia Commons)"
       },
       {
-        "slug": "sub-17-argentina-4-2-croacia-salinas-cuartos-espana",
-        "href": "notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html",
-        "kicker": "Fútbol · Mundial Sub-17",
-        "titulo": "Mundial Sub-17: Argentina le ganó 4-2 a Croacia con tres goles de Facundo Salinas y jugará los cuartos de final ante España",
-        "bajada": "El delantero de Vélez entró en el entretiempo, con el equipo de Diego Placente abajo 2-1, y dio vuelta el partido en Qatar. El cruce con España será el lunes.",
-        "imagen": "img/estadio-khalifa-doha.jpg",
-        "alt": "Estadio Internacional Khalifa, en el complejo Aspire Zone de Doha",
-        "credito": "Estadio Internacional Khalifa, en el complejo deportivo Aspire Zone de Doha, sede del Mundial Sub-17. Imagen de archivo ilustrativa. (daly3d abd/Wikimedia Commons)"
+        "slug": "colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado",
+        "href": "notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html",
+        "kicker": "Fórmula 1 · GP de Abu Dhabi",
+        "titulo": "Colapinto fue 15° y 12° en las prácticas de Abu Dhabi y hoy clasifica en la última fecha de la temporada",
+        "bajada": "El piloto de Alpine mejoró más de un segundo entre la primera y la segunda sesión en Yas Marina. La clasificación será a las 11 y la carrera, el domingo a las 10 (hora argentina).",
+        "imagen": "img/colapinto.jpg",
+        "alt": "Franco Colapinto al volante del Alpine en una sesión de clasificación",
+        "credito": "Imagen de archivo de Franco Colapinto en el Gran Premio de China 2026. (Liauzh/Wikimedia Commons)"
       }
     ]
   }

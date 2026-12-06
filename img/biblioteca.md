@@ -12,17 +12,17 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
+Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
 | `firma-guillermo.jpg` | firma, redacción, portada | Guillermo Monzón / InfoDataGGM | Foto propia | `index.html` (tapa) |
 | `firma-yuliana.jpg` | firma, redacción, portada | InfoDataGGM | Archivo InfoDataGGM | `index.html` (tapa) |
-| `milei-bullrich.jpg` | política, gobierno, congreso | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/tregua-paso-congreso.html` |
+| `milei-bullrich.jpg` | política, gobierno, congreso | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/tregua-paso-congreso.html`, `notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html` |
 | `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html` |
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html` |
 | `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html` |
-| `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html` |
+| `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html`, `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html` |
 | `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
 | `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html` |
@@ -64,7 +64,7 @@ Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
 | `instituto-river-cuartos-alta-cordoba.jpg` | deportes, fútbol, instituto, córdoba, alta córdoba, estadio | Javier Zengaro / Wikimedia Commons (CC BY-SA 4.0), 23/03/2007 | CC BY-SA 4.0 | `portada (index.html)`, `notas/instituto-river-cuartos-alta-cordoba.html` |
 | `pulso-urbano-2026.jpg` | artes, danza, córdoba, teatro comedia, cultura, pulso urbano | Santi Cba / Wikimedia Commons (CC0), julio de 2023 | CC0 | `portada (index.html)`, `notas/pulso-urbano-2026.html` |
 | `candida-auris-buenos-aires-noviembre-2026.jpg` | salud, epidemiología, candida auris, hospitales, laboratorio | Shawn Lockhart / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/candida-auris-buenos-aires-noviembre-2026.html` |
-| `ormuz-petroleros-minas-iran-24-noviembre.jpg` | mundo, ormuz, irán, petróleo, omán, internacional | PLBechly / Wikimedia Commons (CC BY-SA 4.0), 07/01/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ormuz-petroleros-minas-iran-24-noviembre.html` |
+| `ormuz-petroleros-minas-iran-24-noviembre.jpg` | mundo, ormuz, irán, petróleo, omán, internacional | PLBechly / Wikimedia Commons (CC BY-SA 4.0), 07/01/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ormuz-petroleros-minas-iran-24-noviembre.html`, `notas/araghchi-doha-forum-ormuz-siete-condiciones-dialogo-golfo.html` |
 | `la-maquinita-coworking-palermo.jpg` | tecnología, software, empleo, coworking, buenos aires, palermo | Ffmendez / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/software-argentino-estancamiento-empleo-demanda-ia.html` |
 | `antibioticos-uso-responsable-ram.jpg` | vida sana, salud, antibióticos, prevención, medicamentos | Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/antibioticos-uso-responsable-ram.html`, `notas/medicamentos-alto-costo-resolucion-1758-2026-dinadic.html` |
 | `laboulaye-mamografo-esterilizacion-hospital-regional.jpg` | salud, córdoba, laboulaye, mamógrafo, hospital, archivo | Bill Branson / US National Cancer Institute (dominio público) | Dominio público | `portada (index.html)`, `notas/laboulaye-mamografo-esterilizacion-hospital-regional.html` |
@@ -76,7 +76,7 @@ Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
 | `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
-| `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html`, `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html` |
+| `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html`, `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html`, `notas/ypf-buffer-precios-garrafas-descuento-10-app.html` |
 | `motoniveladora-vial.jpg` | provincias, vialidad, maquinaria vial, caminos, rutas, obra pública | Tano4595 / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/entre-rios-vialidad-reparar-o-comprar-maquinas.html` |
 | `congreso-diputados-madrid.jpg` | mundo, españa, madrid, congreso, elecciones, política internacional | AMPERIO / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/espana-elecciones-pp-vox-mayoria-absoluta.html` |
 | `medidor-gas-bonificaciones-diciembre.jpg` | economía, tarifas, gas, luz, subsidios, energía, buenos aires | Defensoría del Pueblo de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/bonificaciones-luz-gas-diciembre-resolucion-327-2026.html` |
@@ -89,6 +89,7 @@ Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
 | `sarov-monasterio-nizhni-novgorod.jpg` | mundo, rusia, sarov, energía nuclear, internacional | Воропинова Наталья (Voropinova Natalya) / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `notas/sarov-accidente-centro-nuclear-cinco-muertos.html` |
 | `toyota-hilux-archivo.jpg` | negocios, industria, automotriz, toyota, hilux, zárate | Captainmorlypogi1959 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/toyota-hilux-novena-generacion-zarate-400-millones.html` |
 | `museo-emilio-caraffa-poeta-lugones.jpg` | artes, córdoba, ilustración, museo caraffa, centro cultural córdoba | Lassabias / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ilustrazo-festival-cordoba-feria-100-puestos.html` |
+| `parque-nacional-nahuel-huapi.jpg` | provincias, patagonia, parques nacionales, nahuel huapi, bosque, lago, incendios | LBM1948 / Wikimedia Commons (CC BY-SA 4.0), 1994 | CC BY-SA 4.0 | `portada (index.html)`, `notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html` |
 
 ## Detalle por archivo
 
@@ -101,6 +102,7 @@ Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:MileiBullrich.jpg
 - **Uso:**
   - `notas/tregua-paso-congreso.html` — El Gobierno concentra la última semana de sesiones en la suspensión de las PASO
+  - `notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html` — Milei cerró en Rosario el congreso de la juventud libertaria
 
 ### `senado.jpg`
 
@@ -149,6 +151,7 @@ Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
   - `notas/colapinto-las-vegas.html` — Franco Colapinto terminó sexto en Las Vegas y volvió a sumar puntos
   - `notas/colapinto-qatar-clasificacion-14.html` — Franco Colapinto clasificó 14° en Qatar y largará detrás de Gasly el domingo en Lusail
   - `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html` — Colapinto fue 15° y 12° en las prácticas de Abu Dhabi y hoy clasifica en la última fecha de la temporada (05/12/2026)
+  - `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html` — Colapinto largará 13° en Abu Dhabi
 
 
 ### `grossi.jpg`
@@ -608,6 +611,7 @@ Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/ormuz-petroleros-minas-iran-24-noviembre.html` — Irán afirma que tres petroleros escoltados por EE.UU. chocaron con minas en Ormuz, un relato que las agencias no pudieron verificar
+  - `notas/araghchi-doha-forum-ormuz-siete-condiciones-dialogo-golfo.html` — Irán ratificó en el Foro de Doha sus condiciones para reabrir Ormuz
 
 ### `la-maquinita-coworking-palermo.jpg`
 
@@ -745,6 +749,7 @@ Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/combustibles-postergacion-impuestos-enero-2027.html` — El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil
   - `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html` — Biocombustibles: dictamen en Diputados con 61 firmas (04/12/2026)
+  - `notas/ypf-buffer-precios-garrafas-descuento-10-app.html` — YPF extendió a las garrafas su sistema de buffer de precios
 
 ### `motoniveladora-vial.jpg`
 
@@ -872,3 +877,14 @@ Total: **69** imágenes catalogadas. Actualizado el 5 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Cara_principal_del_Museo_Provincial_de_Bellas_Artes_Emilio_Caraffa.JPG
 - **Uso:**
   - `notas/ilustrazo-festival-cordoba-feria-100-puestos.html` — Ilustrazo, el festival de ilustración de Córdoba, continúa este sábado y domingo en el Centro Cultural Córdoba
+
+### `parque-nacional-nahuel-huapi.jpg`
+
+- **Etiquetas:** provincias, patagonia, parques nacionales, nahuel huapi, bosque, lago, incendios
+- **Autor:** LBM1948 / Wikimedia Commons (CC BY-SA 4.0), 1994
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Parque Nacional Nahuel Huapi 1994 04.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Parque_Nacional_Nahuel_Huapi_1994_04.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html` — Emergencia ígnea en los Parques Nacionales de la Patagonia

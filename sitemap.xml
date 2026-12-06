@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://infodataggm.ar/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -639,6 +639,36 @@
   <url>
     <loc>https://infodataggm.ar/notas/ilustrazo-festival-cordoba-feria-100-puestos.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/ypf-buffer-precios-garrafas-descuento-10-app.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/araghchi-doha-forum-ormuz-siete-condiciones-dialogo-golfo.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
