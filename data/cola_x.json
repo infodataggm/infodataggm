@@ -1,5 +1,5 @@
 {
-  "last_posted_at": "2026-12-05T13:40:46-03:00",
+  "last_posted_at": "2026-12-06T08:00:38-03:00",
   "items": [
     {
       "slug": "vencimiento-enero-caputo-fuentes-bcra",
@@ -417,9 +417,9 @@
     {
       "slug": "tapa-2026-12-06",
       "text": "La tapa de hoy de InfoDataGGM 📰 domingo 6 de diciembre de 2026\n\nhttps://infodataggm.ar",
-      "status": "pending",
-      "posted_id": null,
-      "posted_at": null,
+      "status": "posted",
+      "posted_id": "2129531469475582213",
+      "posted_at": "2026-12-06T08:00:38-03:00",
       "image": "data/tapa_hoy.png",
       "tipo": "tapa"
     },
