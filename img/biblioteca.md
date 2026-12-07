@@ -12,17 +12,17 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
+Total: **71** imágenes catalogadas. Actualizado el 7 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
 | `firma-guillermo.jpg` | firma, redacción, portada | Guillermo Monzón / InfoDataGGM | Foto propia | `index.html` (tapa) |
 | `firma-yuliana.jpg` | firma, redacción, portada | InfoDataGGM | Archivo InfoDataGGM | `index.html` (tapa) |
 | `milei-bullrich.jpg` | política, gobierno, congreso | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/tregua-paso-congreso.html`, `notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html` |
-| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html` |
+| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html`, `notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html` |
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html` |
 | `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html` |
-| `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html`, `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html` |
+| `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html`, `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html`, `notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html` |
 | `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
 | `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html` |
@@ -49,7 +49,7 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
 | `proximamente.jpg` | placeholder, sitio | InfoDataGGM | Imagen propia (InfoDataGGM) | `portada (index.html)`, `notas/mep-ccl-reservas.html` |
 | `video-espacio.jpg` | placeholder, video, sitio | InfoDataGGM | Imagen propia (InfoDataGGM) | `portada (index.html)` |
 | `palacio-municipal-cordoba.jpg` | córdoba, política, municipalidad, coys | Belgrano / Wikimedia Commons (dominio público) | Dominio público | `notas/coys-surrbac.html` |
-| `tormenta-cordoba.jpg` | córdoba, clima, tormentas | Nahuel Patiño / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/tormentas-como-prepararse.html`, `notas/tormentas-cordoba-alerta.html` |
+| `tormenta-cordoba.jpg` | córdoba, clima, tormentas | Nahuel Patiño / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/tormentas-como-prepararse.html`, `notas/tormentas-cordoba-alerta.html`, `notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html` |
 | `kempes.jpg` | deportes, fútbol, córdoba, instituto | Municipalidad de Córdoba / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/instituto-huracan-river.html` |
 | `rutte-zelenski.jpg` | mundo, otan, ucrania, internacional | Vinnytsia Oblast State Administration / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/otan-rutte-ucrania.html` |
 | `chart-comercio-oct.jpg` | economía, exportaciones, importaciones, comercio, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Intercambio comercial argentino, octubre 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/exportaciones-record-octubre.html`, `notas/superavit-comercial-octubre-2026.html` |
@@ -68,7 +68,7 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
 | `la-maquinita-coworking-palermo.jpg` | tecnología, software, empleo, coworking, buenos aires, palermo | Ffmendez / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/software-argentino-estancamiento-empleo-demanda-ia.html` |
 | `antibioticos-uso-responsable-ram.jpg` | vida sana, salud, antibióticos, prevención, medicamentos | Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/antibioticos-uso-responsable-ram.html`, `notas/medicamentos-alto-costo-resolucion-1758-2026-dinadic.html` |
 | `laboulaye-mamografo-esterilizacion-hospital-regional.jpg` | salud, córdoba, laboulaye, mamógrafo, hospital, archivo | Bill Branson / US National Cancer Institute (dominio público) | Dominio público | `portada (index.html)`, `notas/laboulaye-mamografo-esterilizacion-hospital-regional.html` |
-| `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html`, `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html` |
+| `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html`, `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html`, `notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html` |
 | `elena-roger-libertador-cordoba.jpg` | artes, música, córdoba, teatro libertador, elena roger | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014 | CC BY-SA 3.0 | `portada (index.html)`, `notas/elena-roger-libertador-cordoba.html` |
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
@@ -90,6 +90,7 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
 | `toyota-hilux-archivo.jpg` | negocios, industria, automotriz, toyota, hilux, zárate | Captainmorlypogi1959 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/toyota-hilux-novena-generacion-zarate-400-millones.html` |
 | `museo-emilio-caraffa-poeta-lugones.jpg` | artes, córdoba, ilustración, museo caraffa, centro cultural córdoba | Lassabias / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ilustrazo-festival-cordoba-feria-100-puestos.html` |
 | `parque-nacional-nahuel-huapi.jpg` | provincias, patagonia, parques nacionales, nahuel huapi, bosque, lago, incendios | LBM1948 / Wikimedia Commons (CC BY-SA 4.0), 1994 | CC BY-SA 4.0 | `portada (index.html)`, `notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html` |
+| `knesset-jerusalem.jpg` | mundo, israel, knéset, parlamento, jerusalén, política internacional | Gary Todd / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html` |
 
 ## Detalle por archivo
 
@@ -115,6 +116,7 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
   - `notas/senado-ley-discapacidad.html` — El Senado convirtió en ley un régimen permanente de discapacidad, con 71 votos a favor
   - `notas/privatizaciones-demoras-aysa-informe-senado.html` — El Gobierno informó al Senado demoras en las privatizaciones (29/11/2026)
   - `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html` — El Senado postergó el dictamen del Presupuesto 2027 hasta el jueves 10 (04/12/2026)
+  - `notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html` — Universidades: el Gobierno prepara una propuesta formal antes del jueves 10 (07/12/2026)
 
 ### `bombonera.jpg`
 
@@ -152,7 +154,7 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
   - `notas/colapinto-qatar-clasificacion-14.html` — Franco Colapinto clasificó 14° en Qatar y largará detrás de Gasly el domingo en Lusail
   - `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html` — Colapinto fue 15° y 12° en las prácticas de Abu Dhabi y hoy clasifica en la última fecha de la temporada (05/12/2026)
   - `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html` — Colapinto largará 13° en Abu Dhabi
-
+  - `notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html` — Colapinto terminó 11° en Abu Dhabi (07/12/2026)
 
 ### `grossi.jpg`
 
@@ -186,7 +188,6 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/sellos-propuesta-nacion-provincias-cordoba.html` — Sellos: la Nación ofreció compensar el 50% a las provincias que eliminen el impuesto (29/11/2026)
   - `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html` — Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas (05/12/2026)
-
 
 ### `pullaro.jpg`
 
@@ -233,7 +234,6 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
 - **Uso:**
   - `notas/rockhopper-contratistas-sea-lion.html` — Rockhopper informó que dos contratistas del proyecto Sea Lion desistieron de participar
   - `notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html` — Milei asumió la presidencia pro tempore del Mercosur y propuso tres prioridades: negociación con el mundo, libre comercio y lucha contra el crimen organizado (05/12/2026)
-
 
 ### `malvinas-monumento.jpg`
 
@@ -454,6 +454,7 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/tormentas-como-prepararse.html` — Tormentas fuertes: qué recomiendan el SMN y la Provincia para cuidarse en casa y en la calle
   - `notas/tormentas-cordoba-alerta.html` — Alerta amarilla por tormentas en Córdoba: ráfagas de hasta 90 km/h y posible granizo entre la noche del lunes y el martes
+  - `notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html` — Alerta naranja por tormentas fuertes en Córdoba (07/12/2026)
 
 ### `kempes.jpg`
 
@@ -658,7 +659,7 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/mercados-cierre-semanal-27-noviembre.html` — El riesgo país cerró la semana en 960 puntos y el BCRA retomó la compra de dólares
   - `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html` — El riesgo país bajó a 923 puntos y el BCRA cerró la semana con compras por USD 241 millones (05/12/2026)
-
+  - `notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html` — Semana corta: el Tesoro enfrenta vencimientos por casi $15 billones (07/12/2026)
 
 ### `elena-roger-libertador-cordoba.jpg`
 
@@ -714,7 +715,6 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/vencimiento-enero-caputo-fuentes-bcra.html` — Caputo detalló cómo se cubrirá el vencimiento de USD 4.400 millones de enero
   - `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html` — REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6% (05/12/2026)
-
 
 ### `estadio-centenario-montevideo.jpg`
 
@@ -888,3 +888,14 @@ Total: **70** imágenes catalogadas. Actualizado el 6 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html` — Emergencia ígnea en los Parques Nacionales de la Patagonia
+
+### `knesset-jerusalem.jpg`
+
+- **Etiquetas:** mundo, israel, knéset, parlamento, jerusalén, política internacional
+- **Autor:** Gary Todd / Wikimedia Commons (CC0)
+- **Licencia:** CC0
+- **Origen:** File:Knesset Israeli Parliament Building (41404895850).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_(41404895850).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html` — Israel: Eisenkot informó que logró formar gobierno (07/12/2026)
