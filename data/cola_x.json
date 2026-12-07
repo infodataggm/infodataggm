@@ -1,5 +1,5 @@
 {
-  "last_posted_at": "2026-12-07T08:01:30-03:00",
+  "last_posted_at": "2026-12-07T08:40:48-03:00",
   "items": [
     {
       "slug": "vencimiento-enero-caputo-fuentes-bcra",
@@ -470,9 +470,9 @@
     {
       "slug": "alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh",
       "text": "El SMN puso a Córdoba bajo alerta naranja por tormentas fuertes este lunes: prevé granizo, ráfagas de más de 90 km/h y entre 50 y 90 milímetros de lluvia.\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html",
-      "status": "pending",
-      "posted_id": null,
-      "posted_at": null
+      "status": "posted",
+      "posted_id": "2129903958550569362",
+      "posted_at": "2026-12-07T08:40:48-03:00"
     },
     {
       "slug": "universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027",
