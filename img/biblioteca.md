@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **71** imágenes catalogadas. Actualizado el 7 de diciembre de 2026.
+Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ Total: **71** imágenes catalogadas. Actualizado el 7 de diciembre de 2026.
 | `milei-bullrich.jpg` | política, gobierno, congreso | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/tregua-paso-congreso.html`, `notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html` |
 | `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html`, `notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html` |
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html` |
-| `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html` |
+| `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html`, `notas/final-clausura-rosario-central-river-sabado-12-la-plata-19-horas.html` |
 | `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html`, `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html`, `notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html` |
 | `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
@@ -30,9 +30,9 @@ Total: **71** imágenes catalogadas. Actualizado el 7 de diciembre de 2026.
 | `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
 | `palacio-san-martin.jpg` | diplomacia, cancillería, malvinas, política | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/rockhopper-contratistas-sea-lion.html`, `notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html` |
-| `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política, tidm, sea lion | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html` |
+| `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política, tidm, sea lion | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html`, `notas/malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros.html` |
 | `villa-dolores.jpg` | córdoba, clima, granizo, traslasierra | Gabriel79 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/granizo-traslasierra.html` |
-| `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)` |
+| `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html` |
 | `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html` |
 | `tesla.jpg` | tecnología, autos, tesla, negocios | Alexander-93 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesla-venta-online.html` |
 | `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html`, `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html` |
@@ -91,6 +91,8 @@ Total: **71** imágenes catalogadas. Actualizado el 7 de diciembre de 2026.
 | `museo-emilio-caraffa-poeta-lugones.jpg` | artes, córdoba, ilustración, museo caraffa, centro cultural córdoba | Lassabias / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ilustrazo-festival-cordoba-feria-100-puestos.html` |
 | `parque-nacional-nahuel-huapi.jpg` | provincias, patagonia, parques nacionales, nahuel huapi, bosque, lago, incendios | LBM1948 / Wikimedia Commons (CC BY-SA 4.0), 1994 | CC BY-SA 4.0 | `portada (index.html)`, `notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html` |
 | `knesset-jerusalem.jpg` | mundo, israel, knéset, parlamento, jerusalén, política internacional | Gary Todd / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html` |
+| `concesionaria-autos-0km.jpg` | economía, autos, 0 km, concesionaria, planes de ahorro, automotriz | Harrison Keely / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/competitividad-financiera-planes-de-ahorro-derogacion-regimen-1943-igj.html` |
+| `rheinmetall-unterluess.jpg` | mundo, defensa, industria de armas, rheinmetall, alemania, europa, sipri | Hajotthu / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/sipri-top-100-armas-record-766000-millones-2025-europa-ia.html` |
 
 ## Detalle por archivo
 
@@ -140,6 +142,8 @@ Total: **71** imágenes catalogadas. Actualizado el 7 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/river-lanus-clausura.html` — River le ganó 3-1 a Lanús y avanzó a los cuartos de final del Torneo Clausura
+  - `notas/final-clausura-rosario-central-river-sabado-12-la-plata-19-horas.html` — Final del Clausura: River y Rosario Central el sábado 12 en La Plata (08/12/2026)
+
 
 ### `colapinto.jpg`
 
@@ -245,6 +249,8 @@ Total: **71** imágenes catalogadas. Actualizado el 7 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html` — El Tribunal del Mar rechazó, por 18 votos a 3, las medidas provisionales pedidas por la Argentina para frenar Sea Lion en Malvinas
+  - `notas/malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros.html` — Malvinas: posible prórroga para completar el tribunal arbitral (08/12/2026)
+
 
 ### `villa-dolores.jpg`
 
@@ -265,6 +271,8 @@ Total: **71** imágenes catalogadas. Actualizado el 7 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Valle_de_Traslasierra_2010-02-22.jpg
 - **Uso:**
   - `portada (index.html)`
+  - `notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html` — Granizo en Córdoba y alertas por tormentas del martes 8 (08/12/2026)
+
 
 ### `villaguay.jpg`
 
@@ -899,3 +907,25 @@ Total: **71** imágenes catalogadas. Actualizado el 7 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html` — Israel: Eisenkot informó que logró formar gobierno (07/12/2026)
+
+### `concesionaria-autos-0km.jpg`
+
+- **Etiquetas:** economía, autos, 0 km, concesionaria, planes de ahorro, automotriz
+- **Autor:** Harrison Keely / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:A Volvo car dealership in Chattanooga, Tennessee.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:A_Volvo_car_dealership_in_Chattanooga,_Tennessee.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/competitividad-financiera-planes-de-ahorro-derogacion-regimen-1943-igj.html` — Planes de ahorro: Ley de Competitividad Financiera (08/12/2026)
+
+### `rheinmetall-unterluess.jpg`
+
+- **Etiquetas:** mundo, defensa, industria de armas, rheinmetall, alemania, europa, sipri
+- **Autor:** Hajotthu / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Rheinmetall Defence Unterlüß-20230706.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Rheinmetall_Defence_Unterl%C3%BC%C3%9F-20230706.JPG
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/sipri-top-100-armas-record-766000-millones-2025-europa-ia.html` — SIPRI: récord en la industria de armas (08/12/2026)

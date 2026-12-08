@@ -1,162 +1,162 @@
 {
-  "edicion": "2026-12-07",
+  "edicion": "2026-12-08",
   "lead": {
-    "slug": "alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh",
-    "href": "notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html",
-    "kicker": "Córdoba · Clima",
-    "titulo": "Alerta naranja por tormentas fuertes en Córdoba: el SMN prevé granizo, ráfagas de más de 90 km/h y hasta 90 milímetros de lluvia",
-    "bajada": "El aviso del Servicio Meteorológico Nacional para este lunes 7 de diciembre alcanza también a San Luis y La Rioja. El noreste cordobés quedó bajo alerta amarilla.",
-    "imagen": "img/tormenta-cordoba.jpg",
-    "alt": "Nubes de tormenta sobre la ciudad de Córdoba",
-    "credito": "Tormenta sobre la ciudad de Córdoba. Imagen de archivo de 2009. (Nahuel Patiño/Wikimedia Commons)"
+    "slug": "malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros",
+    "href": "notas/malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros.html",
+    "kicker": "Política · Malvinas",
+    "titulo": "Malvinas: el Gobierno admite que puede haber una prórroga para completar el tribunal arbitral por Sea Lion; el viernes 11 vence un plazo clave",
+    "bajada": "La Argentina y el Reino Unido designaron un árbitro cada uno y quedan tres vacantes, incluida la presidencia. Mientras tanto, Nación prepara un nuevo pedido de medidas provisionales contra el proyecto petrolero.",
+    "imagen": "img/malvinas-monumento.jpg",
+    "alt": "Monumento a los caídos en Malvinas, en Buenos Aires",
+    "credito": "Imagen de archivo del Monumento a los caídos en Malvinas, en Buenos Aires. (Eugenio Hansen, OFS/Wikimedia Commons, CC BY-SA 4.0)"
   },
   "secundarias": [
     {
-      "slug": "universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027",
-      "href": "notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html",
-      "kicker": "Política · Presupuesto 2027",
-      "titulo": "Universidades: el Gobierno prepara una propuesta formal antes del jueves 10 para destrabar el Presupuesto 2027 y evitar un veto",
-      "bajada": "El jefe de Gabinete, Diego Santilli, se comprometió a responder por escrito a los rectores y a los senadores aliados. Las conversaciones extraoficiales hablan de entre $9 y $11 billones para las casas de estudio.",
-      "imagen": "img/senado.jpg",
-      "alt": "Recinto del Senado de la Nación Argentina",
-      "credito": "Recinto del Senado de la Nación, donde se debate el Presupuesto 2027. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
+      "slug": "competitividad-financiera-planes-de-ahorro-derogacion-regimen-1943-igj",
+      "href": "notas/competitividad-financiera-planes-de-ahorro-derogacion-regimen-1943-igj.html",
+      "kicker": "Economía · Planes de ahorro",
+      "titulo": "Planes de ahorro para 0 km: el Gobierno reenvió la Ley de Competitividad Financiera y mantiene la derogación del régimen especial vigente desde 1943",
+      "bajada": "El nuevo proyecto pasó de 240 a 234 artículos y ya no incluye el cambio en Ganancias para operaciones con CEDEAR. Los contratos vigentes conservarían sus condiciones hasta su vencimiento.",
+      "imagen": "img/concesionaria-autos-0km.jpg",
+      "alt": "Autos nuevos en la playa de una concesionaria",
+      "credito": "Imagen ilustrativa de autos nuevos en una concesionaria. (Harrison Keely/Wikimedia Commons, CC BY 4.0)"
     },
     {
-      "slug": "semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi",
-      "href": "notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html",
-      "kicker": "Mercados · Agenda de la semana",
-      "titulo": "Semana corta y cargada: el Tesoro enfrenta vencimientos por casi $15 billones en la última licitación en pesos del año",
-      "bajada": "Además, la Anses subastará hasta $250.000 millones del FGS para créditos hipotecarios, la Ciudad publicará la inflación de noviembre y el INDEC dará a conocer la producción industrial de octubre.",
-      "imagen": "img/bolsa-comercio-buenos-aires.jpg",
-      "alt": "Fachada de la Bolsa de Comercio de Buenos Aires",
-      "credito": "Bolsa de Comercio de Buenos Aires. Imagen de archivo. (Antonio García/Wikimedia Commons)"
+      "slug": "temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre",
+      "href": "notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html",
+      "kicker": "Provincias · Clima",
+      "titulo": "Granizo en el norte y el oeste de Córdoba y daños en Mendoza y Tucumán: el SMN mantiene alertas por tormentas este martes en diez provincias",
+      "bajada": "Olivares de San Nicolás amaneció cubierta de hielo el lunes por la tarde y hubo piedra en Nono, Serrezuela y las Altas Cumbres. Para hoy rige alerta naranja en el norte de Córdoba y alerta amarilla en buena parte del resto de la provincia.",
+      "imagen": "img/traslasierra.jpg",
+      "alt": "Vista del valle de Traslasierra, en Córdoba",
+      "credito": "Imagen de archivo del valle de Traslasierra, en Córdoba, una de las zonas donde se registró granizo el lunes. (nestorgalina/Wikimedia Commons, CC BY 2.0)"
     }
   ],
   "abajo": [
     {
-      "slug": "eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog",
-      "href": "notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html",
-      "kicker": "Mundo · Israel",
-      "titulo": "Israel: Gadi Eisenkot informó que logró formar gobierno y se encamina a reemplazar a Netanyahu",
-      "bajada": "El líder opositor avisó al presidente Isaac Herzog tres horas antes de que venciera su plazo. Ahora el acuerdo de coalición debe ser aprobado por la Knéset.",
-      "imagen": "img/knesset-jerusalem.jpg",
-      "alt": "Edificio de la Knéset, el Parlamento de Israel, en Jerusalén",
-      "credito": "Edificio de la Knéset, el Parlamento israelí, en Jerusalén. Imagen de archivo. (Gary Todd/Wikimedia Commons)"
+      "slug": "final-clausura-rosario-central-river-sabado-12-la-plata-19-horas",
+      "href": "notas/final-clausura-rosario-central-river-sabado-12-la-plata-19-horas.html",
+      "kicker": "Deportes · Fútbol",
+      "titulo": "River y Rosario Central jugarán la final del Torneo Clausura el sábado 12 a las 19 en La Plata",
+      "bajada": "River goleó 6-1 a Independiente en el Monumental y Central le ganó 2-0 a Boca en Arroyito con goles de Di María y Vicente Pizarro. La AFA confirmó sede y horario.",
+      "imagen": "img/monumental.jpg",
+      "alt": "Estadio Monumental de River Plate",
+      "credito": "Imagen de archivo del Estadio Monumental, en Buenos Aires, donde River goleó a Independiente. (Py4nf/Wikimedia Commons)"
     },
     {
-      "slug": "colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026",
-      "href": "notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html",
-      "kicker": "Fórmula 1 · GP de Abu Dhabi",
-      "titulo": "Colapinto terminó 11° en Abu Dhabi, a un puesto de los puntos, en el cierre de la temporada que ganó Verstappen",
-      "bajada": "El piloto de Alpine perdió cuatro lugares en la largada y se recuperó con neumáticos blandos en el último tramo. Gasly fue noveno y sumó los dos puntos del equipo.",
-      "imagen": "img/colapinto.jpg",
-      "alt": "Franco Colapinto al volante del Alpine",
-      "credito": "Imagen de archivo de Franco Colapinto en el Gran Premio de China 2026. (Liauzh/Wikimedia Commons)"
+      "slug": "sipri-top-100-armas-record-766000-millones-2025-europa-ia",
+      "href": "notas/sipri-top-100-armas-record-766000-millones-2025-europa-ia.html",
+      "kicker": "Mundo · Defensa",
+      "titulo": "Récord en la industria de armas: las 100 mayores empresas facturaron USD 766.000 millones en 2025, un 7,7% más, según el SIPRI",
+      "bajada": "Las empresas europeas explicaron casi una cuarta parte del total, la mayor proporción desde al menos 2015. Dos compañías centradas en inteligencia artificial, Anduril y Palantir, entraron por primera vez al ranking.",
+      "imagen": "img/rheinmetall-unterluess.jpg",
+      "alt": "Edificio administrativo de Rheinmetall Defence en Unterlüß, Alemania",
+      "credito": "Edificio administrativo de Rheinmetall Defence en Unterlüß, Alemania, en 2023. (Hajotthu/Wikimedia Commons, CC BY-SA 3.0)"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh",
-      "href": "notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html",
-      "kicker": "Córdoba · Clima",
-      "titulo": "Alerta naranja por tormentas fuertes en Córdoba: el SMN prevé granizo, ráfagas de más de 90 km/h y hasta 90 milímetros de lluvia",
-      "bajada": "El aviso del Servicio Meteorológico Nacional para este lunes 7 de diciembre alcanza también a San Luis y La Rioja. El noreste cordobés quedó bajo alerta amarilla.",
-      "imagen": "img/tormenta-cordoba.jpg",
-      "alt": "Nubes de tormenta sobre la ciudad de Córdoba",
-      "credito": "Tormenta sobre la ciudad de Córdoba. Imagen de archivo de 2009. (Nahuel Patiño/Wikimedia Commons)"
+      "slug": "malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros",
+      "href": "notas/malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros.html",
+      "kicker": "Política · Malvinas",
+      "titulo": "Malvinas: el Gobierno admite que puede haber una prórroga para completar el tribunal arbitral por Sea Lion; el viernes 11 vence un plazo clave",
+      "bajada": "La Argentina y el Reino Unido designaron un árbitro cada uno y quedan tres vacantes, incluida la presidencia. Mientras tanto, Nación prepara un nuevo pedido de medidas provisionales contra el proyecto petrolero.",
+      "imagen": "img/malvinas-monumento.jpg",
+      "alt": "Monumento a los caídos en Malvinas, en Buenos Aires",
+      "credito": "Imagen de archivo del Monumento a los caídos en Malvinas, en Buenos Aires. (Eugenio Hansen, OFS/Wikimedia Commons, CC BY-SA 4.0)"
     },
     {
-      "slug": "universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027",
-      "href": "notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html",
-      "kicker": "Política · Presupuesto 2027",
-      "titulo": "Universidades: el Gobierno prepara una propuesta formal antes del jueves 10 para destrabar el Presupuesto 2027 y evitar un veto",
-      "bajada": "El jefe de Gabinete, Diego Santilli, se comprometió a responder por escrito a los rectores y a los senadores aliados. Las conversaciones extraoficiales hablan de entre $9 y $11 billones para las casas de estudio.",
-      "imagen": "img/senado.jpg",
-      "alt": "Recinto del Senado de la Nación Argentina",
-      "credito": "Recinto del Senado de la Nación, donde se debate el Presupuesto 2027. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
+      "slug": "competitividad-financiera-planes-de-ahorro-derogacion-regimen-1943-igj",
+      "href": "notas/competitividad-financiera-planes-de-ahorro-derogacion-regimen-1943-igj.html",
+      "kicker": "Economía · Planes de ahorro",
+      "titulo": "Planes de ahorro para 0 km: el Gobierno reenvió la Ley de Competitividad Financiera y mantiene la derogación del régimen especial vigente desde 1943",
+      "bajada": "El nuevo proyecto pasó de 240 a 234 artículos y ya no incluye el cambio en Ganancias para operaciones con CEDEAR. Los contratos vigentes conservarían sus condiciones hasta su vencimiento.",
+      "imagen": "img/concesionaria-autos-0km.jpg",
+      "alt": "Autos nuevos en la playa de una concesionaria",
+      "credito": "Imagen ilustrativa de autos nuevos en una concesionaria. (Harrison Keely/Wikimedia Commons, CC BY 4.0)"
     },
     {
-      "slug": "semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi",
-      "href": "notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html",
-      "kicker": "Mercados · Agenda de la semana",
-      "titulo": "Semana corta y cargada: el Tesoro enfrenta vencimientos por casi $15 billones en la última licitación en pesos del año",
-      "bajada": "Además, la Anses subastará hasta $250.000 millones del FGS para créditos hipotecarios, la Ciudad publicará la inflación de noviembre y el INDEC dará a conocer la producción industrial de octubre.",
-      "imagen": "img/bolsa-comercio-buenos-aires.jpg",
-      "alt": "Fachada de la Bolsa de Comercio de Buenos Aires",
-      "credito": "Bolsa de Comercio de Buenos Aires. Imagen de archivo. (Antonio García/Wikimedia Commons)"
+      "slug": "temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre",
+      "href": "notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html",
+      "kicker": "Provincias · Clima",
+      "titulo": "Granizo en el norte y el oeste de Córdoba y daños en Mendoza y Tucumán: el SMN mantiene alertas por tormentas este martes en diez provincias",
+      "bajada": "Olivares de San Nicolás amaneció cubierta de hielo el lunes por la tarde y hubo piedra en Nono, Serrezuela y las Altas Cumbres. Para hoy rige alerta naranja en el norte de Córdoba y alerta amarilla en buena parte del resto de la provincia.",
+      "imagen": "img/traslasierra.jpg",
+      "alt": "Vista del valle de Traslasierra, en Córdoba",
+      "credito": "Imagen de archivo del valle de Traslasierra, en Córdoba, una de las zonas donde se registró granizo el lunes. (nestorgalina/Wikimedia Commons, CC BY 2.0)"
     },
     {
-      "slug": "eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog",
-      "href": "notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html",
-      "kicker": "Mundo · Israel",
-      "titulo": "Israel: Gadi Eisenkot informó que logró formar gobierno y se encamina a reemplazar a Netanyahu",
-      "bajada": "El líder opositor avisó al presidente Isaac Herzog tres horas antes de que venciera su plazo. Ahora el acuerdo de coalición debe ser aprobado por la Knéset.",
-      "imagen": "img/knesset-jerusalem.jpg",
-      "alt": "Edificio de la Knéset, el Parlamento de Israel, en Jerusalén",
-      "credito": "Edificio de la Knéset, el Parlamento israelí, en Jerusalén. Imagen de archivo. (Gary Todd/Wikimedia Commons)"
+      "slug": "final-clausura-rosario-central-river-sabado-12-la-plata-19-horas",
+      "href": "notas/final-clausura-rosario-central-river-sabado-12-la-plata-19-horas.html",
+      "kicker": "Deportes · Fútbol",
+      "titulo": "River y Rosario Central jugarán la final del Torneo Clausura el sábado 12 a las 19 en La Plata",
+      "bajada": "River goleó 6-1 a Independiente en el Monumental y Central le ganó 2-0 a Boca en Arroyito con goles de Di María y Vicente Pizarro. La AFA confirmó sede y horario.",
+      "imagen": "img/monumental.jpg",
+      "alt": "Estadio Monumental de River Plate",
+      "credito": "Imagen de archivo del Estadio Monumental, en Buenos Aires, donde River goleó a Independiente. (Py4nf/Wikimedia Commons)"
     },
     {
-      "slug": "colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026",
-      "href": "notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html",
-      "kicker": "Fórmula 1 · GP de Abu Dhabi",
-      "titulo": "Colapinto terminó 11° en Abu Dhabi, a un puesto de los puntos, en el cierre de la temporada que ganó Verstappen",
-      "bajada": "El piloto de Alpine perdió cuatro lugares en la largada y se recuperó con neumáticos blandos en el último tramo. Gasly fue noveno y sumó los dos puntos del equipo.",
-      "imagen": "img/colapinto.jpg",
-      "alt": "Franco Colapinto al volante del Alpine",
-      "credito": "Imagen de archivo de Franco Colapinto en el Gran Premio de China 2026. (Liauzh/Wikimedia Commons)"
+      "slug": "sipri-top-100-armas-record-766000-millones-2025-europa-ia",
+      "href": "notas/sipri-top-100-armas-record-766000-millones-2025-europa-ia.html",
+      "kicker": "Mundo · Defensa",
+      "titulo": "Récord en la industria de armas: las 100 mayores empresas facturaron USD 766.000 millones en 2025, un 7,7% más, según el SIPRI",
+      "bajada": "Las empresas europeas explicaron casi una cuarta parte del total, la mayor proporción desde al menos 2015. Dos compañías centradas en inteligencia artificial, Anduril y Palantir, entraron por primera vez al ranking.",
+      "imagen": "img/rheinmetall-unterluess.jpg",
+      "alt": "Edificio administrativo de Rheinmetall Defence en Unterlüß, Alemania",
+      "credito": "Edificio administrativo de Rheinmetall Defence en Unterlüß, Alemania, en 2023. (Hajotthu/Wikimedia Commons, CC BY-SA 3.0)"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-06",
+    "edicion": "2026-12-07",
     "notas": [
       {
-        "slug": "milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027",
-        "href": "notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html",
-        "kicker": "Política · La Libertad Avanza",
-        "titulo": "Milei cerró en Rosario el congreso de la juventud libertaria y anticipó que buscará ganar «en primera vuelta» en 2027",
-        "bajada": "En un discurso de 53 minutos en el Parque España, el Presidente reivindicó su gestión económica, prometió seguir bajando impuestos sin déficit fiscal y habló de una reelección que lo lleve hasta 2031.",
-        "imagen": "img/milei-bullrich.jpg",
-        "alt": "Javier Milei en un acto en la Casa Rosada",
-        "credito": "Imagen de archivo de Javier Milei y Patricia Bullrich, en Casa Rosada. (CASA ROSADA)"
+        "slug": "alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh",
+        "href": "notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html",
+        "kicker": "Córdoba · Clima",
+        "titulo": "Alerta naranja por tormentas fuertes en Córdoba: el SMN prevé granizo, ráfagas de más de 90 km/h y hasta 90 milímetros de lluvia",
+        "bajada": "El aviso del Servicio Meteorológico Nacional para este lunes 7 de diciembre alcanza también a San Luis y La Rioja. El noreste cordobés quedó bajo alerta amarilla.",
+        "imagen": "img/tormenta-cordoba.jpg",
+        "alt": "Nubes de tormenta sobre la ciudad de Córdoba",
+        "credito": "Tormenta sobre la ciudad de Córdoba. Imagen de archivo de 2009. (Nahuel Patiño/Wikimedia Commons)"
       },
       {
-        "slug": "ypf-buffer-precios-garrafas-descuento-10-app",
-        "href": "notas/ypf-buffer-precios-garrafas-descuento-10-app.html",
-        "kicker": "Energía · Gas envasado",
-        "titulo": "YPF extendió a las garrafas su sistema de «buffer de precios» para evitar que la volatilidad internacional llegue de golpe al consumidor",
-        "bajada": "El esquema, que la petrolera aplica a la nafta y al gasoil desde abril, rige desde este sábado. Quienes compren la garrafa por la aplicación de YPF tendrán un 10% de descuento adicional.",
-        "imagen": "img/surtidor-combustible-chaco.jpg",
-        "alt": "Surtidor de combustible en una estación de servicio",
-        "credito": "Surtidor de combustible en una estación de servicio. YPF aplica el mismo sistema de amortiguación de precios a la nafta y el gasoil. Imagen de archivo. (Horacio Cambeiro/Wikimedia Commons)"
+        "slug": "universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027",
+        "href": "notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html",
+        "kicker": "Política · Presupuesto 2027",
+        "titulo": "Universidades: el Gobierno prepara una propuesta formal antes del jueves 10 para destrabar el Presupuesto 2027 y evitar un veto",
+        "bajada": "El jefe de Gabinete, Diego Santilli, se comprometió a responder por escrito a los rectores y a los senadores aliados. Las conversaciones extraoficiales hablan de entre $9 y $11 billones para las casas de estudio.",
+        "imagen": "img/senado.jpg",
+        "alt": "Recinto del Senado de la Nación Argentina",
+        "credito": "Recinto del Senado de la Nación, donde se debate el Presupuesto 2027. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
       },
       {
-        "slug": "emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027",
-        "href": "notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html",
-        "kicker": "Patagonia · Parques Nacionales",
-        "titulo": "Emergencia ígnea en los Parques Nacionales de la Patagonia: prohíben hacer fuego hasta el 30 de abril de 2027",
-        "bajada": "La Administración de Parques Nacionales aprobó la medida ante el pronóstico de un verano con El Niño, lluvias por debajo de lo normal y temperaturas superiores a las históricas. Las infracciones tendrán las sanciones máximas y denuncia penal.",
-        "imagen": "img/parque-nacional-nahuel-huapi.jpg",
-        "alt": "Bosque y lago en el Parque Nacional Nahuel Huapi",
-        "credito": "Bosque y lago en el Parque Nacional Nahuel Huapi, uno de los alcanzados por la emergencia ígnea. Imagen de archivo de 1994. (LBM1948/Wikimedia Commons)"
+        "slug": "semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi",
+        "href": "notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html",
+        "kicker": "Mercados · Agenda de la semana",
+        "titulo": "Semana corta y cargada: el Tesoro enfrenta vencimientos por casi $15 billones en la última licitación en pesos del año",
+        "bajada": "Además, la Anses subastará hasta $250.000 millones del FGS para créditos hipotecarios, la Ciudad publicará la inflación de noviembre y el INDEC dará a conocer la producción industrial de octubre.",
+        "imagen": "img/bolsa-comercio-buenos-aires.jpg",
+        "alt": "Fachada de la Bolsa de Comercio de Buenos Aires",
+        "credito": "Bolsa de Comercio de Buenos Aires. Imagen de archivo. (Antonio García/Wikimedia Commons)"
       },
       {
-        "slug": "araghchi-doha-forum-ormuz-siete-condiciones-dialogo-golfo",
-        "href": "notas/araghchi-doha-forum-ormuz-siete-condiciones-dialogo-golfo.html",
-        "kicker": "Medio Oriente · Estrecho de Ormuz",
-        "titulo": "Irán ratificó en el Foro de Doha sus condiciones para reabrir Ormuz y dijo que inició un diálogo con los países del Golfo",
-        "bajada": "El canciller Abbas Araghchi afirmó que «el camino está abierto» si Estados Unidos acepta las demandas iraníes, describió la situación como «muy peligrosa» y propuso un nuevo esquema de seguridad regional.",
-        "imagen": "img/ormuz-petroleros-minas-iran-24-noviembre.jpg",
-        "alt": "Imagen de archivo de la península de Musandam, en Omán, sobre la orilla del estrecho de Ormuz",
-        "credito": "Imagen de archivo de la península de Musandam, en Omán, sobre la orilla del estrecho de Ormuz, el 7 de enero de 2017. (PLBechly/Wikimedia Commons, CC BY-SA 4.0)"
+        "slug": "eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog",
+        "href": "notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html",
+        "kicker": "Mundo · Israel",
+        "titulo": "Israel: Gadi Eisenkot informó que logró formar gobierno y se encamina a reemplazar a Netanyahu",
+        "bajada": "El líder opositor avisó al presidente Isaac Herzog tres horas antes de que venciera su plazo. Ahora el acuerdo de coalición debe ser aprobado por la Knéset.",
+        "imagen": "img/knesset-jerusalem.jpg",
+        "alt": "Edificio de la Knéset, el Parlamento de Israel, en Jerusalén",
+        "credito": "Edificio de la Knéset, el Parlamento israelí, en Jerusalén. Imagen de archivo. (Gary Todd/Wikimedia Commons)"
       },
       {
-        "slug": "colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10",
-        "href": "notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html",
+        "slug": "colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026",
+        "href": "notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html",
         "kicker": "Fórmula 1 · GP de Abu Dhabi",
-        "titulo": "Colapinto largará 13° en Abu Dhabi, la última carrera de la temporada, que tendrá a Isack Hadjar en la pole",
-        "bajada": "El piloto de Alpine quedó eliminado en la Q2, a dos puestos de Pierre Gasly. La carrera en Yas Marina se corre este domingo a las 10, hora argentina.",
+        "titulo": "Colapinto terminó 11° en Abu Dhabi, a un puesto de los puntos, en el cierre de la temporada que ganó Verstappen",
+        "bajada": "El piloto de Alpine perdió cuatro lugares en la largada y se recuperó con neumáticos blandos en el último tramo. Gasly fue noveno y sumó los dos puntos del equipo.",
         "imagen": "img/colapinto.jpg",
-        "alt": "Franco Colapinto al volante del Alpine en una sesión de clasificación",
+        "alt": "Franco Colapinto al volante del Alpine",
         "credito": "Imagen de archivo de Franco Colapinto en el Gran Premio de China 2026. (Liauzh/Wikimedia Commons)"
       }
     ]
