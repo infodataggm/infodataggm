@@ -1,5 +1,5 @@
 {
-  "last_posted_at": "2026-12-08T09:00:41-03:00",
+  "last_posted_at": "2026-12-08T09:40:56-03:00",
   "items": [
     {
       "slug": "vencimiento-enero-caputo-fuentes-bcra",
@@ -528,9 +528,9 @@
     {
       "slug": "temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre",
       "text": "Granizo en Olivares de San Nicolás, Nono y las Altas Cumbres, techos rotos en Mendoza y anegamientos en Tucumán. El SMN mantiene alertas por tormentas este martes en diez provincias.\n\nLa nota en InfoDataGGM 👇\nhttps://infodataggm.ar/notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html",
-      "status": "pending",
-      "posted_id": null,
-      "posted_at": null
+      "status": "posted",
+      "posted_id": "2130281480480006624",
+      "posted_at": "2026-12-08T09:40:56-03:00"
     },
     {
       "slug": "final-clausura-rosario-central-river-sabado-12-la-plata-19-horas",
