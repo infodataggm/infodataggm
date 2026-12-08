@@ -143,7 +143,7 @@ def inline(texto: str, quitados: list[str]) -> str:
             partes.append(html.escape(resto, quote=False))
         pos = m.end()
     partes.append(plano(texto[pos:]))
-    return "".join(partes)
+    return re.sub(r"(?<=\S) {2,}", " ", "".join(partes))
 
 
 def sin_links(texto: str, quitados: list[str]) -> str:

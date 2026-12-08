@@ -45,7 +45,7 @@ Bajá hasta el final y tocá el botón verde **Submit new issue** (Enviar).
 ## 5. Qué pasa después
 
 - En 1 o 2 minutos el sistema arma la nota con el mismo diseño de siempre, achica la foto, la pone como principal de su sección y en «Últimos titulares», y la suma al mapa del sitio.
-- Cuando termina, **responde en el mismo issue con el link de la nota** y lo cierra. Después el sitio tarda 1 o 2 minutos más en mostrarla (Render la publica solo).
+- Cuando termina, **responde en el mismo issue con el link de la nota** y lo cierra. Después el sitio tarda 1 o 2 minutos más en mostrarla (Render la publica solo). La nota ya abre con su link; la portada puede tardar hasta 5 minutos en mostrar el cambio.
 - Si pediste X, la nota queda en la cola y sale en el próximo turno libre (hay unos 20 minutos entre publicaciones, y si hay otras notas esperando, sale después de ellas).
 - **No toca la tapa** (los destacados y la tapa en imagen).
 - Si algo está mal (falta un campo, la foto no se pudo leer), el sistema comenta qué pasó, en castellano, y el issue queda **abierto**. Corregí con **Edit** (los tres puntitos del primer mensaje), guardá, y agregá la etiqueta **publicar** (columna «Labels»). Se intenta de nuevo.
