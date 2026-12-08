@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **78** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
+Total: **77** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -97,7 +97,6 @@ Total: **78** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 | `tensiometro-digital-autocuidado.jpg` | vida sana, autocuidado, presión arterial, tensiómetro, salud, oms | Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0), 11/11/2017 | CC BY-SA 4.0 | `notas/autocuidado-rueda-oms-diciembre-2026.html` |
 | `navidad-sinfonica-faro-bicentenario.jpg` | artes, córdoba, navidad, faro del bicentenario, parque sarmiento | Gonce / Wikimedia Commons (CC BY-SA 4.0), julio de 2016 | CC BY-SA 4.0 | `notas/navidad-sinfonica-faro-bicentenario.html` |
 | `donacion-sangre-cordoba-diciembre-2026.jpg` | salud, donación de sangre, córdoba, banco de sangre | Noesedeno / Wikimedia Commons (CC BY-SA 4.0), abril de 2022 | CC BY-SA 4.0 | `notas/donacion-sangre-cordoba-diciembre-2026.html` |
-| `prueba-actions-se-borra-enseguida-nota-de-prueba-del.jpg` | provincias, nota manual | Prueba técnica / GitHub (sin licencia, se borra) | Ver crédito | `portada (index.html)`, `notas/prueba-actions-se-borra-enseguida-nota-de-prueba-del-formulario-de-publicacion-manual.html` |
 
 ## Detalle por archivo
 
@@ -979,13 +978,3 @@ Total: **78** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Blooddonatio.jpg
 - **Uso:**
   - `notas/donacion-sangre-cordoba-diciembre-2026.html` — Donación de sangre en Córdoba: colectas de diciembre (08/12/2026)
-
-### `prueba-actions-se-borra-enseguida-nota-de-prueba-del.jpg`
-
-- **Etiquetas:** provincias, nota manual
-- **Autor:** Prueba técnica / GitHub (sin licencia, se borra)
-- **Licencia:** ver crédito
-- **Origen:** subida manual desde el formulario de notas
-- **Uso:**
-  - `portada (index.html)`
-  - `notas/prueba-actions-se-borra-enseguida-nota-de-prueba-del-formulario-de-publicacion-manual.html` — PRUEBA ACTIONS (se borra enseguida): Nota de prueba del formulario de publicación manual (08/12/2026)
