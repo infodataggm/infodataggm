@@ -1,0 +1,48 @@
+name: Publicar nota
+
+# Publica en infodataggm.ar una nota cargada con el formulario "Publicar nota en InfoDataGGM"
+# (.github/ISSUE_TEMPLATE/nueva-nota.yml). Guía: docs/COMO-PUBLICAR-UNA-NOTA.md
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publicar-nota-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    # Solo issues creados con el formulario (el formulario agrega la etiqueta "nota")
+    # y abiertos por el dueño del repo o alguien con permiso de escritura.
+    # "labeled" sirve de reintento: agregar la etiqueta "publicar" a un issue de nota.
+    if: >-
+      contains(github.event.issue.labels.*.name, 'nota') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) &&
+      (github.event.action == 'opened' ||
+       (github.event.action == 'labeled' && github.event.label.name == 'publicar'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements-nota.txt
+
+      - name: Instalar dependencias
+        run: pip install -r tools/requirements-nota.txt
+
+      - name: Publicar la nota
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python tools/nota_desde_issue.py
