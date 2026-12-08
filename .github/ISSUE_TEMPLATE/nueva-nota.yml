@@ -1,0 +1,111 @@
+name: Publicar nota en InfoDataGGM
+description: Completá el formulario y la nota se publica sola en infodataggm.ar (en 2 o 3 minutos).
+title: "Publicar nota en InfoDataGGM"
+labels: ["nota"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Nueva nota para InfoDataGGM
+        Completá los campos y tocá **Submit new issue** (abajo de todo). La nota se publica sola, en su sección, con la foto y en «Últimos titulares».
+        Los campos con * son obligatorios. **No pongas links** (solo se aceptan ggmdata.ar, x.com/GGMDataAR y x.com/infodataggm; los demás se borran solos).
+  - type: input
+    id: titulo
+    attributes:
+      label: Título
+      description: El titular de la nota.
+      placeholder: "Ej.: El Gobierno prorrogó los plazos del régimen de importación de bienes de capital"
+    validations:
+      required: true
+  - type: textarea
+    id: bajada
+    attributes:
+      label: Bajada (copete)
+      description: Una o dos frases que resumen la nota. Va debajo del título y en la portada.
+    validations:
+      required: true
+  - type: dropdown
+    id: seccion
+    attributes:
+      label: Sección
+      description: En qué sección sale la nota. Pasa a ser la nota principal de esa sección.
+      options:
+        - Provincias
+        - Economía
+        - Política
+        - Mercados y finanzas
+        - Negocios
+        - Tecnología
+        - Salud
+        - Vida sana
+        - Mundo
+        - Artes
+        - Deportes
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: kicker
+    attributes:
+      label: Kicker / volanta (opcional)
+      description: La etiqueta corta arriba del título. Si lo dejás vacío, usamos el nombre de la sección.
+      placeholder: "Ej.: Córdoba · Salud"
+    validations:
+      required: false
+  - type: textarea
+    id: texto
+    attributes:
+      label: Texto de la nota
+      description: |
+        Separá los párrafos con una línea en blanco.
+        Para un subtítulo, empezá la línea con `## ` (dos numerales y un espacio).
+        Para una lista, empezá cada línea con `- `. Para negrita, poné el texto entre `**dobles asteriscos**`.
+    validations:
+      required: true
+  - type: textarea
+    id: fuente
+    attributes:
+      label: Fuente
+      description: De dónde sale la información. Una fuente por línea, con nombre y fecha, sin links. Va en el recuadro «Fuente» de la nota.
+      placeholder: |
+        INDEC, informe técnico «Índice de precios al consumidor», 11 de diciembre de 2026
+        Ministerio de Salud de la Provincia de Córdoba, comunicado del 8 de diciembre de 2026
+    validations:
+      required: true
+  - type: textarea
+    id: foto
+    attributes:
+      label: Foto
+      description: |
+        **Arrastrá la foto acá** (en el celular, tocá donde dice «Paste, drop, or click to add files» y elegí la foto de tu galería).
+        Tiene que salir un texto largo que empieza con `![`. No lo borres.
+        **Otra opción:** escribí el nombre de una foto que ya está en la [biblioteca de imágenes](https://github.com/infodataggm/infodataggm/blob/main/img/biblioteca.md), por ejemplo `senado.jpg`.
+    validations:
+      required: true
+  - type: input
+    id: epigrafe
+    attributes:
+      label: Epígrafe de la foto
+      description: Qué muestra la foto, en una frase. El crédito se agrega solo al final.
+      placeholder: "Ej.: El edificio del Banco Central, en Buenos Aires. Imagen de archivo."
+    validations:
+      required: true
+  - type: input
+    id: credito
+    attributes:
+      label: Crédito de la foto
+      description: Quién es el autor y de dónde sale, con la licencia si la tiene. Solo se usan fotos propias, con permiso, de dominio público o con licencia libre.
+      placeholder: "Ej.: Fernando Martello / Wikimedia Commons (CC BY-SA 4.0)"
+    validations:
+      required: true
+  - type: dropdown
+    id: x
+    attributes:
+      label: Publicar en X
+      description: Si dejás «Sí», se agrega a la cola de @infodataggm (título + link) y sale sola en X.
+      options:
+        - "Sí, encolar en @infodataggm"
+        - "No, solo publicar en el diario"
+      default: 0
+    validations:
+      required: true
