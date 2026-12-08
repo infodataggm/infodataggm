@@ -33,7 +33,7 @@ Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 | `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política, tidm, sea lion | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html`, `notas/malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros.html` |
 | `villa-dolores.jpg` | córdoba, clima, granizo, traslasierra | Gabriel79 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/granizo-traslasierra.html` |
 | `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html` |
-| `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html` |
+| `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html`, `notas/villaguay-fuertes-proyecto-condonar-deudas-clubes-contribucion-mejoras.html` |
 | `tesla.jpg` | tecnología, autos, tesla, negocios | Alexander-93 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesla-venta-online.html` |
 | `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html`, `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html` |
 | `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html` |
@@ -285,6 +285,7 @@ Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
   - `notas/ajedrez-villaguay-sarli.html` — Con puntaje ideal, Arnoldo Sarli ganó el torneo de ajedrez del 203 aniversario de Villaguay
   - `notas/camion-villaguay.html` — Un camión con fertilizantes volcó en la Ruta 6, en jurisdicción de Villaguay, y cortó el tránsito más de cuatro horas
   - `notas/villaguay-homicidio-avenida-rocamora-investigacion.html` — Villaguay: investigan un homicidio en avenida Rocamora
+  - `notas/villaguay-fuertes-proyecto-condonar-deudas-clubes-contribucion-mejoras.html` — Villaguay: Fuertes elevó al Concejo un proyecto para condonar la deuda de los clubes deportivos y eximirlos de la contribución por mejoras
 
 ### `tesla.jpg`
 
