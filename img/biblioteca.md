@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
+Total: **77** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 | `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html` |
 | `hidratacion.jpg` | vida sana, calor, salud, prevención | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/recomendaciones-calor.html` |
 | `recoleta.jpg` | artes, cultura, buenos aires | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/fidba-cierre.html`, `notas/guia-cultural-semana.html` |
-| `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html` |
+| `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html`, `notas/ventas-minoristas-pyme-noviembre-2026-came.html` |
 | `tenis-bjk.jpg` | deportes, tenis, billie jean king cup | jmmuguerza / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `notas/billie-jean-king-cup-japon.html` |
 | `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html`, `notas/extraordinarias-diciembre-presupuesto-paso.html` |
 | `chart-ipc.jpg` | economía, inflación, ipc, precios, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/ipc-octubre-2026.html`, `notas/que-muestran-datos-ipc.html` |
@@ -73,7 +73,7 @@ Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
 | `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html` |
-| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html` |
+| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
 | `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html`, `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html`, `notas/ypf-buffer-precios-garrafas-descuento-10-app.html` |
@@ -93,6 +93,10 @@ Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 | `knesset-jerusalem.jpg` | mundo, israel, knéset, parlamento, jerusalén, política internacional | Gary Todd / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html` |
 | `concesionaria-autos-0km.jpg` | economía, autos, 0 km, concesionaria, planes de ahorro, automotriz | Harrison Keely / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/competitividad-financiera-planes-de-ahorro-derogacion-regimen-1943-igj.html` |
 | `rheinmetall-unterluess.jpg` | mundo, defensa, industria de armas, rheinmetall, alemania, europa, sipri | Hajotthu / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/sipri-top-100-armas-record-766000-millones-2025-europa-ia.html` |
+| `mercadolibre-edificio-saavedra.jpg` | tecnología, mercado libre, comercio electrónico, inteligencia artificial, buenos aires, saavedra | Fernando Martello / Wikimedia Commons (CC BY-SA 4.0), 14/07/2021 | CC BY-SA 4.0 | `notas/mercado-libre-bloquea-agentes-ia-compras.html` |
+| `tensiometro-digital-autocuidado.jpg` | vida sana, autocuidado, presión arterial, tensiómetro, salud, oms | Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0), 11/11/2017 | CC BY-SA 4.0 | `notas/autocuidado-rueda-oms-diciembre-2026.html` |
+| `navidad-sinfonica-faro-bicentenario.jpg` | artes, córdoba, navidad, faro del bicentenario, parque sarmiento | Gonce / Wikimedia Commons (CC BY-SA 4.0), julio de 2016 | CC BY-SA 4.0 | `notas/navidad-sinfonica-faro-bicentenario.html` |
+| `donacion-sangre-cordoba-diciembre-2026.jpg` | salud, donación de sangre, córdoba, banco de sangre | Noesedeno / Wikimedia Commons (CC BY-SA 4.0), abril de 2022 | CC BY-SA 4.0 | `notas/donacion-sangre-cordoba-diciembre-2026.html` |
 
 ## Detalle por archivo
 
@@ -357,6 +361,8 @@ Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
   - `notas/came-ventas-minoristas.html` — CAME midió una caída real de 1,6% interanual en las ventas minoristas pyme de octubre
   - `notas/supermercados-septiembre-2026-indec.html` — Las ventas de supermercados cayeron 3% interanual en septiembre y acumularon nueve meses en baja
   - `notas/inflacion-noviembre-consultoras-1-8-dolar.html` — Inflación de noviembre: las consultoras proyectan entre 1,8% y 2%
+  - `notas/ventas-minoristas-pyme-noviembre-2026-came.html` — CAME: ventas minoristas pyme de noviembre (08/12/2026)
+
 
 ### `tenis-bjk.jpg`
 
@@ -724,6 +730,8 @@ Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/vencimiento-enero-caputo-fuentes-bcra.html` — Caputo detalló cómo se cubrirá el vencimiento de USD 4.400 millones de enero
   - `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html` — REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6% (05/12/2026)
+  - `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html` — Mercados: riesgo país 951 puntos y Merval −1,7% el lunes 7 (08/12/2026)
+
 
 ### `estadio-centenario-montevideo.jpg`
 
@@ -930,3 +938,43 @@ Total: **73** imágenes catalogadas. Actualizado el 8 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/sipri-top-100-armas-record-766000-millones-2025-europa-ia.html` — SIPRI: récord en la industria de armas (08/12/2026)
+
+### `mercadolibre-edificio-saavedra.jpg`
+
+- **Etiquetas:** tecnología, mercado libre, comercio electrónico, inteligencia artificial, buenos aires, saavedra
+- **Autor:** Fernando Martello / Wikimedia Commons (CC BY-SA 4.0), 14/07/2021
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Mercadolibre edificio saavedra.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Mercadolibre_edificio_saavedra.jpg
+- **Uso:**
+  - `notas/mercado-libre-bloquea-agentes-ia-compras.html` — Mercado Libre bloquea a los agentes de IA de compras (08/12/2026)
+
+### `tensiometro-digital-autocuidado.jpg`
+
+- **Etiquetas:** vida sana, autocuidado, presión arterial, tensiómetro, salud, oms
+- **Autor:** Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0), 11/11/2017
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:2017 Sfigmomanometr elektroniczny.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:2017_Sfigmomanometr_elektroniczny.jpg
+- **Uso:**
+  - `notas/autocuidado-rueda-oms-diciembre-2026.html` — Autocuidado: la rueda de la OMS (08/12/2026)
+
+### `navidad-sinfonica-faro-bicentenario.jpg`
+
+- **Etiquetas:** artes, córdoba, navidad, faro del bicentenario, parque sarmiento
+- **Autor:** Gonce / Wikimedia Commons (CC BY-SA 4.0), julio de 2016
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Faro bicentenario.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Faro_bicentenario.jpg
+- **Uso:**
+  - `notas/navidad-sinfonica-faro-bicentenario.html` — Navidad Sinfónica: encendido del Gran Árbol del Parque Sarmiento (08/12/2026)
+
+### `donacion-sangre-cordoba-diciembre-2026.jpg`
+
+- **Etiquetas:** salud, donación de sangre, córdoba, banco de sangre
+- **Autor:** Noesedeno / Wikimedia Commons (CC BY-SA 4.0), abril de 2022
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Blooddonatio.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Blooddonatio.jpg
+- **Uso:**
+  - `notas/donacion-sangre-cordoba-diciembre-2026.html` — Donación de sangre en Córdoba: colectas de diciembre (08/12/2026)
