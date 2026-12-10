@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
+Total: **79** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
 | `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html`, `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html`, `notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html` |
 | `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
-| `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html` |
+| `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html`, `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html` |
 | `pullaro.jpg` | política, santa fe, gobernadores, provincias | Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR) | CC BY-SA 2.5 AR | `portada (index.html)` |
 | `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
@@ -41,7 +41,7 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
 | `recoleta.jpg` | artes, cultura, buenos aires | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/fidba-cierre.html`, `notas/guia-cultural-semana.html` |
 | `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html`, `notas/ventas-minoristas-pyme-noviembre-2026-came.html` |
 | `tenis-bjk.jpg` | deportes, tenis, billie jean king cup | jmmuguerza / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `notas/billie-jean-king-cup-japon.html` |
-| `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html`, `notas/extraordinarias-diciembre-presupuesto-paso.html` |
+| `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html`, `notas/extraordinarias-diciembre-presupuesto-paso.html`, `notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html` |
 | `chart-ipc.jpg` | economía, inflación, ipc, precios, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/ipc-octubre-2026.html`, `notas/que-muestran-datos-ipc.html` |
 | `chart-riesgo.jpg` | mercados, riesgo país, deuda, bolsa, gráfico | Gráfico: Equipo GGM Data, con datos de la agencia NA (EMBI J.P. Morgan) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/financial-times-riesgo-pais.html`, `notas/mercados-semana-wall-street-riesgo.html`, `notas/riesgo-pais-1070.html`, `notas/riesgo-pais-rebote-adrs-feriado-23-noviembre.html` |
 | `chart-dolar.jpg` | dólar, mercados, tipo de cambio, gráfico | Gráfico: Equipo GGM Data, con cotizaciones de Clarín y El Cronista | Gráfico propio (InfoDataGGM / GGM Data) | `notas/dolar-22-noviembre.html` |
@@ -73,7 +73,7 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
 | `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html` |
-| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html` |
+| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`, `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
 | `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html`, `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html`, `notas/ypf-buffer-precios-garrafas-descuento-10-app.html` |
@@ -87,7 +87,7 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
 | `aeropuerto-maiquetia-caracas.jpg` | mundo, venezuela, caracas, maiquetía, aeropuerto, internacional | Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 3.0), recortada | CC BY-SA 3.0 | `portada (index.html)`, `notas/edmundo-gonzalez-regreso-venezuela-exilio-maiquetia-machado.html` |
 | `estadio-khalifa-doha.jpg` | deportes, fútbol, qatar, doha, estadio, aspire zone, mundial sub-17 | daly3d abd / Wikimedia Commons (CC BY 2.0), 16/05/2009, recortada | CC BY 2.0 | `portada (index.html)`, `notas/sub-17-argentina-4-2-croacia-salinas-cuartos-espana.html` |
 | `sarov-monasterio-nizhni-novgorod.jpg` | mundo, rusia, sarov, energía nuclear, internacional | Воропинова Наталья (Voropinova Natalya) / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `notas/sarov-accidente-centro-nuclear-cinco-muertos.html` |
-| `toyota-hilux-archivo.jpg` | negocios, industria, automotriz, toyota, hilux, zárate | Captainmorlypogi1959 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/toyota-hilux-novena-generacion-zarate-400-millones.html` |
+| `toyota-hilux-archivo.jpg` | negocios, industria, automotriz, toyota, hilux, zárate | Captainmorlypogi1959 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/toyota-hilux-novena-generacion-zarate-400-millones.html`, `notas/indec-industria-cae-2-7-octubre-construccion-isac-3-2.html` |
 | `museo-emilio-caraffa-poeta-lugones.jpg` | artes, córdoba, ilustración, museo caraffa, centro cultural córdoba | Lassabias / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ilustrazo-festival-cordoba-feria-100-puestos.html` |
 | `parque-nacional-nahuel-huapi.jpg` | provincias, patagonia, parques nacionales, nahuel huapi, bosque, lago, incendios | LBM1948 / Wikimedia Commons (CC BY-SA 4.0), 1994 | CC BY-SA 4.0 | `portada (index.html)`, `notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html` |
 | `knesset-jerusalem.jpg` | mundo, israel, knéset, parlamento, jerusalén, política internacional | Gary Todd / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html` |
@@ -97,7 +97,7 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
 | `tensiometro-digital-autocuidado.jpg` | vida sana, autocuidado, presión arterial, tensiómetro, salud, oms | Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0), 11/11/2017 | CC BY-SA 4.0 | `notas/autocuidado-rueda-oms-diciembre-2026.html` |
 | `navidad-sinfonica-faro-bicentenario.jpg` | artes, córdoba, navidad, faro del bicentenario, parque sarmiento | Gonce / Wikimedia Commons (CC BY-SA 4.0), julio de 2016 | CC BY-SA 4.0 | `notas/navidad-sinfonica-faro-bicentenario.html` |
 | `donacion-sangre-cordoba-diciembre-2026.jpg` | salud, donación de sangre, córdoba, banco de sangre | Noesedeno / Wikimedia Commons (CC BY-SA 4.0), abril de 2022 | CC BY-SA 4.0 | `notas/donacion-sangre-cordoba-diciembre-2026.html` |
-| `reserva-federal-eccles.jpg` | mundo, estados unidos, reserva federal, fed, tasas, washington | Federal Reserve / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/reserva-federal-define-tasas-suba-25-puntos-4-4-25-ultima-reunion-2026.html` |
+| `reserva-federal-eccles.jpg` | mundo, estados unidos, reserva federal, fed, tasas, washington | Federal Reserve / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/reserva-federal-define-tasas-suba-25-puntos-4-4-25-ultima-reunion-2026.html`, `notas/reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027.html` |
 | `mar-del-plata-la-perla.jpg` | economía, turismo, mar del plata, playa, costa atlántica, fin de semana largo | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/fin-de-semana-largo-diciembre-came-1-51-millones-turistas-399290-millones.html` |
 
 ## Detalle por archivo
@@ -200,6 +200,8 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/sellos-propuesta-nacion-provincias-cordoba.html` — Sellos: la Nación ofreció compensar el 50% a las provincias que eliminen el impuesto (29/11/2026)
   - `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html` — Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas (05/12/2026)
+  - `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html` — Córdoba Ciencia en Empresas y concursos del Ceprocor (10/12/2026)
+
 
 ### `pullaro.jpg`
 
@@ -389,6 +391,8 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/congreso-semana-presupuesto-paso.html` — Semana decisiva en el Congreso: el oficialismo busca quórum para el Presupuesto 2027 y 37 votos para suspender las PASO
   - `notas/extraordinarias-diciembre-presupuesto-paso.html` — El Gobierno convocó a extraordinarias del 1 al 31 de diciembre para completar el Presupuesto 2027 y la suspensión de las PASO
+  - `notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html` — Presupuesto 2027: los rectores y la oferta de $9,3 billones (10/12/2026)
+
 
 ### `chart-ipc.jpg`
 
@@ -739,6 +743,7 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
   - `notas/vencimiento-enero-caputo-fuentes-bcra.html` — Caputo detalló cómo se cubrirá el vencimiento de USD 4.400 millones de enero
   - `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html` — REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6% (05/12/2026)
   - `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html` — Mercados: riesgo país 951 puntos y Merval −1,7% el lunes 7 (08/12/2026)
+  - `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html` — BCRA: mayor compra de diciembre y riesgo país en 911 (10/12/2026)
 
 
 ### `estadio-centenario-montevideo.jpg`
@@ -892,6 +897,8 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Toyota_Hilux_4x2_G_2019.jpg
 - **Uso:**
   - `notas/toyota-hilux-novena-generacion-zarate-400-millones.html` — Toyota presentó en Zárate el inicio de producción de la novena generación de la Hilux
+  - `notas/indec-industria-cae-2-7-octubre-construccion-isac-3-2.html` — INDEC: industria y construcción en octubre (10/12/2026)
+
 
 ### `museo-emilio-caraffa-poeta-lugones.jpg`
 
@@ -997,6 +1004,8 @@ Total: **79** imágenes catalogadas. Actualizado el 9 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/reserva-federal-define-tasas-suba-25-puntos-4-4-25-ultima-reunion-2026.html` — La Fed define las tasas en su última reunión de 2026 (09/12/2026)
+  - `notas/reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027.html` — La Fed subió la tasa al rango de 4% a 4,25% (10/12/2026)
+
 
 ### `mar-del-plata-la-perla.jpg`
 
