@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **79** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
+Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ Total: **79** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 | `antibioticos-uso-responsable-ram.jpg` | vida sana, salud, antibióticos, prevención, medicamentos | Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/antibioticos-uso-responsable-ram.html`, `notas/medicamentos-alto-costo-resolucion-1758-2026-dinadic.html` |
 | `laboulaye-mamografo-esterilizacion-hospital-regional.jpg` | salud, córdoba, laboulaye, mamógrafo, hospital, archivo | Bill Branson / US National Cancer Institute (dominio público) | Dominio público | `portada (index.html)`, `notas/laboulaye-mamografo-esterilizacion-hospital-regional.html` |
 | `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html`, `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html`, `notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html`, `notas/riesgo-pais-898-milei-recompra-deuda-bid-dfc.html` |
-| `elena-roger-libertador-cordoba.jpg` | artes, música, córdoba, teatro libertador, elena roger | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014 | CC BY-SA 3.0 | `portada (index.html)`, `notas/elena-roger-libertador-cordoba.html` |
+| `elena-roger-libertador-cordoba.jpg` | artes, música, córdoba, teatro libertador, elena roger | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014 | CC BY-SA 3.0 | `portada (index.html)`, `notas/elena-roger-libertador-cordoba.html`, `notas/palacio-de-la-memoria-libertador.html` |
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
 | `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html` |
@@ -99,6 +99,11 @@ Total: **79** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 | `donacion-sangre-cordoba-diciembre-2026.jpg` | salud, donación de sangre, córdoba, banco de sangre | Noesedeno / Wikimedia Commons (CC BY-SA 4.0), abril de 2022 | CC BY-SA 4.0 | `notas/donacion-sangre-cordoba-diciembre-2026.html` |
 | `reserva-federal-eccles.jpg` | mundo, estados unidos, reserva federal, fed, tasas, washington | Federal Reserve / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/reserva-federal-define-tasas-suba-25-puntos-4-4-25-ultima-reunion-2026.html`, `notas/reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027.html` |
 | `mar-del-plata-la-perla.jpg` | economía, turismo, mar del plata, playa, costa atlántica, fin de semana largo | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/fin-de-semana-largo-diciembre-came-1-51-millones-turistas-399290-millones.html` |
+| `ley-fede-autismo-legislatura-cordoba.jpg` | salud, córdoba, legislatura, autismo, ley fede | Aguzanotti / Wikimedia Commons (CC BY-SA 4.0), marzo de 2023 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ley-fede-autismo-legislatura-cordoba.html` |
+| `vicuna-josemaria-cobre-san-juan.jpg` | negocios, minería, cobre, san juan, vicuna, josemaría, rigi | McEwen Copper Inc. / Wikimedia Commons (CC BY-SA 4.0), 2024 | CC BY-SA 4.0 | `portada (index.html)`, `notas/vicuna-josemaria-cobre-san-juan.html` |
+| `cannabis-fumado-iarc-probablemente-cancerigeno.jpg` | vida sana, cannabis, cáncer, iarc, oms | Motiur Rahman Oni / Wikimedia Commons (CC BY-SA 4.0), 15/02/2016 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cannabis-fumado-iarc-probablemente-cancerigeno.html` |
+| `final-clausura-river-central-estadio-unico-la-plata.jpg` | deportes, fútbol, final clausura, river, rosario central, estadio único, la plata | Iván Furlan / Wikimedia Commons (CC BY-SA 4.0), 13/10/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html` |
+| `antena-telecomunicaciones-villa-dominico.jpg` | tecnología, telecomunicaciones, ciberseguridad, ley argentina digital, antenas | Sergio Moises Panei Pitrau / Wikimedia Commons (CC BY 4.0), mayo de 2019 | CC BY 4.0 | `portada (index.html)`, `notas/telecomunicaciones-ciberseguridad-ley-argentina-digital-equipos.html` |
 
 ## Detalle por archivo
 
@@ -698,6 +703,8 @@ Total: **79** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/elena-roger-libertador-cordoba.html` — Elena Roger se presenta este sábado y domingo en el Teatro del Libertador, con Nicolás Guerschberg al piano
+  - `notas/palacio-de-la-memoria-libertador.html` — El Palacio de la Memoria llega a plataformas (10/12/2026)
+
 
 ### `emae-septiembre-2026-indec.jpg`
 
@@ -1017,3 +1024,58 @@ Total: **79** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/fin-de-semana-largo-diciembre-came-1-51-millones-turistas-399290-millones.html` — CAME: turismo del fin de semana largo de diciembre (09/12/2026)
+
+### `ley-fede-autismo-legislatura-cordoba.jpg`
+
+- **Etiquetas:** salud, córdoba, legislatura, autismo, ley fede
+- **Autor:** Aguzanotti / Wikimedia Commons (CC BY-SA 4.0), marzo de 2023
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Legislatura córdoba 2023.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Legislatura_c%C3%B3rdoba_2023.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/ley-fede-autismo-legislatura-cordoba.html` — Córdoba aprobó por unanimidad la “Ley Fede”, de capacitación obligatoria en autismo (10/12/2026)
+
+### `vicuna-josemaria-cobre-san-juan.jpg`
+
+- **Etiquetas:** negocios, minería, cobre, san juan, vicuna, josemaría, rigi
+- **Autor:** McEwen Copper Inc. / Wikimedia Commons (CC BY-SA 4.0), 2024
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Los Azules project camp, San Juan, Argentina, 2024.png
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Los_Azules_project_camp,_San_Juan,_Argentina,_2024.png
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/vicuna-josemaria-cobre-san-juan.html` — Vicuña aprobó una inversión de US$ 8.700 millones para la primera etapa de su proyecto de cobre en San Juan (10/12/2026)
+
+### `cannabis-fumado-iarc-probablemente-cancerigeno.jpg`
+
+- **Etiquetas:** vida sana, cannabis, cáncer, iarc, oms
+- **Autor:** Motiur Rahman Oni / Wikimedia Commons (CC BY-SA 4.0), 15/02/2016
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Cannabis sativa preparation for joint (01).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Cannabis_sativa_preparation_for_joint_(01).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cannabis-fumado-iarc-probablemente-cancerigeno.html` — Fumar cannabis es “probablemente cancerígeno”, según la agencia del cáncer de la OMS (10/12/2026)
+
+### `final-clausura-river-central-estadio-unico-la-plata.jpg`
+
+- **Etiquetas:** deportes, fútbol, final clausura, river, rosario central, estadio único, la plata
+- **Autor:** Iván Furlan / Wikimedia Commons (CC BY-SA 4.0), 13/10/2017
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Estadio Único de La Plata.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Estadio_%C3%9Anico_de_La_Plata.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html` — La final del Clausura ya tiene árbitro: Falcón Pérez dirigirá River-Central, y hoy se abre la venta para socios (10/12/2026)
+
+### `antena-telecomunicaciones-villa-dominico.jpg`
+
+- **Etiquetas:** tecnología, telecomunicaciones, ciberseguridad, ley argentina digital, antenas
+- **Autor:** Sergio Moises Panei Pitrau / Wikimedia Commons (CC BY 4.0), mayo de 2019
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Antena de radiofrencuencia en Villa Dominico 02.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Antena_de_radiofrencuencia_en_Villa_Dominico_02.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/telecomunicaciones-ciberseguridad-ley-argentina-digital-equipos.html` — El proyecto de alianza con Estados Unidos cambia la ley de telecomunicaciones y suma exigencias de ciberseguridad (10/12/2026)
