@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-12-10",
+  "edicion": "2026-12-11",
   "lead": {
-    "slug": "presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10",
-    "href": "notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html",
+    "slug": "presupuesto-2027-senado-dictamen-universidades-9-3-billones-cin-acuerdo",
+    "href": "notas/presupuesto-2027-senado-dictamen-universidades-9-3-billones-cin-acuerdo.html",
     "kicker": "Política · Presupuesto 2027",
-    "titulo": "Presupuesto 2027: los rectores consideraron insuficientes los $9,3 billones que ofreció el Gobierno y el Senado busca dictamen este jueves",
-    "bajada": "La Comisión de Presupuesto y Hacienda del Senado se reúne a las 15. El oficialismo subió la oferta para las universidades un 26% sobre el proyecto original, pero el Consejo Interuniversitario Nacional pide que los fondos figuren en la ley y se transfieran de forma directa.",
-    "imagen": "img/congreso.jpg",
-    "alt": "Palacio del Congreso de la Nación, en Buenos Aires",
-    "credito": "Palacio del Congreso de la Nación, en Buenos Aires. Imagen de archivo. (Ezarate/Wikimedia Commons)"
+    "titulo": "Presupuesto 2027: el Senado dictaminó con $9,3 billones para las universidades y el CIN confirmó un acuerdo con el Gobierno",
+    "bajada": "La comisión de Presupuesto y Hacienda firmó el dictamen de mayoría el jueves y el proyecto irá al recinto el 17 de diciembre. Los rectores destacaron que casi todos los fondos quedarán distribuidos con afectación específica a cada universidad.",
+    "imagen": "img/senado.jpg",
+    "alt": "Recinto del Senado de la Nación Argentina",
+    "credito": "Recinto del Senado de la Nación, donde se tratará el Presupuesto 2027. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
   },
   "secundarias": [
     {
-      "slug": "indec-industria-cae-2-7-octubre-construccion-isac-3-2",
-      "href": "notas/indec-industria-cae-2-7-octubre-construccion-isac-3-2.html",
-      "kicker": "Economía · INDEC",
-      "titulo": "La industria cayó 2,7% interanual en octubre y la construcción 3,2%, según el INDEC",
-      "bajada": "En la comparación con septiembre, la producción industrial creció 0,7% y sumó tres meses seguidos en alza. En los primeros diez meses del año, la industria acumula una baja de 2,6% y la construcción, una suba de 0,8%.",
-      "imagen": "img/toyota-hilux-archivo.jpg",
-      "alt": "Imagen de archivo de una camioneta Toyota Hilux de la generación anterior",
-      "credito": "Vehículos automotores, uno de los rubros con mayor caída en octubre. Imagen de archivo. (Captainmorlypogi1959/Wikimedia Commons)"
-    },
-    {
-      "slug": "bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911",
-      "href": "notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html",
+      "slug": "dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923",
+      "href": "notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html",
       "kicker": "Mercados · Dólar y reservas",
-      "titulo": "El BCRA hizo su mayor compra de dólares de diciembre y el riesgo país volvió a superar los 900 puntos",
-      "bajada": "La autoridad monetaria adquirió u$s65 millones y las reservas brutas subieron a u$s49.322 millones. El indicador de J.P. Morgan cerró en 911 puntos en una rueda marcada por la suba de tasas de la Reserva Federal.",
+      "titulo": "El dólar oficial cerró a $1.655, un nuevo máximo, y el BCRA no compró divisas aunque las reservas subieron a u$s49.596 millones",
+      "bajada": "El minorista en el Banco Nación sumó $5 y acumula $15 de suba en diciembre. El mayorista terminó a $1.628 y el riesgo país avanzó a 923 puntos.",
       "imagen": "img/bcra-edificio-reconquista.jpg",
       "alt": "Edificio del Banco Central de la República Argentina en la calle Reconquista",
       "credito": "Sede del Banco Central de la República Argentina. Imagen de archivo. (Casa Rosada/Wikimedia Commons)"
+    },
+    {
+      "slug": "cordoba-crecidas-rios-anisacate-tala-huasi-tres-muertes-prevencion",
+      "href": "notas/cordoba-crecidas-rios-anisacate-tala-huasi-tres-muertes-prevencion.html",
+      "kicker": "Provincias · Córdoba",
+      "titulo": "Córdoba: tres personas murieron en dos días por crecidas repentinas en ríos serranos y crece el llamado a respetar las alertas",
+      "bajada": "Una religiosa y una niña fallecieron el miércoles en el río Anisacate, y una nena de tres años, el martes en el río San Antonio, en Tala Huasi. Las autoridades recuerdan que estos cauces pueden crecer en minutos.",
+      "imagen": "img/traslasierra.jpg",
+      "alt": "Paisaje serrano del valle de Traslasierra, en Córdoba",
+      "credito": "Paisaje serrano de Traslasierra, en Córdoba. Imagen de archivo. (nestorgalina/Wikimedia Commons)"
     }
   ],
   "abajo": [
     {
-      "slug": "reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027",
-      "href": "notas/reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027.html",
-      "kicker": "Mundo · Estados Unidos",
-      "titulo": "La Reserva Federal subió la tasa un cuarto de punto, al rango de 4% a 4,25%, por decisión unánime",
-      "bajada": "Es la segunda suba en tres meses. La Fed proyecta para 2027 una inflación de 2,4% y la mayoría de sus miembros anticipa nuevas subas. El presidente Donald Trump volvió a criticar la decisión.",
-      "imagen": "img/reserva-federal-eccles.jpg",
-      "alt": "Edificio Marriner S. Eccles, sede de la Junta de la Reserva Federal en Washington",
-      "credito": "Edificio Marriner S. Eccles, sede de la Reserva Federal, en Washington. Imagen de archivo. (Reserva Federal de EE.UU./Wikimedia Commons, dominio público)"
+      "slug": "southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias",
+      "href": "notas/southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias.html",
+      "kicker": "Negocios · Energía",
+      "titulo": "Southern Energy empezó a tender el gasoducto submarino que llevará el gas de Vaca Muerta al buque de GNL en Río Negro",
+      "bajada": "La cañería, de cinco kilómetros y 20 pulgadas de diámetro, se instala en Fuerte Argentino, a unos 35 kilómetros de Las Grutas, y conectará la costa con el Hilli Episeyo, que prevé exportar desde 2027.",
+      "imagen": "img/anelo.jpg",
+      "alt": "Vista de Añelo, en Neuquén, en el área de Vaca Muerta",
+      "credito": "Añelo, en Neuquén, en el área de Vaca Muerta, de donde saldrá el gas que exportará Southern Energy. Imagen de archivo. (Horacio_Fernandez/Wikimedia Commons)"
     },
     {
-      "slug": "cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor",
-      "href": "notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html",
-      "kicker": "Provincias · Córdoba",
-      "titulo": "Córdoba financiará la incorporación de 100 investigadores a empresas y abrirá 40 cargos en el Ceprocor",
-      "bajada": "El programa Córdoba Ciencia en Empresas pagará durante 12 meses una asignación de tres salarios mínimos, con 67% a cargo de la Provincia y 33% de las empresas. Las inscripciones para los primeros concursos del Ceprocor serán del 14 al 18 de diciembre.",
-      "imagen": "img/llaryora.jpg",
-      "alt": "Retrato del gobernador de Córdoba, Martín Llaryora",
-      "credito": "Martín Llaryora, gobernador de Córdoba. Imagen de archivo. (Gobierno argentino/Wikimedia Commons)"
+      "slug": "eisenkot-asume-primer-ministro-israel-58-votos-gobierno-minoria",
+      "href": "notas/eisenkot-asume-primer-ministro-israel-58-votos-gobierno-minoria.html",
+      "kicker": "Mundo · Israel",
+      "titulo": "Gadi Eisenkot asumió como primer ministro de Israel con 58 votos y encabeza el primer gobierno que empieza en minoría",
+      "bajada": "La Knéset aprobó la investidura del exjefe del Ejército con 58 votos a favor y 50 en contra, y puso fin al mandato de Benjamin Netanyahu. El apoyo del partido árabe Raam fue decisivo.",
+      "imagen": "img/knesset-jerusalem.jpg",
+      "alt": "Edificio de la Knéset, el Parlamento israelí, en Jerusalén",
+      "credito": "Edificio de la Knéset, el Parlamento israelí, en Jerusalén. Imagen de archivo. (Gary Todd/Wikimedia Commons)"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10",
-      "href": "notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html",
+      "slug": "presupuesto-2027-senado-dictamen-universidades-9-3-billones-cin-acuerdo",
+      "href": "notas/presupuesto-2027-senado-dictamen-universidades-9-3-billones-cin-acuerdo.html",
       "kicker": "Política · Presupuesto 2027",
-      "titulo": "Presupuesto 2027: los rectores consideraron insuficientes los $9,3 billones que ofreció el Gobierno y el Senado busca dictamen este jueves",
-      "bajada": "La Comisión de Presupuesto y Hacienda del Senado se reúne a las 15. El oficialismo subió la oferta para las universidades un 26% sobre el proyecto original, pero el Consejo Interuniversitario Nacional pide que los fondos figuren en la ley y se transfieran de forma directa.",
-      "imagen": "img/congreso.jpg",
-      "alt": "Palacio del Congreso de la Nación, en Buenos Aires",
-      "credito": "Palacio del Congreso de la Nación, en Buenos Aires. Imagen de archivo. (Ezarate/Wikimedia Commons)"
+      "titulo": "Presupuesto 2027: el Senado dictaminó con $9,3 billones para las universidades y el CIN confirmó un acuerdo con el Gobierno",
+      "bajada": "La comisión de Presupuesto y Hacienda firmó el dictamen de mayoría el jueves y el proyecto irá al recinto el 17 de diciembre. Los rectores destacaron que casi todos los fondos quedarán distribuidos con afectación específica a cada universidad.",
+      "imagen": "img/senado.jpg",
+      "alt": "Recinto del Senado de la Nación Argentina",
+      "credito": "Recinto del Senado de la Nación, donde se tratará el Presupuesto 2027. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
     },
     {
-      "slug": "indec-industria-cae-2-7-octubre-construccion-isac-3-2",
-      "href": "notas/indec-industria-cae-2-7-octubre-construccion-isac-3-2.html",
-      "kicker": "Economía · INDEC",
-      "titulo": "La industria cayó 2,7% interanual en octubre y la construcción 3,2%, según el INDEC",
-      "bajada": "En la comparación con septiembre, la producción industrial creció 0,7% y sumó tres meses seguidos en alza. En los primeros diez meses del año, la industria acumula una baja de 2,6% y la construcción, una suba de 0,8%.",
-      "imagen": "img/toyota-hilux-archivo.jpg",
-      "alt": "Imagen de archivo de una camioneta Toyota Hilux de la generación anterior",
-      "credito": "Vehículos automotores, uno de los rubros con mayor caída en octubre. Imagen de archivo. (Captainmorlypogi1959/Wikimedia Commons)"
-    },
-    {
-      "slug": "bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911",
-      "href": "notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html",
+      "slug": "dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923",
+      "href": "notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html",
       "kicker": "Mercados · Dólar y reservas",
-      "titulo": "El BCRA hizo su mayor compra de dólares de diciembre y el riesgo país volvió a superar los 900 puntos",
-      "bajada": "La autoridad monetaria adquirió u$s65 millones y las reservas brutas subieron a u$s49.322 millones. El indicador de J.P. Morgan cerró en 911 puntos en una rueda marcada por la suba de tasas de la Reserva Federal.",
+      "titulo": "El dólar oficial cerró a $1.655, un nuevo máximo, y el BCRA no compró divisas aunque las reservas subieron a u$s49.596 millones",
+      "bajada": "El minorista en el Banco Nación sumó $5 y acumula $15 de suba en diciembre. El mayorista terminó a $1.628 y el riesgo país avanzó a 923 puntos.",
       "imagen": "img/bcra-edificio-reconquista.jpg",
       "alt": "Edificio del Banco Central de la República Argentina en la calle Reconquista",
       "credito": "Sede del Banco Central de la República Argentina. Imagen de archivo. (Casa Rosada/Wikimedia Commons)"
     },
     {
-      "slug": "reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027",
-      "href": "notas/reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027.html",
-      "kicker": "Mundo · Estados Unidos",
-      "titulo": "La Reserva Federal subió la tasa un cuarto de punto, al rango de 4% a 4,25%, por decisión unánime",
-      "bajada": "Es la segunda suba en tres meses. La Fed proyecta para 2027 una inflación de 2,4% y la mayoría de sus miembros anticipa nuevas subas. El presidente Donald Trump volvió a criticar la decisión.",
-      "imagen": "img/reserva-federal-eccles.jpg",
-      "alt": "Edificio Marriner S. Eccles, sede de la Junta de la Reserva Federal en Washington",
-      "credito": "Edificio Marriner S. Eccles, sede de la Reserva Federal, en Washington. Imagen de archivo. (Reserva Federal de EE.UU./Wikimedia Commons, dominio público)"
+      "slug": "cordoba-crecidas-rios-anisacate-tala-huasi-tres-muertes-prevencion",
+      "href": "notas/cordoba-crecidas-rios-anisacate-tala-huasi-tres-muertes-prevencion.html",
+      "kicker": "Provincias · Córdoba",
+      "titulo": "Córdoba: tres personas murieron en dos días por crecidas repentinas en ríos serranos y crece el llamado a respetar las alertas",
+      "bajada": "Una religiosa y una niña fallecieron el miércoles en el río Anisacate, y una nena de tres años, el martes en el río San Antonio, en Tala Huasi. Las autoridades recuerdan que estos cauces pueden crecer en minutos.",
+      "imagen": "img/traslasierra.jpg",
+      "alt": "Paisaje serrano del valle de Traslasierra, en Córdoba",
+      "credito": "Paisaje serrano de Traslasierra, en Córdoba. Imagen de archivo. (nestorgalina/Wikimedia Commons)"
     },
     {
-      "slug": "cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor",
-      "href": "notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html",
-      "kicker": "Provincias · Córdoba",
-      "titulo": "Córdoba financiará la incorporación de 100 investigadores a empresas y abrirá 40 cargos en el Ceprocor",
-      "bajada": "El programa Córdoba Ciencia en Empresas pagará durante 12 meses una asignación de tres salarios mínimos, con 67% a cargo de la Provincia y 33% de las empresas. Las inscripciones para los primeros concursos del Ceprocor serán del 14 al 18 de diciembre.",
-      "imagen": "img/llaryora.jpg",
-      "alt": "Retrato del gobernador de Córdoba, Martín Llaryora",
-      "credito": "Martín Llaryora, gobernador de Córdoba. Imagen de archivo. (Gobierno argentino/Wikimedia Commons)"
+      "slug": "southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias",
+      "href": "notas/southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias.html",
+      "kicker": "Negocios · Energía",
+      "titulo": "Southern Energy empezó a tender el gasoducto submarino que llevará el gas de Vaca Muerta al buque de GNL en Río Negro",
+      "bajada": "La cañería, de cinco kilómetros y 20 pulgadas de diámetro, se instala en Fuerte Argentino, a unos 35 kilómetros de Las Grutas, y conectará la costa con el Hilli Episeyo, que prevé exportar desde 2027.",
+      "imagen": "img/anelo.jpg",
+      "alt": "Vista de Añelo, en Neuquén, en el área de Vaca Muerta",
+      "credito": "Añelo, en Neuquén, en el área de Vaca Muerta, de donde saldrá el gas que exportará Southern Energy. Imagen de archivo. (Horacio_Fernandez/Wikimedia Commons)"
+    },
+    {
+      "slug": "eisenkot-asume-primer-ministro-israel-58-votos-gobierno-minoria",
+      "href": "notas/eisenkot-asume-primer-ministro-israel-58-votos-gobierno-minoria.html",
+      "kicker": "Mundo · Israel",
+      "titulo": "Gadi Eisenkot asumió como primer ministro de Israel con 58 votos y encabeza el primer gobierno que empieza en minoría",
+      "bajada": "La Knéset aprobó la investidura del exjefe del Ejército con 58 votos a favor y 50 en contra, y puso fin al mandato de Benjamin Netanyahu. El apoyo del partido árabe Raam fue decisivo.",
+      "imagen": "img/knesset-jerusalem.jpg",
+      "alt": "Edificio de la Knéset, el Parlamento israelí, en Jerusalén",
+      "credito": "Edificio de la Knéset, el Parlamento israelí, en Jerusalén. Imagen de archivo. (Gary Todd/Wikimedia Commons)"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-09",
+    "edicion": "2026-12-10",
     "notas": [
       {
-        "slug": "riesgo-pais-898-milei-recompra-deuda-bid-dfc",
-        "href": "notas/riesgo-pais-898-milei-recompra-deuda-bid-dfc.html",
-        "kicker": "Mercados · Deuda",
-        "titulo": "El riesgo país bajó 53 puntos, a 898, después de que Milei abriera la puerta a una recompra de deuda",
-        "bajada": "El Presidente dijo que, si los bonos llegan a precios «ridículos», el Gobierno puede «explorar» un rescate. Economía retomó conversaciones con el BID y la agencia estadounidense DFC para una eventual operación, que todavía está en una etapa preliminar.",
-        "imagen": "img/bolsa-comercio-buenos-aires.jpg",
-        "alt": "Fachada de la Bolsa de Comercio de Buenos Aires",
-        "credito": "Bolsa de Comercio de Buenos Aires. Imagen de archivo. (Antonio García/Wikimedia Commons)"
-      },
-      {
-        "slug": "universidades-presupuesto-2027-gobierno-define-oferta-comision-senado-jueves-10",
-        "href": "notas/universidades-presupuesto-2027-gobierno-define-oferta-comision-senado-jueves-10.html",
+        "slug": "presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10",
+        "href": "notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html",
         "kicker": "Política · Presupuesto 2027",
-        "titulo": "Presupuesto 2027: el Gobierno define su oferta para las universidades, a un día de que el Senado retome el debate en comisión",
-        "bajada": "El jefe de Gabinete, Diego Santilli, se reúne este miércoles con funcionarios de Economía y de Educación para cerrar la propuesta a los rectores. La negociación gira entre $9 y $11 billones; la Comisión de Presupuesto y Hacienda vuelve a reunirse el jueves a las 10.",
-        "imagen": "img/senado.jpg",
-        "alt": "Recinto del Senado de la Nación Argentina",
-        "credito": "Recinto del Senado de la Nación, donde se debate el Presupuesto 2027. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons)"
+        "titulo": "Presupuesto 2027: los rectores consideraron insuficientes los $9,3 billones que ofreció el Gobierno y el Senado busca dictamen este jueves",
+        "bajada": "La Comisión de Presupuesto y Hacienda del Senado se reúne a las 15. El oficialismo subió la oferta para las universidades un 26% sobre el proyecto original, pero el Consejo Interuniversitario Nacional pide que los fondos figuren en la ley y se transfieran de forma directa.",
+        "imagen": "img/congreso.jpg",
+        "alt": "Palacio del Congreso de la Nación, en Buenos Aires",
+        "credito": "Palacio del Congreso de la Nación, en Buenos Aires. Imagen de archivo. (Ezarate/Wikimedia Commons)"
       },
       {
-        "slug": "alerta-naranja-tormentas-cordoba-miercoles-9-diciembre-120-milimetros",
-        "href": "notas/alerta-naranja-tormentas-cordoba-miercoles-9-diciembre-120-milimetros.html",
-        "kicker": "Provincias · Clima",
-        "titulo": "Alerta naranja por tormentas fuertes en Córdoba y otras provincias: el SMN prevé entre 70 y 120 milímetros, granizo y ráfagas de más de 90 km/h",
-        "bajada": "El aviso del Servicio Meteorológico Nacional para este miércoles 9 de diciembre alcanza también a Santa Fe, San Luis, La Pampa, Chaco, Formosa, Santiago del Estero y La Rioja. Entre Ríos, Corrientes, Misiones y el NOA quedaron bajo alerta amarilla.",
-        "imagen": "img/tormenta-cordoba.jpg",
-        "alt": "Nubes de tormenta sobre la ciudad de Córdoba",
-        "credito": "Imagen de archivo de una tormenta sobre la ciudad de Córdoba. (Nahuel Patiño/Wikimedia Commons)"
+        "slug": "indec-industria-cae-2-7-octubre-construccion-isac-3-2",
+        "href": "notas/indec-industria-cae-2-7-octubre-construccion-isac-3-2.html",
+        "kicker": "Economía · INDEC",
+        "titulo": "La industria cayó 2,7% interanual en octubre y la construcción 3,2%, según el INDEC",
+        "bajada": "En la comparación con septiembre, la producción industrial creció 0,7% y sumó tres meses seguidos en alza. En los primeros diez meses del año, la industria acumula una baja de 2,6% y la construcción, una suba de 0,8%.",
+        "imagen": "img/toyota-hilux-archivo.jpg",
+        "alt": "Imagen de archivo de una camioneta Toyota Hilux de la generación anterior",
+        "credito": "Vehículos automotores, uno de los rubros con mayor caída en octubre. Imagen de archivo. (Captainmorlypogi1959/Wikimedia Commons)"
       },
       {
-        "slug": "reserva-federal-define-tasas-suba-25-puntos-4-4-25-ultima-reunion-2026",
-        "href": "notas/reserva-federal-define-tasas-suba-25-puntos-4-4-25-ultima-reunion-2026.html",
+        "slug": "bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911",
+        "href": "notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html",
+        "kicker": "Mercados · Dólar y reservas",
+        "titulo": "El BCRA hizo su mayor compra de dólares de diciembre y el riesgo país volvió a superar los 900 puntos",
+        "bajada": "La autoridad monetaria adquirió u$s65 millones y las reservas brutas subieron a u$s49.322 millones. El indicador de J.P. Morgan cerró en 911 puntos en una rueda marcada por la suba de tasas de la Reserva Federal.",
+        "imagen": "img/bcra-edificio-reconquista.jpg",
+        "alt": "Edificio del Banco Central de la República Argentina en la calle Reconquista",
+        "credito": "Sede del Banco Central de la República Argentina. Imagen de archivo. (Casa Rosada/Wikimedia Commons)"
+      },
+      {
+        "slug": "reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027",
+        "href": "notas/reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027.html",
         "kicker": "Mundo · Estados Unidos",
-        "titulo": "La Reserva Federal define hoy las tasas y el mercado espera una suba de 0,25 puntos, al rango de 4% a 4,25%",
-        "bajada": "Es la última reunión del año del Comité Federal de Mercado Abierto. La inflación de Estados Unidos lleva más de cinco años por encima de la meta del 2% y el PBI creció 4,3% anualizado en el tercer trimestre. La decisión importa para la Argentina por su impacto en los bonos emergentes.",
+        "titulo": "La Reserva Federal subió la tasa un cuarto de punto, al rango de 4% a 4,25%, por decisión unánime",
+        "bajada": "Es la segunda suba en tres meses. La Fed proyecta para 2027 una inflación de 2,4% y la mayoría de sus miembros anticipa nuevas subas. El presidente Donald Trump volvió a criticar la decisión.",
         "imagen": "img/reserva-federal-eccles.jpg",
         "alt": "Edificio Marriner S. Eccles, sede de la Junta de la Reserva Federal en Washington",
-        "credito": "Edificio Marriner S. Eccles, sede de la Junta de Gobernadores de la Reserva Federal, en Washington. Imagen de archivo. (Reserva Federal de EE.UU./Wikimedia Commons, dominio público)"
+        "credito": "Edificio Marriner S. Eccles, sede de la Reserva Federal, en Washington. Imagen de archivo. (Reserva Federal de EE.UU./Wikimedia Commons, dominio público)"
       },
       {
-        "slug": "fin-de-semana-largo-diciembre-came-1-51-millones-turistas-399290-millones",
-        "href": "notas/fin-de-semana-largo-diciembre-came-1-51-millones-turistas-399290-millones.html",
-        "kicker": "Economía · Turismo",
-        "titulo": "Fin de semana largo de diciembre: viajaron 1,51 millones de turistas y el gasto total creció 19,3% real, según CAME",
-        "bajada": "El movimiento dejó $399.290 millones y quedó entre los tres feriados de mayor gasto del año. Pero cada turista gastó en promedio $120.196 por día, un 1% menos que en el mismo feriado de 2025, descontada la inflación.",
-        "imagen": "img/mar-del-plata-la-perla.jpg",
-        "alt": "Balnearios de la playa La Perla, en Mar del Plata",
-        "credito": "Balnearios de La Perla, en Mar del Plata, en febrero de 2017. Imagen de archivo. (Ezarate/Wikimedia Commons, CC BY-SA 4.0)"
+        "slug": "cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor",
+        "href": "notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html",
+        "kicker": "Provincias · Córdoba",
+        "titulo": "Córdoba financiará la incorporación de 100 investigadores a empresas y abrirá 40 cargos en el Ceprocor",
+        "bajada": "El programa Córdoba Ciencia en Empresas pagará durante 12 meses una asignación de tres salarios mínimos, con 67% a cargo de la Provincia y 33% de las empresas. Las inscripciones para los primeros concursos del Ceprocor serán del 14 al 18 de diciembre.",
+        "imagen": "img/llaryora.jpg",
+        "alt": "Retrato del gobernador de Córdoba, Martín Llaryora",
+        "credito": "Martín Llaryora, gobernador de Córdoba. Imagen de archivo. (Gobierno argentino/Wikimedia Commons)"
       }
     ]
   }

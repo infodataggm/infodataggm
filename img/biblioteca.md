@@ -12,14 +12,14 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
+Total: **84** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
 | `firma-guillermo.jpg` | firma, redacción, portada | Guillermo Monzón / InfoDataGGM | Foto propia | `index.html` (tapa) |
 | `firma-yuliana.jpg` | firma, redacción, portada | InfoDataGGM | Archivo InfoDataGGM | `index.html` (tapa) |
 | `milei-bullrich.jpg` | política, gobierno, congreso | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/tregua-paso-congreso.html`, `notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html` |
-| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html`, `notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html`, `notas/universidades-presupuesto-2027-gobierno-define-oferta-comision-senado-jueves-10.html` |
+| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html`, `notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html`, `notas/universidades-presupuesto-2027-gobierno-define-oferta-comision-senado-jueves-10.html`, `notas/presupuesto-2027-senado-dictamen-universidades-9-3-billones-cin-acuerdo.html` |
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html` |
 | `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html`, `notas/final-clausura-rosario-central-river-sabado-12-la-plata-19-horas.html` |
 | `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html`, `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html`, `notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html` |
@@ -27,12 +27,12 @@ Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
 | `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html`, `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html` |
 | `pullaro.jpg` | política, santa fe, gobernadores, provincias | Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR) | CC BY-SA 2.5 AR | `portada (index.html)` |
-| `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html` |
+| `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html`, `notas/southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
 | `palacio-san-martin.jpg` | diplomacia, cancillería, malvinas, política | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/rockhopper-contratistas-sea-lion.html`, `notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html` |
 | `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política, tidm, sea lion | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html`, `notas/malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros.html` |
 | `villa-dolores.jpg` | córdoba, clima, granizo, traslasierra | Gabriel79 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/granizo-traslasierra.html` |
-| `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html` |
+| `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html`, `notas/cordoba-crecidas-rios-anisacate-tala-huasi-tres-muertes-prevencion.html` |
 | `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html`, `notas/villaguay-fuertes-proyecto-condonar-deudas-clubes-contribucion-mejoras.html` |
 | `tesla.jpg` | tecnología, autos, tesla, negocios | Alexander-93 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesla-venta-online.html` |
 | `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html`, `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html` |
@@ -73,7 +73,7 @@ Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
 | `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html` |
-| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`, `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html` |
+| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`, `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html`, `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
 | `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html`, `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html`, `notas/ypf-buffer-precios-garrafas-descuento-10-app.html` |
@@ -90,7 +90,7 @@ Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 | `toyota-hilux-archivo.jpg` | negocios, industria, automotriz, toyota, hilux, zárate | Captainmorlypogi1959 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/toyota-hilux-novena-generacion-zarate-400-millones.html`, `notas/indec-industria-cae-2-7-octubre-construccion-isac-3-2.html` |
 | `museo-emilio-caraffa-poeta-lugones.jpg` | artes, córdoba, ilustración, museo caraffa, centro cultural córdoba | Lassabias / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ilustrazo-festival-cordoba-feria-100-puestos.html` |
 | `parque-nacional-nahuel-huapi.jpg` | provincias, patagonia, parques nacionales, nahuel huapi, bosque, lago, incendios | LBM1948 / Wikimedia Commons (CC BY-SA 4.0), 1994 | CC BY-SA 4.0 | `portada (index.html)`, `notas/emergencia-ignea-parques-nacionales-patagonia-prohiben-fuego-abril-2027.html` |
-| `knesset-jerusalem.jpg` | mundo, israel, knéset, parlamento, jerusalén, política internacional | Gary Todd / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html` |
+| `knesset-jerusalem.jpg` | mundo, israel, knéset, parlamento, jerusalén, política internacional | Gary Todd / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html`, `notas/eisenkot-asume-primer-ministro-israel-58-votos-gobierno-minoria.html` |
 | `concesionaria-autos-0km.jpg` | economía, autos, 0 km, concesionaria, planes de ahorro, automotriz | Harrison Keely / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/competitividad-financiera-planes-de-ahorro-derogacion-regimen-1943-igj.html` |
 | `rheinmetall-unterluess.jpg` | mundo, defensa, industria de armas, rheinmetall, alemania, europa, sipri | Hajotthu / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/sipri-top-100-armas-record-766000-millones-2025-europa-ia.html` |
 | `mercadolibre-edificio-saavedra.jpg` | tecnología, mercado libre, comercio electrónico, inteligencia artificial, buenos aires, saavedra | Fernando Martello / Wikimedia Commons (CC BY-SA 4.0), 14/07/2021 | CC BY-SA 4.0 | `notas/mercado-libre-bloquea-agentes-ia-compras.html` |
@@ -131,6 +131,7 @@ Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
   - `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html` — El Senado postergó el dictamen del Presupuesto 2027 hasta el jueves 10 (04/12/2026)
   - `notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html` — Universidades: el Gobierno prepara una propuesta formal antes del jueves 10 (07/12/2026)
   - `notas/universidades-presupuesto-2027-gobierno-define-oferta-comision-senado-jueves-10.html` — Presupuesto 2027: el Gobierno define su oferta para las universidades (09/12/2026)
+  - `notas/presupuesto-2027-senado-dictamen-universidades-9-3-billones-cin-acuerdo.html` — Presupuesto 2027: dictamen del Senado y acuerdo con el CIN (11/12/2026)
 
 
 ### `bombonera.jpg`
@@ -232,6 +233,8 @@ Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
   - `notas/pluspetrol-salud-anelo.html` — Pluspetrol destinará hasta USD 490.000 a obras de salud en Añelo y Rincón de los Sauces
   - `notas/pymes-anelo-vaca-muerta.html` — Pymes de Añelo advierten rebajas de contratos y demoras de pago en Vaca Muerta
   - `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html` — Argentina LNG: YPF, Eni y XRG aprobaron la decisión final de inversión
+  - `notas/southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias.html` — Southern Energy: gasoducto submarino para GNL (11/12/2026)
+
 
 ### `quirno.jpg`
 
@@ -287,6 +290,7 @@ Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html` — Granizo en Córdoba y alertas por tormentas del martes 8 (08/12/2026)
+  - `notas/cordoba-crecidas-rios-anisacate-tala-huasi-tres-muertes-prevencion.html` — Córdoba: crecidas repentinas en ríos serranos (11/12/2026)
 
 
 ### `villaguay.jpg`
@@ -751,6 +755,7 @@ Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
   - `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html` — REM del BCRA: los analistas elevaron a 31,1% la inflación esperada para 2026 y recortaron el crecimiento a 0,6% (05/12/2026)
   - `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html` — Mercados: riesgo país 951 puntos y Merval −1,7% el lunes 7 (08/12/2026)
   - `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html` — BCRA: mayor compra de diciembre y riesgo país en 911 (10/12/2026)
+  - `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html` — Dólar oficial en máximo de $1.655 y reservas (11/12/2026)
 
 
 ### `estadio-centenario-montevideo.jpg`
@@ -938,6 +943,8 @@ Total: **84** imágenes catalogadas. Actualizado el 10 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/eisenkot-forma-gobierno-israel-61-bancas-knesset-herzog.html` — Israel: Eisenkot informó que logró formar gobierno (07/12/2026)
+  - `notas/eisenkot-asume-primer-ministro-israel-58-votos-gobierno-minoria.html` — Israel: Eisenkot asumió como primer ministro (11/12/2026)
+
 
 ### `concesionaria-autos-0km.jpg`
 
