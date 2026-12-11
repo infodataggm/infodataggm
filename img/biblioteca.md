@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **84** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
+Total: **90** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -104,6 +104,12 @@ Total: **84** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
 | `cannabis-fumado-iarc-probablemente-cancerigeno.jpg` | vida sana, cannabis, cáncer, iarc, oms | Motiur Rahman Oni / Wikimedia Commons (CC BY-SA 4.0), 15/02/2016 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cannabis-fumado-iarc-probablemente-cancerigeno.html` |
 | `final-clausura-river-central-estadio-unico-la-plata.jpg` | deportes, fútbol, final clausura, river, rosario central, estadio único, la plata | Iván Furlan / Wikimedia Commons (CC BY-SA 4.0), 13/10/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html` |
 | `antena-telecomunicaciones-villa-dominico.jpg` | tecnología, telecomunicaciones, ciberseguridad, ley argentina digital, antenas | Sergio Moises Panei Pitrau / Wikimedia Commons (CC BY 4.0), mayo de 2019 | CC BY 4.0 | `portada (index.html)`, `notas/telecomunicaciones-ciberseguridad-ley-argentina-digital-equipos.html` |
+| `talleres-boca-femenino-clausura-la-boutique.jpg` | deportes, fútbol femenino, talleres, boca, clausura, la boutique, córdoba | Alejandro Tiraboschi / Wikimedia Commons (CC BY-SA 4.0), 16/11/2008 | CC BY-SA 4.0 | `portada (index.html)`, `notas/talleres-boca-femenino-clausura-titulo-la-boutique.html` |
+| `ofidismo-mordeduras-serpientes-ben-837.jpg` | salud, ofidismo, serpientes, yarará, antivenenos, malbrán, córdoba, boletín epidemiológico | Matias Popoff / Wikimedia Commons (CC BY-SA 4.0), marzo de 2024 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ofidismo-mordeduras-serpientes-ben-837.html` |
+| `dia-nacional-del-tango-cordoba.jpg` | artes, córdoba, tango, día nacional del tango, buen pastor, mercado norte, milonga | Alelazca / Wikimedia Commons (CC BY-SA 4.0), junio de 2016 | CC BY-SA 4.0 | `portada (index.html)`, `notas/dia-nacional-del-tango-cordoba.html` |
+| `prevencion-cardiovascular-guia-aha-acc-2026.jpg` | vida sana, corazón, prevención cardiovascular, actividad física, sueño, alcohol, aha, acc | John Robert McPherson / Wikimedia Commons (CC BY-SA 4.0), 03/04/2020 | CC BY-SA 4.0 | `portada (index.html)`, `notas/prevencion-cardiovascular-guia-aha-acc-2026.html` |
+| `trigo-bcr-25-8-millones-djve-record.jpg` | negocios, agro, trigo, cosecha, bolsa de comercio de rosario, djve, exportaciones | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), 11/04/2025 | CC BY-SA 4.0 | `portada (index.html)`, `notas/trigo-bcr-25-8-millones-djve-record.html` |
+| `centro-de-datos-servidores-balticservers.jpg` | tecnología, inteligencia artificial, centros de datos, pampa energía, kaszek, patagonia, rigi | BalticServers.com / Wikimedia Commons (CC BY-SA 3.0), 17/03/2013 | CC BY-SA 3.0 | `portada (index.html)`, `notas/pampa-energia-kaszek-centro-de-datos-ia-patagonia.html` |
 
 ## Detalle por archivo
 
@@ -1086,3 +1092,69 @@ Total: **84** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/telecomunicaciones-ciberseguridad-ley-argentina-digital-equipos.html` — El proyecto de alianza con Estados Unidos cambia la ley de telecomunicaciones y suma exigencias de ciberseguridad (10/12/2026)
+
+### `talleres-boca-femenino-clausura-la-boutique.jpg`
+
+- **Etiquetas:** deportes, fútbol femenino, talleres, boca, clausura, la boutique, córdoba
+- **Autor:** Alejandro Tiraboschi / Wikimedia Commons (CC BY-SA 4.0), 16/11/2008
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:LaBoutiqueTalleresCordoba.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:LaBoutiqueTalleresCordoba.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/talleres-boca-femenino-clausura-titulo-la-boutique.html` — Talleres recibe hoy a Boca en La Boutique y necesita ganar para ser campeón del Clausura femenino (11/12/2026)
+
+### `ofidismo-mordeduras-serpientes-ben-837.jpg`
+
+- **Etiquetas:** salud, ofidismo, serpientes, yarará, antivenenos, malbrán, córdoba, boletín epidemiológico
+- **Autor:** Matias Popoff / Wikimedia Commons (CC BY-SA 4.0), marzo de 2024
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Vista cenital de Bothrops alternatus.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Vista_cenital_de_Bothrops_alternatus.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/ofidismo-mordeduras-serpientes-ben-837.html` — Mordeduras de serpiente: 2026 es el segundo año con más casos desde 2019 y Córdoba pasó de 27 a 37 (11/12/2026)
+
+### `dia-nacional-del-tango-cordoba.jpg`
+
+- **Etiquetas:** artes, córdoba, tango, día nacional del tango, buen pastor, mercado norte, milonga
+- **Autor:** Alelazca / Wikimedia Commons (CC BY-SA 4.0), junio de 2016
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Paseo del Buen Pastor, Nueva Córdoba.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Paseo_del_Buen_Pastor,_Nueva_C%C3%B3rdoba.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/dia-nacional-del-tango-cordoba.html` — Día Nacional del Tango: Córdoba abre hoy tres jornadas de orquestas, baile y milongas (11/12/2026)
+
+### `prevencion-cardiovascular-guia-aha-acc-2026.jpg`
+
+- **Etiquetas:** vida sana, corazón, prevención cardiovascular, actividad física, sueño, alcohol, aha, acc
+- **Autor:** John Robert McPherson / Wikimedia Commons (CC BY-SA 4.0), 03/04/2020
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Morning mist Walkers and Crepuscular rays 7th Brigade Park Chermside P1070897.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Morning_mist_Walkers_and_Crepuscular_rays_7th_Brigade_Park_Chermside_P1070897.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/prevencion-cardiovascular-guia-aha-acc-2026.html` — La nueva guía de prevención cardiovascular recomienda sumar fuerza, dormir mejor y no ver el alcohol como “saludable” (11/12/2026)
+
+### `trigo-bcr-25-8-millones-djve-record.jpg`
+
+- **Etiquetas:** negocios, agro, trigo, cosecha, bolsa de comercio de rosario, djve, exportaciones
+- **Autor:** Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), 11/04/2025
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Cosechadora John Deere en Ruta Nacional 89 rumbo a Quimilí, Provincia de Santiago del Estero (Argentina).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Cosechadora_John_Deere_en_Ruta_Nacional_89_rumbo_a_Quimil%C3%AD,_Provincia_de_Santiago_del_Estero_(Argentina).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/trigo-bcr-25-8-millones-djve-record.html` — La Bolsa de Comercio de Rosario subió a 25,8 millones de toneladas su estimación de trigo (11/12/2026)
+
+### `centro-de-datos-servidores-balticservers.jpg`
+
+- **Etiquetas:** tecnología, inteligencia artificial, centros de datos, pampa energía, kaszek, patagonia, rigi
+- **Autor:** BalticServers.com / Wikimedia Commons (CC BY-SA 3.0), 17/03/2013
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:BalticServers data center.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/pampa-energia-kaszek-centro-de-datos-ia-patagonia.html` — Pampa Energía y Kaszek preparan un centro de datos de IA en la Patagonia por unos USD 10.000 millones (11/12/2026)
