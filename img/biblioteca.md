@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **90** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
+Total: **93** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@ Total: **90** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
 | `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política, tidm, sea lion | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html`, `notas/malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros.html` |
 | `villa-dolores.jpg` | córdoba, clima, granizo, traslasierra | Gabriel79 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/granizo-traslasierra.html` |
 | `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html`, `notas/cordoba-crecidas-rios-anisacate-tala-huasi-tres-muertes-prevencion.html` |
-| `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html`, `notas/villaguay-fuertes-proyecto-condonar-deudas-clubes-contribucion-mejoras.html` |
+| `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html`, `notas/villaguay-fuertes-proyecto-condonar-deudas-clubes-contribucion-mejoras.html`, `notas/villaguay-balance-fuertes-interna-pj-2027.html` |
 | `tesla.jpg` | tecnología, autos, tesla, negocios | Alexander-93 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesla-venta-online.html` |
 | `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html`, `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html` |
 | `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html` |
@@ -99,7 +99,7 @@ Total: **90** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
 | `donacion-sangre-cordoba-diciembre-2026.jpg` | salud, donación de sangre, córdoba, banco de sangre | Noesedeno / Wikimedia Commons (CC BY-SA 4.0), abril de 2022 | CC BY-SA 4.0 | `notas/donacion-sangre-cordoba-diciembre-2026.html` |
 | `reserva-federal-eccles.jpg` | mundo, estados unidos, reserva federal, fed, tasas, washington | Federal Reserve / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/reserva-federal-define-tasas-suba-25-puntos-4-4-25-ultima-reunion-2026.html`, `notas/reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027.html` |
 | `mar-del-plata-la-perla.jpg` | economía, turismo, mar del plata, playa, costa atlántica, fin de semana largo | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/fin-de-semana-largo-diciembre-came-1-51-millones-turistas-399290-millones.html` |
-| `ley-fede-autismo-legislatura-cordoba.jpg` | salud, córdoba, legislatura, autismo, ley fede | Aguzanotti / Wikimedia Commons (CC BY-SA 4.0), marzo de 2023 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ley-fede-autismo-legislatura-cordoba.html` |
+| `ley-fede-autismo-legislatura-cordoba.jpg` | salud, córdoba, legislatura, autismo, ley fede | Aguzanotti / Wikimedia Commons (CC BY-SA 4.0), marzo de 2023 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ley-fede-autismo-legislatura-cordoba.html`, `notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html` |
 | `vicuna-josemaria-cobre-san-juan.jpg` | negocios, minería, cobre, san juan, vicuna, josemaría, rigi | McEwen Copper Inc. / Wikimedia Commons (CC BY-SA 4.0), 2024 | CC BY-SA 4.0 | `portada (index.html)`, `notas/vicuna-josemaria-cobre-san-juan.html` |
 | `cannabis-fumado-iarc-probablemente-cancerigeno.jpg` | vida sana, cannabis, cáncer, iarc, oms | Motiur Rahman Oni / Wikimedia Commons (CC BY-SA 4.0), 15/02/2016 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cannabis-fumado-iarc-probablemente-cancerigeno.html` |
 | `final-clausura-river-central-estadio-unico-la-plata.jpg` | deportes, fútbol, final clausura, river, rosario central, estadio único, la plata | Iván Furlan / Wikimedia Commons (CC BY-SA 4.0), 13/10/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html` |
@@ -111,6 +111,9 @@ Total: **90** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
 | `trigo-bcr-25-8-millones-djve-record.jpg` | negocios, agro, trigo, cosecha, bolsa de comercio de rosario, djve, exportaciones | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), 11/04/2025 | CC BY-SA 4.0 | `portada (index.html)`, `notas/trigo-bcr-25-8-millones-djve-record.html` |
 | `centro-de-datos-servidores-balticservers.jpg` | tecnología, inteligencia artificial, centros de datos, pampa energía, kaszek, patagonia, rigi | BalticServers.com / Wikimedia Commons (CC BY-SA 3.0), 17/03/2013 | CC BY-SA 3.0 | `portada (index.html)`, `notas/pampa-energia-kaszek-centro-de-datos-ia-patagonia.html` |
 
+| `construccion-privada-indice-construya-noviembre-2026.jpg` | economía, construcción, índice construya, cemento, edificios, córdoba, vivienda | Javier Luque / Wikimedia Commons (CC BY 2.0), 08/04/2013 | CC BY 2.0 | `portada (index.html)`, `notas/construccion-privada-indice-construya-noviembre-2026.html` |
+| `palacio-hacienda-ministerio-economia.jpg` | mercados, ministerio de economía, palacio de hacienda, licitación, tesoro, deuda, buenos aires | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesoro-renovo-91-vencimientos-licitacion-11-diciembre.html` |
+| `serbia-explosiones-fabrica-baric-12-diciembre.jpg` | mundo, serbia, barič, explosiones, fábrica de explosivos, prva iskra, río sava, belgrado | Bjoertvedt / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/serbia-explosiones-fabrica-baric-12-diciembre.html` |
 ## Detalle por archivo
 
 ### `milei-bullrich.jpg`
@@ -311,6 +314,8 @@ Total: **90** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
   - `notas/camion-villaguay.html` — Un camión con fertilizantes volcó en la Ruta 6, en jurisdicción de Villaguay, y cortó el tránsito más de cuatro horas
   - `notas/villaguay-homicidio-avenida-rocamora-investigacion.html` — Villaguay: investigan un homicidio en avenida Rocamora
   - `notas/villaguay-fuertes-proyecto-condonar-deudas-clubes-contribucion-mejoras.html` — Villaguay: Fuertes elevó al Concejo un proyecto para condonar la deuda de los clubes deportivos y eximirlos de la contribución por mejoras
+  - `notas/villaguay-balance-fuertes-interna-pj-2027.html` — Villaguay: balance de Fuertes e internas del PJ (12/12/2026)
+
 
 ### `tesla.jpg`
 
@@ -1048,6 +1053,8 @@ Total: **90** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/ley-fede-autismo-legislatura-cordoba.html` — Córdoba aprobó por unanimidad la “Ley Fede”, de capacitación obligatoria en autismo (10/12/2026)
+  - `notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html` — Karina Milei lanzó a Bornoroni como candidato a gobernador de Córdoba (12/12/2026)
+
 
 ### `vicuna-josemaria-cobre-san-juan.jpg`
 
@@ -1158,3 +1165,36 @@ Total: **90** imágenes catalogadas. Actualizado el 11 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/pampa-energia-kaszek-centro-de-datos-ia-patagonia.html` — Pampa Energía y Kaszek preparan un centro de datos de IA en la Patagonia por unos USD 10.000 millones (11/12/2026)
+
+### `construccion-privada-indice-construya-noviembre-2026.jpg`
+
+- **Etiquetas:** economía, construcción, índice construya, cemento, edificios, córdoba, vivienda
+- **Autor:** Javier Luque / Wikimedia Commons (CC BY 2.0), 08/04/2013
+- **Licencia:** CC BY 2.0
+- **Origen:** File:Torres en construcción en Barrio General Paz, Córdoba (Argentina).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Torres_en_construcci%C3%B3n_en_Barrio_General_Paz,_C%C3%B3rdoba_(Argentina).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/construccion-privada-indice-construya-noviembre-2026.html` — La construcción privada rebotó 12,5% en noviembre y cortó cinco meses de caída, según el Índice Construya (12/12/2026)
+
+### `palacio-hacienda-ministerio-economia.jpg`
+
+- **Etiquetas:** mercados, ministerio de economía, palacio de hacienda, licitación, tesoro, deuda, buenos aires
+- **Autor:** Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Edificio del Ministerio de Economía de la Nación Argentina, ubicado sobre la calle Hipólito Yrigoyen, frente al entorno de Plaza de Mayo, en la Ciudad de Buenos Aires.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Edificio_del_Ministerio_de_Econom%C3%ADa_de_la_Naci%C3%B3n_Argentina,_ubicado_sobre_la_calle_Hip%C3%B3lito_Yrigoyen,_frente_al_entorno_de_Plaza_de_Mayo,_en_la_Ciudad_de_Buenos_Aires.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/tesoro-renovo-91-vencimientos-licitacion-11-diciembre.html` — El Tesoro renovó el 91% de los vencimientos en la última licitación del año y estiró plazos hacia 2028 y 2029 (12/12/2026)
+
+### `serbia-explosiones-fabrica-baric-12-diciembre.jpg`
+
+- **Etiquetas:** mundo, serbia, barič, explosiones, fábrica de explosivos, prva iskra, río sava, belgrado
+- **Autor:** Bjoertvedt / Wikimedia Commons (CC BY-SA 4.0), 2015
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Sava by Barič IMG 0802 baric explosives plant.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/serbia-explosiones-fabrica-baric-12-diciembre.html` — Serbia: al menos 11 muertos y más de 1.700 heridos por explosiones en una fábrica de explosivos cerca de Belgrado (12/12/2026)
