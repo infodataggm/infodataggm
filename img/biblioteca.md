@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **93** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
+Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -104,7 +104,7 @@ Total: **93** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 | `cannabis-fumado-iarc-probablemente-cancerigeno.jpg` | vida sana, cannabis, cáncer, iarc, oms | Motiur Rahman Oni / Wikimedia Commons (CC BY-SA 4.0), 15/02/2016 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cannabis-fumado-iarc-probablemente-cancerigeno.html` |
 | `final-clausura-river-central-estadio-unico-la-plata.jpg` | deportes, fútbol, final clausura, river, rosario central, estadio único, la plata | Iván Furlan / Wikimedia Commons (CC BY-SA 4.0), 13/10/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html` |
 | `antena-telecomunicaciones-villa-dominico.jpg` | tecnología, telecomunicaciones, ciberseguridad, ley argentina digital, antenas | Sergio Moises Panei Pitrau / Wikimedia Commons (CC BY 4.0), mayo de 2019 | CC BY 4.0 | `portada (index.html)`, `notas/telecomunicaciones-ciberseguridad-ley-argentina-digital-equipos.html` |
-| `talleres-boca-femenino-clausura-la-boutique.jpg` | deportes, fútbol femenino, talleres, boca, clausura, la boutique, córdoba | Alejandro Tiraboschi / Wikimedia Commons (CC BY-SA 4.0), 16/11/2008 | CC BY-SA 4.0 | `portada (index.html)`, `notas/talleres-boca-femenino-clausura-titulo-la-boutique.html` |
+| `talleres-boca-femenino-clausura-la-boutique.jpg` | deportes, fútbol femenino, talleres, boca, clausura, la boutique, córdoba | Alejandro Tiraboschi / Wikimedia Commons (CC BY-SA 4.0), 16/11/2008 | CC BY-SA 4.0 | `portada (index.html)`, `notas/talleres-boca-femenino-clausura-titulo-la-boutique.html`, `notas/boca-campeon-clausura-femenino-empate-talleres.html` |
 | `ofidismo-mordeduras-serpientes-ben-837.jpg` | salud, ofidismo, serpientes, yarará, antivenenos, malbrán, córdoba, boletín epidemiológico | Matias Popoff / Wikimedia Commons (CC BY-SA 4.0), marzo de 2024 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ofidismo-mordeduras-serpientes-ben-837.html` |
 | `dia-nacional-del-tango-cordoba.jpg` | artes, córdoba, tango, día nacional del tango, buen pastor, mercado norte, milonga | Alelazca / Wikimedia Commons (CC BY-SA 4.0), junio de 2016 | CC BY-SA 4.0 | `portada (index.html)`, `notas/dia-nacional-del-tango-cordoba.html` |
 | `prevencion-cardiovascular-guia-aha-acc-2026.jpg` | vida sana, corazón, prevención cardiovascular, actividad física, sueño, alcohol, aha, acc | John Robert McPherson / Wikimedia Commons (CC BY-SA 4.0), 03/04/2020 | CC BY-SA 4.0 | `portada (index.html)`, `notas/prevencion-cardiovascular-guia-aha-acc-2026.html` |
@@ -114,6 +114,11 @@ Total: **93** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 | `construccion-privada-indice-construya-noviembre-2026.jpg` | economía, construcción, índice construya, cemento, edificios, córdoba, vivienda | Javier Luque / Wikimedia Commons (CC BY 2.0), 08/04/2013 | CC BY 2.0 | `portada (index.html)`, `notas/construccion-privada-indice-construya-noviembre-2026.html` |
 | `palacio-hacienda-ministerio-economia.jpg` | mercados, ministerio de economía, palacio de hacienda, licitación, tesoro, deuda, buenos aires | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesoro-renovo-91-vencimientos-licitacion-11-diciembre.html` |
 | `serbia-explosiones-fabrica-baric-12-diciembre.jpg` | mundo, serbia, barič, explosiones, fábrica de explosivos, prva iskra, río sava, belgrado | Bjoertvedt / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/serbia-explosiones-fabrica-baric-12-diciembre.html` |
+| `petroleo-millon-barriles-diarios-dia-del-petroleo-iapg.jpg` | negocios, petróleo, yacimiento, los perales, santa cruz, vaca muerta, producción, día del petróleo | nestor galina / Wikimedia Commons (CC BY 2.0), 02/11/2007 | CC BY 2.0 | `portada (index.html)`, `notas/petroleo-millon-barriles-diarios-dia-del-petroleo-iapg.html` |
+| `starlink-satelites-new-mexico.jpg` | tecnología, starlink, satélites, direct to cell, celulares, méxico, telecomunicaciones | M. Lewinsky / Wikimedia Commons (CC BY 4.0), febrero de 2022 | CC BY 4.0 | `portada (index.html)`, `notas/starlink-direct-to-cell-mexico-argentina-sin-fecha.html` |
+| `cascanueces-libertador-cordoba.jpg` | artes, córdoba, danza, ballet, el cascanueces, teatro del libertador, nora irinova | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0), noviembre de 2020 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cascanueces-libertador-cordoba.html` |
+| `marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.jpg` | salud, quirófano, cirugía, hospital, neurorehabilitación, marcos juárez, córdoba | Piotr Bodzek, MD / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.html` |
+| `dia-salud-universal-atencion-primaria-diciembre-2026.jpg` | vida sana, atención primaria, centro de salud, día de la salud universal, malvinas argentinas, córdoba | J3D3 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/dia-salud-universal-atencion-primaria-diciembre-2026.html` |
 ## Detalle por archivo
 
 ### `milei-bullrich.jpg`
@@ -1110,6 +1115,8 @@ Total: **93** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/talleres-boca-femenino-clausura-titulo-la-boutique.html` — Talleres recibe hoy a Boca en La Boutique y necesita ganar para ser campeón del Clausura femenino (11/12/2026)
+  - `notas/boca-campeon-clausura-femenino-empate-talleres.html` — Boca campeón del Clausura femenino tras empatar 1-1 con Talleres (12/12/2026)
+
 
 ### `ofidismo-mordeduras-serpientes-ben-837.jpg`
 
@@ -1198,3 +1205,58 @@ Total: **93** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/serbia-explosiones-fabrica-baric-12-diciembre.html` — Serbia: al menos 11 muertos y más de 1.700 heridos por explosiones en una fábrica de explosivos cerca de Belgrado (12/12/2026)
+
+### `petroleo-millon-barriles-diarios-dia-del-petroleo-iapg.jpg`
+
+- **Etiquetas:** negocios, petróleo, yacimiento, los perales, santa cruz, vaca muerta, producción, día del petróleo
+- **Autor:** nestor galina / Wikimedia Commons (CC BY 2.0), 02/11/2007
+- **Licencia:** CC BY 2.0
+- **Origen:** File:Yacimiento Los Perales, Santa Cruz.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Yacimiento_Los_Perales,_Santa_Cruz.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/petroleo-millon-barriles-diarios-dia-del-petroleo-iapg.html` — La Argentina llega al millón de barriles diarios de petróleo y la discusión pasa a la infraestructura (12/12/2026)
+
+### `starlink-satelites-new-mexico.jpg`
+
+- **Etiquetas:** tecnología, starlink, satélites, direct to cell, celulares, méxico, telecomunicaciones
+- **Autor:** M. Lewinsky / Wikimedia Commons (CC BY 4.0), febrero de 2022
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Starlink Satellites Overhead.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Overhead.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/starlink-direct-to-cell-mexico-argentina-sin-fecha.html` — Starlink prepara pruebas de conexión directa a celulares en México, mientras la Argentina sigue sin fecha (12/12/2026)
+
+### `cascanueces-libertador-cordoba.jpg`
+
+- **Etiquetas:** artes, córdoba, danza, ballet, el cascanueces, teatro del libertador, nora irinova
+- **Autor:** Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0), noviembre de 2020
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Teatro del Libertador General San Martin - Interior 05.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Teatro_del_Libertador_General_San_Martin_-_Interior_05.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cascanueces-libertador-cordoba.html` — El Cascanueces llega hoy al Teatro del Libertador con la muestra de fin de año del Seminario Nora Irinova (12/12/2026)
+
+### `marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.jpg`
+
+- **Etiquetas:** salud, quirófano, cirugía, hospital, neurorehabilitación, marcos juárez, córdoba
+- **Autor:** Piotr Bodzek, MD / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Operating theatre.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Operating_theatre.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.html` — Marcos Juárez: el Hospital Abel Ayerza sumó un centro de neurorehabilitación y dos quirófanos renovados (12/12/2026)
+
+### `dia-salud-universal-atencion-primaria-diciembre-2026.jpg`
+
+- **Etiquetas:** vida sana, atención primaria, centro de salud, día de la salud universal, malvinas argentinas, córdoba
+- **Autor:** J3D3 / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Centro de Salud Municipal Evita - Malvinas Argentinas.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Centro_de_Salud_Municipal_Evita_-_Malvinas_Argentinas.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/dia-salud-universal-atencion-primaria-diciembre-2026.html` — Día de la Salud Universal: por qué el centro de salud del barrio es clave para prevenir a tiempo (12/12/2026)
