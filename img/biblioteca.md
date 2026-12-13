@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
+Total: **99** imágenes catalogadas. Actualizado el 13 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 | `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html` |
 | `hidratacion.jpg` | vida sana, calor, salud, prevención | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/recomendaciones-calor.html` |
 | `recoleta.jpg` | artes, cultura, buenos aires | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/fidba-cierre.html`, `notas/guia-cultural-semana.html` |
-| `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html`, `notas/ventas-minoristas-pyme-noviembre-2026-came.html` |
+| `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html`, `notas/ventas-minoristas-pyme-noviembre-2026-came.html`, `notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html` |
 | `tenis-bjk.jpg` | deportes, tenis, billie jean king cup | jmmuguerza / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `notas/billie-jean-king-cup-japon.html` |
 | `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html`, `notas/extraordinarias-diciembre-presupuesto-paso.html`, `notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html` |
 | `chart-ipc.jpg` | economía, inflación, ipc, precios, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/ipc-octubre-2026.html`, `notas/que-muestran-datos-ipc.html` |
@@ -49,7 +49,7 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 | `proximamente.jpg` | placeholder, sitio | InfoDataGGM | Imagen propia (InfoDataGGM) | `portada (index.html)`, `notas/mep-ccl-reservas.html` |
 | `video-espacio.jpg` | placeholder, video, sitio | InfoDataGGM | Imagen propia (InfoDataGGM) | `portada (index.html)` |
 | `palacio-municipal-cordoba.jpg` | córdoba, política, municipalidad, coys | Belgrano / Wikimedia Commons (dominio público) | Dominio público | `notas/coys-surrbac.html` |
-| `tormenta-cordoba.jpg` | córdoba, clima, tormentas | Nahuel Patiño / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/tormentas-como-prepararse.html`, `notas/tormentas-cordoba-alerta.html`, `notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html`, `notas/alerta-naranja-tormentas-cordoba-miercoles-9-diciembre-120-milimetros.html` |
+| `tormenta-cordoba.jpg` | córdoba, clima, tormentas | Nahuel Patiño / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/tormentas-como-prepararse.html`, `notas/tormentas-cordoba-alerta.html`, `notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html`, `notas/alerta-naranja-tormentas-cordoba-miercoles-9-diciembre-120-milimetros.html`, `notas/alerta-naranja-tormentas-cordoba-domingo-13-diciembre-granizo-washington-96-mm.html` |
 | `kempes.jpg` | deportes, fútbol, córdoba, instituto | Municipalidad de Córdoba / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/instituto-huracan-river.html` |
 | `rutte-zelenski.jpg` | mundo, otan, ucrania, internacional | Vinnytsia Oblast State Administration / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/otan-rutte-ucrania.html` |
 | `chart-comercio-oct.jpg` | economía, exportaciones, importaciones, comercio, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Intercambio comercial argentino, octubre 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/exportaciones-record-octubre.html`, `notas/superavit-comercial-octubre-2026.html` |
@@ -71,7 +71,7 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 | `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html`, `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html`, `notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html`, `notas/riesgo-pais-898-milei-recompra-deuda-bid-dfc.html` |
 | `elena-roger-libertador-cordoba.jpg` | artes, música, córdoba, teatro libertador, elena roger | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014 | CC BY-SA 3.0 | `portada (index.html)`, `notas/elena-roger-libertador-cordoba.html`, `notas/palacio-de-la-memoria-libertador.html` |
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
-| `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html` |
+| `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html`, `notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html` |
 | `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html` |
 | `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`, `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html`, `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
@@ -102,7 +102,7 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 | `ley-fede-autismo-legislatura-cordoba.jpg` | salud, córdoba, legislatura, autismo, ley fede | Aguzanotti / Wikimedia Commons (CC BY-SA 4.0), marzo de 2023 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ley-fede-autismo-legislatura-cordoba.html`, `notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html` |
 | `vicuna-josemaria-cobre-san-juan.jpg` | negocios, minería, cobre, san juan, vicuna, josemaría, rigi | McEwen Copper Inc. / Wikimedia Commons (CC BY-SA 4.0), 2024 | CC BY-SA 4.0 | `portada (index.html)`, `notas/vicuna-josemaria-cobre-san-juan.html` |
 | `cannabis-fumado-iarc-probablemente-cancerigeno.jpg` | vida sana, cannabis, cáncer, iarc, oms | Motiur Rahman Oni / Wikimedia Commons (CC BY-SA 4.0), 15/02/2016 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cannabis-fumado-iarc-probablemente-cancerigeno.html` |
-| `final-clausura-river-central-estadio-unico-la-plata.jpg` | deportes, fútbol, final clausura, river, rosario central, estadio único, la plata | Iván Furlan / Wikimedia Commons (CC BY-SA 4.0), 13/10/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html` |
+| `final-clausura-river-central-estadio-unico-la-plata.jpg` | deportes, fútbol, final clausura, river, rosario central, estadio único, la plata | Iván Furlan / Wikimedia Commons (CC BY-SA 4.0), 13/10/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html`, `notas/river-campeon-clausura-2026-penales-rosario-central-beltran-almada.html` |
 | `antena-telecomunicaciones-villa-dominico.jpg` | tecnología, telecomunicaciones, ciberseguridad, ley argentina digital, antenas | Sergio Moises Panei Pitrau / Wikimedia Commons (CC BY 4.0), mayo de 2019 | CC BY 4.0 | `portada (index.html)`, `notas/telecomunicaciones-ciberseguridad-ley-argentina-digital-equipos.html` |
 | `talleres-boca-femenino-clausura-la-boutique.jpg` | deportes, fútbol femenino, talleres, boca, clausura, la boutique, córdoba | Alejandro Tiraboschi / Wikimedia Commons (CC BY-SA 4.0), 16/11/2008 | CC BY-SA 4.0 | `portada (index.html)`, `notas/talleres-boca-femenino-clausura-titulo-la-boutique.html`, `notas/boca-campeon-clausura-femenino-empate-talleres.html` |
 | `ofidismo-mordeduras-serpientes-ben-837.jpg` | salud, ofidismo, serpientes, yarará, antivenenos, malbrán, córdoba, boletín epidemiológico | Matias Popoff / Wikimedia Commons (CC BY-SA 4.0), marzo de 2024 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ofidismo-mordeduras-serpientes-ben-837.html` |
@@ -119,6 +119,7 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 | `cascanueces-libertador-cordoba.jpg` | artes, córdoba, danza, ballet, el cascanueces, teatro del libertador, nora irinova | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0), noviembre de 2020 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cascanueces-libertador-cordoba.html` |
 | `marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.jpg` | salud, quirófano, cirugía, hospital, neurorehabilitación, marcos juárez, córdoba | Piotr Bodzek, MD / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.html` |
 | `dia-salud-universal-atencion-primaria-diciembre-2026.jpg` | vida sana, atención primaria, centro de salud, día de la salud universal, malvinas argentinas, córdoba | J3D3 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/dia-salud-universal-atencion-primaria-diciembre-2026.html` |
+| `g20-miami-cumbre-trump-national-doral.jpg` | mundo, g20, miami, doral, estados unidos, cumbre, trump | Albert Boneta / Wikimedia Commons (CC BY-SA 4.0), 14/11/2021 | CC BY-SA 4.0 | `portada (index.html)`, `notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html` |
 ## Detalle por archivo
 
 ### `milei-bullrich.jpg`
@@ -393,6 +394,7 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
   - `notas/supermercados-septiembre-2026-indec.html` — Las ventas de supermercados cayeron 3% interanual en septiembre y acumularon nueve meses en baja
   - `notas/inflacion-noviembre-consultoras-1-8-dolar.html` — Inflación de noviembre: las consultoras proyectan entre 1,8% y 2%
   - `notas/ventas-minoristas-pyme-noviembre-2026-came.html` — CAME: ventas minoristas pyme de noviembre (08/12/2026)
+  - `notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html` — Semana clave: IPC de noviembre, PBI del tercer trimestre y FMI (13/12/2026)
 
 
 ### `tenis-bjk.jpg`
@@ -504,6 +506,7 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
   - `notas/tormentas-cordoba-alerta.html` — Alerta amarilla por tormentas en Córdoba: ráfagas de hasta 90 km/h y posible granizo entre la noche del lunes y el martes
   - `notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html` — Alerta naranja por tormentas fuertes en Córdoba (07/12/2026)
   - `notas/alerta-naranja-tormentas-cordoba-miercoles-9-diciembre-120-milimetros.html` — Alerta naranja por tormentas del miércoles 9 (09/12/2026)
+  - `notas/alerta-naranja-tormentas-cordoba-domingo-13-diciembre-granizo-washington-96-mm.html` — Alerta naranja por tormentas en Córdoba el domingo 13 de diciembre (13/12/2026)
 
 
 ### `kempes.jpg`
@@ -746,6 +749,8 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/cronograma-haberes-noviembre-entre-rios.html` — Entre Ríos pagará los haberes de noviembre en cinco tramos, desde el martes 1 de diciembre
+  - `notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html` — Frigerio: balance de tres años de gestión y reelección 2027 (13/12/2026)
+
 
 ### `c3-centro-cultural-ciencia.jpg`
 
@@ -1093,6 +1098,8 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html` — La final del Clausura ya tiene árbitro: Falcón Pérez dirigirá River-Central, y hoy se abre la venta para socios (10/12/2026)
+  - `notas/river-campeon-clausura-2026-penales-rosario-central-beltran-almada.html` — River campeón del Clausura 2026 por penales ante Rosario Central (13/12/2026)
+
 
 ### `antena-telecomunicaciones-villa-dominico.jpg`
 
@@ -1260,3 +1267,14 @@ Total: **98** imágenes catalogadas. Actualizado el 12 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/dia-salud-universal-atencion-primaria-diciembre-2026.html` — Día de la Salud Universal: por qué el centro de salud del barrio es clave para prevenir a tiempo (12/12/2026)
+
+### `g20-miami-cumbre-trump-national-doral.jpg`
+
+- **Etiquetas:** mundo, g20, miami, doral, estados unidos, cumbre, trump
+- **Autor:** Albert Boneta / Wikimedia Commons (CC BY-SA 4.0), 14/11/2021
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Trump National Doral.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Trump_National_Doral.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html` — G20 en Miami: Trump confirmó que Putin participará por videoconferencia y Milei viaja hoy a la cumbre (13/12/2026)
