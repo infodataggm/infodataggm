@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://infodataggm.ar/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -1029,6 +1029,36 @@
   <url>
     <loc>https://infodataggm.ar/notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html</loc>
     <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/cordoba-vacunacion-dengue-36-centros-salud-vacuneta-martes-15.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/terremoto-gansu-china-huining-61-muertos-rescate.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://infodataggm.ar/notas/augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

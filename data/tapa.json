@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-12-13",
+  "edicion": "2026-12-14",
   "lead": {
-    "slug": "semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre",
-    "href": "notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html",
-    "kicker": "Economía · Agenda de datos",
-    "titulo": "Semana clave para la economía: el INDEC publica la inflación de noviembre, el PBI del tercer trimestre y el comercio exterior",
-    "bajada": "El martes 15 llega el IPC de noviembre, con un REM del BCRA que anticipa 1,8% y un dato porteño de 1,6%. El miércoles 16 se conoce el PBI del tercer trimestre y el viernes 18, el intercambio comercial y el mercado de trabajo. El Gobierno espera además la aprobación de la revisión del acuerdo con el FMI.",
-    "imagen": "img/supermercado.jpg",
-    "alt": "Fachada de un supermercado en la Argentina",
-    "credito": "Fachada de un supermercado en la Argentina. El martes 15 el INDEC publica la inflación de noviembre. Imagen de archivo. (MewMeowth/Wikimedia Commons, CC0)"
+    "slug": "congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17",
+    "href": "notas/congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17.html",
+    "kicker": "Política · Congreso",
+    "titulo": "Semana clave en el Congreso: Diputados trata la suspensión de las PASO y los biocombustibles, y el Senado, el Presupuesto 2027",
+    "bajada": "El miércoles 16, a las 12, Diputados debate la reforma electoral, la llamada ley Malvinas y el nuevo régimen de biocombustibles. El jueves 17, el oficialismo buscará aprobar en el Senado el Presupuesto 2027 con el acuerdo universitario de $9,3 billones; por los cambios, el proyecto volvería a Diputados.",
+    "imagen": "img/congreso-ultima-semana.jpg",
+    "alt": "Fachada del Palacio del Congreso de la Nación, en Buenos Aires",
+    "credito": "El Palacio del Congreso, en Buenos Aires. Diputados sesiona el miércoles 16 y el Senado, el jueves 17. Imagen de archivo. (Felipe Restrepo Acosta/Wikimedia Commons, CC BY-SA 4.0)"
   },
   "secundarias": [
     {
-      "slug": "river-campeon-clausura-2026-penales-rosario-central-beltran-almada",
-      "href": "notas/river-campeon-clausura-2026-penales-rosario-central-beltran-almada.html",
-      "kicker": "Fútbol · Clausura 2026",
-      "titulo": "River le ganó a Rosario Central por penales y es campeón del Clausura 2026",
-      "bajada": "Tras el 0-0 en 120 minutos en el Estadio Único de La Plata, el equipo de Leonardo Ponzio ganó 4-2 la definición con dos atajadas de Santiago Beltrán. Se clasificó a la Copa Libertadores 2027 y el sábado 19 jugará el Trofeo de Campeones ante Belgrano.",
-      "imagen": "img/final-clausura-river-central-estadio-unico-la-plata.jpg",
-      "alt": "Vista aérea del Estadio Único Diego Armando Maradona, en La Plata",
-      "credito": "Vista aérea del Estadio Único Diego Armando Maradona, en La Plata, donde River le ganó la final del Clausura a Rosario Central. Imagen de archivo de 2017. (Iván Furlan/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg",
+      "href": "notas/fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg.html",
+      "kicker": "Economía · FMI",
+      "titulo": "El directorio del FMI trata esta semana la tercera revisión del acuerdo con la Argentina: qué se juega",
+      "bajada": "La portavoz Julie Kozack confirmó que el caso argentino se tratará entre el lunes 14 y el viernes 18, sin día fijado. La aprobación habilitaría un desembolso de 600 millones de DEG, unos USD 900 millones, dentro del programa de USD 20.000 millones firmado en abril de 2025.",
+      "imagen": "img/fmi-sede-washington.jpg",
+      "alt": "Edificio de la sede del Fondo Monetario Internacional en Washington",
+      "credito": "La sede del Fondo Monetario Internacional, en Washington. El directorio trata esta semana la tercera revisión del acuerdo con la Argentina. Imagen de archivo. (FMI/Wikimedia Commons, dominio público)"
     },
     {
-      "slug": "alerta-naranja-tormentas-cordoba-domingo-13-diciembre-granizo-washington-96-mm",
-      "href": "notas/alerta-naranja-tormentas-cordoba-domingo-13-diciembre-granizo-washington-96-mm.html",
-      "kicker": "Córdoba · Clima",
-      "titulo": "Alerta naranja por tormentas en Córdoba este domingo, tras un sábado con granizo en la capital y 96 milímetros en Washington",
-      "bajada": "El Servicio Meteorológico Nacional prevé tormentas fuertes, algunas severas, con acumulados de 60 a 120 milímetros, granizo y ráfagas de más de 90 km/h. El sábado el temporal dejó anegamientos en el sur provincial. La mejora llegaría el martes.",
-      "imagen": "img/tormenta-cordoba.jpg",
-      "alt": "Nubes de tormenta sobre la ciudad de Córdoba",
-      "credito": "Tormenta sobre la ciudad de Córdoba. Imagen de archivo de 2009. (Nahuel Patiño/Wikimedia Commons, CC BY 2.0)"
+      "slug": "cordoba-vacunacion-dengue-36-centros-salud-vacuneta-martes-15",
+      "href": "notas/cordoba-vacunacion-dengue-36-centros-salud-vacuneta-martes-15.html",
+      "kicker": "Córdoba · Salud",
+      "titulo": "Dengue: la ciudad de Córdoba amplía a 36 los centros de salud que vacunan y hace una jornada especial el martes",
+      "bajada": "La vacuna se aplica a personas de 15 a 59 años, sin turno y con DNI, de lunes a viernes de 7 a 14, y también en dos hospitales municipales. El martes 15, la &quot;Vacuneta&quot; atenderá de 8 a 17 en la Dirección de Atención Primaria de la Salud, en Salta 480.",
+      "imagen": "img/vacunacion.jpg",
+      "alt": "Vacunatorio en el Centro de Convenciones de Córdoba",
+      "credito": "Imagen de archivo de un vacunatorio en Córdoba. La Municipalidad amplió a 36 los centros de salud que aplican la vacuna contra el dengue. (Laura Fiorucci/Wikimedia Commons, CC BY-SA 4.0)"
     }
   ],
   "abajo": [
     {
-      "slug": "g20-miami-trump-putin-videoconferencia-milei-agenda-doral",
-      "href": "notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html",
-      "kicker": "Mundo · G20",
-      "titulo": "Cumbre del G20 en Miami: Putin participará por videoconferencia y Milei viaja hoy para exponer sobre crecimiento, energía e innovación",
-      "bajada": "Donald Trump recibe a los líderes el lunes 14 y el martes 15 en su complejo Trump National Doral. Confirmó que Vladimir Putin se conectará a distancia y que el canciller ruso, Serguéi Lavrov, irá en persona. Ucrania no fue invitada. Milei parte este domingo a las 10.",
-      "imagen": "img/g20-miami-cumbre-trump-national-doral.jpg",
-      "alt": "Atardecer sobre la cancha de golf del complejo Trump National Doral, en Miami, con palmeras y un lago",
-      "credito": "La cancha de golf del complejo Trump National Doral, en Miami, sede de la cumbre de líderes del G20. Imagen de archivo de 2021, recortada. (Albert Boneta/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "terremoto-gansu-china-huining-61-muertos-rescate",
+      "href": "notas/terremoto-gansu-china-huining-61-muertos-rescate.html",
+      "kicker": "Mundo · China",
+      "titulo": "Un terremoto de magnitud 5,8 en el noroeste de China deja al menos 61 muertos y 121 heridos",
+      "bajada": "El sismo se produjo a las 5.13 del lunes, hora local, en el condado montañoso de Huining, en la provincia de Gansu, a 10 kilómetros de profundidad. Más de 900 rescatistas trabajan entre edificios derrumbados, con nieve y temperaturas bajo cero.",
+      "imagen": "img/gansu-huining-terremoto.jpg",
+      "alt": "Paisaje invernal con nieve y colinas en el condado de Huining, provincia de Gansu, China",
+      "credito": "Paisaje invernal en el condado de Huining, en la provincia china de Gansu, epicentro del sismo. Imagen de archivo de 2008. (hexg/Panoramio vía Wikimedia Commons, CC BY 3.0)"
     },
     {
-      "slug": "frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso",
-      "href": "notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html",
-      "kicker": "Política · Entre Ríos",
-      "titulo": "Frigerio cumplió tres años al frente de Entre Ríos: reconoció obras pendientes y dijo que definirá con su familia si busca la reelección",
-      "bajada": "El gobernador dijo que ordenar la administración fue lo más difícil y que la Provincia intervino algo más de la mitad de las escuelas que lo necesitaban, el 60% de los hospitales y la mitad de las rutas. Su reforma electoral, que suspende las PASO de 2027, ya tiene media sanción.",
-      "imagen": "img/cronograma-haberes-noviembre-entre-rios.jpg",
-      "alt": "Imagen de archivo del Palacio de Gobierno de Entre Ríos, en Paraná, visto desde la Plaza Carbó",
-      "credito": "El Palacio de Gobierno de Entre Ríos, en Paraná, visto desde la Plaza Carbó. Imagen de archivo. (Marcos Combet/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello",
+      "href": "notas/augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello.html",
+      "kicker": "Pádel · Premier Padel Finals",
+      "titulo": "Leo Augsburger y Juan Lebrón les ganaron a Tapia y Coello y son campeones del Premier Padel Finals",
+      "bajada": "El jugador de Posadas, de 22 años, y el español se impusieron 7-5, 6-7 y 7-6 en el Palau Sant Jordi de Barcelona, tras 2 horas y 45 minutos. Un día antes habían eliminado a Chingotto y Galán. En mujeres ganaron Paula Josemaría y Bea González.",
+      "imagen": "img/padel-juan-lebron-premier-padel.jpg",
+      "alt": "El jugador de pádel Juan Lebrón, con gorra y remera deportiva, en un torneo del circuito Premier Padel",
+      "credito": "Juan Lebrón, compañero del argentino Leo Augsburger, durante el Major de París del circuito Premier Padel. Imagen de archivo de 2024, recortada. (Hombrey/Wikimedia Commons, CC0)"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre",
-      "href": "notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html",
-      "kicker": "Economía · Agenda de datos",
-      "titulo": "Semana clave para la economía: el INDEC publica la inflación de noviembre, el PBI del tercer trimestre y el comercio exterior",
-      "bajada": "El martes 15 llega el IPC de noviembre, con un REM del BCRA que anticipa 1,8% y un dato porteño de 1,6%. El miércoles 16 se conoce el PBI del tercer trimestre y el viernes 18, el intercambio comercial y el mercado de trabajo. El Gobierno espera además la aprobación de la revisión del acuerdo con el FMI.",
-      "imagen": "img/supermercado.jpg",
-      "alt": "Fachada de un supermercado en la Argentina",
-      "credito": "Fachada de un supermercado en la Argentina. El martes 15 el INDEC publica la inflación de noviembre. Imagen de archivo. (MewMeowth/Wikimedia Commons, CC0)"
+      "slug": "congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17",
+      "href": "notas/congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17.html",
+      "kicker": "Política · Congreso",
+      "titulo": "Semana clave en el Congreso: Diputados trata la suspensión de las PASO y los biocombustibles, y el Senado, el Presupuesto 2027",
+      "bajada": "El miércoles 16, a las 12, Diputados debate la reforma electoral, la llamada ley Malvinas y el nuevo régimen de biocombustibles. El jueves 17, el oficialismo buscará aprobar en el Senado el Presupuesto 2027 con el acuerdo universitario de $9,3 billones; por los cambios, el proyecto volvería a Diputados.",
+      "imagen": "img/congreso-ultima-semana.jpg",
+      "alt": "Fachada del Palacio del Congreso de la Nación, en Buenos Aires",
+      "credito": "El Palacio del Congreso, en Buenos Aires. Diputados sesiona el miércoles 16 y el Senado, el jueves 17. Imagen de archivo. (Felipe Restrepo Acosta/Wikimedia Commons, CC BY-SA 4.0)"
     },
     {
-      "slug": "river-campeon-clausura-2026-penales-rosario-central-beltran-almada",
-      "href": "notas/river-campeon-clausura-2026-penales-rosario-central-beltran-almada.html",
-      "kicker": "Fútbol · Clausura 2026",
-      "titulo": "River le ganó a Rosario Central por penales y es campeón del Clausura 2026",
-      "bajada": "Tras el 0-0 en 120 minutos en el Estadio Único de La Plata, el equipo de Leonardo Ponzio ganó 4-2 la definición con dos atajadas de Santiago Beltrán. Se clasificó a la Copa Libertadores 2027 y el sábado 19 jugará el Trofeo de Campeones ante Belgrano.",
-      "imagen": "img/final-clausura-river-central-estadio-unico-la-plata.jpg",
-      "alt": "Vista aérea del Estadio Único Diego Armando Maradona, en La Plata",
-      "credito": "Vista aérea del Estadio Único Diego Armando Maradona, en La Plata, donde River le ganó la final del Clausura a Rosario Central. Imagen de archivo de 2017. (Iván Furlan/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg",
+      "href": "notas/fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg.html",
+      "kicker": "Economía · FMI",
+      "titulo": "El directorio del FMI trata esta semana la tercera revisión del acuerdo con la Argentina: qué se juega",
+      "bajada": "La portavoz Julie Kozack confirmó que el caso argentino se tratará entre el lunes 14 y el viernes 18, sin día fijado. La aprobación habilitaría un desembolso de 600 millones de DEG, unos USD 900 millones, dentro del programa de USD 20.000 millones firmado en abril de 2025.",
+      "imagen": "img/fmi-sede-washington.jpg",
+      "alt": "Edificio de la sede del Fondo Monetario Internacional en Washington",
+      "credito": "La sede del Fondo Monetario Internacional, en Washington. El directorio trata esta semana la tercera revisión del acuerdo con la Argentina. Imagen de archivo. (FMI/Wikimedia Commons, dominio público)"
     },
     {
-      "slug": "alerta-naranja-tormentas-cordoba-domingo-13-diciembre-granizo-washington-96-mm",
-      "href": "notas/alerta-naranja-tormentas-cordoba-domingo-13-diciembre-granizo-washington-96-mm.html",
-      "kicker": "Córdoba · Clima",
-      "titulo": "Alerta naranja por tormentas en Córdoba este domingo, tras un sábado con granizo en la capital y 96 milímetros en Washington",
-      "bajada": "El Servicio Meteorológico Nacional prevé tormentas fuertes, algunas severas, con acumulados de 60 a 120 milímetros, granizo y ráfagas de más de 90 km/h. El sábado el temporal dejó anegamientos en el sur provincial. La mejora llegaría el martes.",
-      "imagen": "img/tormenta-cordoba.jpg",
-      "alt": "Nubes de tormenta sobre la ciudad de Córdoba",
-      "credito": "Tormenta sobre la ciudad de Córdoba. Imagen de archivo de 2009. (Nahuel Patiño/Wikimedia Commons, CC BY 2.0)"
+      "slug": "cordoba-vacunacion-dengue-36-centros-salud-vacuneta-martes-15",
+      "href": "notas/cordoba-vacunacion-dengue-36-centros-salud-vacuneta-martes-15.html",
+      "kicker": "Córdoba · Salud",
+      "titulo": "Dengue: la ciudad de Córdoba amplía a 36 los centros de salud que vacunan y hace una jornada especial el martes",
+      "bajada": "La vacuna se aplica a personas de 15 a 59 años, sin turno y con DNI, de lunes a viernes de 7 a 14, y también en dos hospitales municipales. El martes 15, la &quot;Vacuneta&quot; atenderá de 8 a 17 en la Dirección de Atención Primaria de la Salud, en Salta 480.",
+      "imagen": "img/vacunacion.jpg",
+      "alt": "Vacunatorio en el Centro de Convenciones de Córdoba",
+      "credito": "Imagen de archivo de un vacunatorio en Córdoba. La Municipalidad amplió a 36 los centros de salud que aplican la vacuna contra el dengue. (Laura Fiorucci/Wikimedia Commons, CC BY-SA 4.0)"
     },
     {
-      "slug": "g20-miami-trump-putin-videoconferencia-milei-agenda-doral",
-      "href": "notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html",
-      "kicker": "Mundo · G20",
-      "titulo": "Cumbre del G20 en Miami: Putin participará por videoconferencia y Milei viaja hoy para exponer sobre crecimiento, energía e innovación",
-      "bajada": "Donald Trump recibe a los líderes el lunes 14 y el martes 15 en su complejo Trump National Doral. Confirmó que Vladimir Putin se conectará a distancia y que el canciller ruso, Serguéi Lavrov, irá en persona. Ucrania no fue invitada. Milei parte este domingo a las 10.",
-      "imagen": "img/g20-miami-cumbre-trump-national-doral.jpg",
-      "alt": "Atardecer sobre la cancha de golf del complejo Trump National Doral, en Miami, con palmeras y un lago",
-      "credito": "La cancha de golf del complejo Trump National Doral, en Miami, sede de la cumbre de líderes del G20. Imagen de archivo de 2021, recortada. (Albert Boneta/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "terremoto-gansu-china-huining-61-muertos-rescate",
+      "href": "notas/terremoto-gansu-china-huining-61-muertos-rescate.html",
+      "kicker": "Mundo · China",
+      "titulo": "Un terremoto de magnitud 5,8 en el noroeste de China deja al menos 61 muertos y 121 heridos",
+      "bajada": "El sismo se produjo a las 5.13 del lunes, hora local, en el condado montañoso de Huining, en la provincia de Gansu, a 10 kilómetros de profundidad. Más de 900 rescatistas trabajan entre edificios derrumbados, con nieve y temperaturas bajo cero.",
+      "imagen": "img/gansu-huining-terremoto.jpg",
+      "alt": "Paisaje invernal con nieve y colinas en el condado de Huining, provincia de Gansu, China",
+      "credito": "Paisaje invernal en el condado de Huining, en la provincia china de Gansu, epicentro del sismo. Imagen de archivo de 2008. (hexg/Panoramio vía Wikimedia Commons, CC BY 3.0)"
     },
     {
-      "slug": "frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso",
-      "href": "notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html",
-      "kicker": "Política · Entre Ríos",
-      "titulo": "Frigerio cumplió tres años al frente de Entre Ríos: reconoció obras pendientes y dijo que definirá con su familia si busca la reelección",
-      "bajada": "El gobernador dijo que ordenar la administración fue lo más difícil y que la Provincia intervino algo más de la mitad de las escuelas que lo necesitaban, el 60% de los hospitales y la mitad de las rutas. Su reforma electoral, que suspende las PASO de 2027, ya tiene media sanción.",
-      "imagen": "img/cronograma-haberes-noviembre-entre-rios.jpg",
-      "alt": "Imagen de archivo del Palacio de Gobierno de Entre Ríos, en Paraná, visto desde la Plaza Carbó",
-      "credito": "El Palacio de Gobierno de Entre Ríos, en Paraná, visto desde la Plaza Carbó. Imagen de archivo. (Marcos Combet/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello",
+      "href": "notas/augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello.html",
+      "kicker": "Pádel · Premier Padel Finals",
+      "titulo": "Leo Augsburger y Juan Lebrón les ganaron a Tapia y Coello y son campeones del Premier Padel Finals",
+      "bajada": "El jugador de Posadas, de 22 años, y el español se impusieron 7-5, 6-7 y 7-6 en el Palau Sant Jordi de Barcelona, tras 2 horas y 45 minutos. Un día antes habían eliminado a Chingotto y Galán. En mujeres ganaron Paula Josemaría y Bea González.",
+      "imagen": "img/padel-juan-lebron-premier-padel.jpg",
+      "alt": "El jugador de pádel Juan Lebrón, con gorra y remera deportiva, en un torneo del circuito Premier Padel",
+      "credito": "Juan Lebrón, compañero del argentino Leo Augsburger, durante el Major de París del circuito Premier Padel. Imagen de archivo de 2024, recortada. (Hombrey/Wikimedia Commons, CC0)"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-12",
+    "edicion": "2026-12-13",
     "notas": [
       {
-        "slug": "karina-milei-bornoroni-candidato-gobernador-cordoba",
-        "href": "notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html",
-        "kicker": "Política · Elecciones 2027",
-        "titulo": "Karina Milei lanzó a Bornoroni como candidato a gobernador de Córdoba y LLA ordena su armado para 2027",
-        "bajada": "En el acto de cierre de año de La Libertad Avanza en el Estadio Atenas, la presidenta del partido respaldó la postulación del jefe del bloque libertario en Diputados. Luis Juez ratificó la alianza con el Frente Cívico, mientras el radicalismo de Rodrigo de Loredo sigue proponiendo que la candidatura opositora se defina por encuesta.",
-        "imagen": "img/ley-fede-autismo-legislatura-cordoba.jpg",
-        "alt": "Nuevo edificio de la Legislatura de la Provincia de Córdoba, con banderas en el frente",
-        "credito": "La Legislatura de la Provincia de Córdoba, en la capital provincial. Imagen de archivo. (Aguzanotti/Wikimedia Commons, CC BY-SA 4.0)"
+        "slug": "semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre",
+        "href": "notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html",
+        "kicker": "Economía · Agenda de datos",
+        "titulo": "Semana clave para la economía: el INDEC publica la inflación de noviembre, el PBI del tercer trimestre y el comercio exterior",
+        "bajada": "El martes 15 llega el IPC de noviembre, con un REM del BCRA que anticipa 1,8% y un dato porteño de 1,6%. El miércoles 16 se conoce el PBI del tercer trimestre y el viernes 18, el intercambio comercial y el mercado de trabajo. El Gobierno espera además la aprobación de la revisión del acuerdo con el FMI.",
+        "imagen": "img/supermercado.jpg",
+        "alt": "Fachada de un supermercado en la Argentina",
+        "credito": "Fachada de un supermercado en la Argentina. El martes 15 el INDEC publica la inflación de noviembre. Imagen de archivo. (MewMeowth/Wikimedia Commons, CC0)"
       },
       {
-        "slug": "construccion-privada-indice-construya-noviembre-2026",
-        "href": "notas/construccion-privada-indice-construya-noviembre-2026.html",
-        "kicker": "Economía · Construcción",
-        "titulo": "La construcción privada rebotó 12,5% en noviembre y cortó cinco meses de caída, según el Índice Construya",
-        "bajada": "La venta de insumos para la construcción al sector privado subió 12,54% respecto de octubre, en la medición desestacionalizada, y 12,4% frente a noviembre de 2025. En el acumulado de los primeros once meses del año, sin embargo, los despachos todavía se ubican 1,1% por debajo de igual período del año anterior.",
-        "imagen": "img/construccion-privada-indice-construya-noviembre-2026.jpg",
-        "alt": "Torres en construcción en los barrios General Paz y Centro de la ciudad de Córdoba",
-        "credito": "Torres en construcción en los barrios General Paz y Centro de la ciudad de Córdoba. Imagen de archivo, abril de 2013. (Javier Luque/Wikimedia Commons, CC BY 2.0)"
+        "slug": "river-campeon-clausura-2026-penales-rosario-central-beltran-almada",
+        "href": "notas/river-campeon-clausura-2026-penales-rosario-central-beltran-almada.html",
+        "kicker": "Fútbol · Clausura 2026",
+        "titulo": "River le ganó a Rosario Central por penales y es campeón del Clausura 2026",
+        "bajada": "Tras el 0-0 en 120 minutos en el Estadio Único de La Plata, el equipo de Leonardo Ponzio ganó 4-2 la definición con dos atajadas de Santiago Beltrán. Se clasificó a la Copa Libertadores 2027 y el sábado 19 jugará el Trofeo de Campeones ante Belgrano.",
+        "imagen": "img/final-clausura-river-central-estadio-unico-la-plata.jpg",
+        "alt": "Vista aérea del Estadio Único Diego Armando Maradona, en La Plata",
+        "credito": "Vista aérea del Estadio Único Diego Armando Maradona, en La Plata, donde River le ganó la final del Clausura a Rosario Central. Imagen de archivo de 2017. (Iván Furlan/Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
-        "slug": "tesoro-renovo-91-vencimientos-licitacion-11-diciembre",
-        "href": "notas/tesoro-renovo-91-vencimientos-licitacion-11-diciembre.html",
-        "kicker": "Mercados · Deuda en pesos",
-        "titulo": "El Tesoro renovó el 91% de los vencimientos en la última licitación del año y estiró plazos hacia 2028 y 2029",
-        "bajada": "En la colocación del viernes 11 de diciembre, la Secretaría de Finanzas adjudicó $13,59 billones sobre ofertas por $14,53 billones y renovó el 91,28% de los vencimientos, de unos $14,9 billones. La diferencia quedó disponible en el mercado en un mes de mayor demanda estacional de pesos. En la misma rueda, el riesgo país cerró la semana en 940 puntos básicos.",
-        "imagen": "img/palacio-hacienda-ministerio-economia.jpg",
-        "alt": "Fachada del Palacio de Hacienda, sede del Ministerio de Economía, en Buenos Aires",
-        "credito": "El Palacio de Hacienda, sede del Ministerio de Economía, sobre la calle Hipólito Yrigoyen, en Buenos Aires. (Horacio Cambeiro/Wikimedia Commons, CC BY-SA 4.0)"
+        "slug": "alerta-naranja-tormentas-cordoba-domingo-13-diciembre-granizo-washington-96-mm",
+        "href": "notas/alerta-naranja-tormentas-cordoba-domingo-13-diciembre-granizo-washington-96-mm.html",
+        "kicker": "Córdoba · Clima",
+        "titulo": "Alerta naranja por tormentas en Córdoba este domingo, tras un sábado con granizo en la capital y 96 milímetros en Washington",
+        "bajada": "El Servicio Meteorológico Nacional prevé tormentas fuertes, algunas severas, con acumulados de 60 a 120 milímetros, granizo y ráfagas de más de 90 km/h. El sábado el temporal dejó anegamientos en el sur provincial. La mejora llegaría el martes.",
+        "imagen": "img/tormenta-cordoba.jpg",
+        "alt": "Nubes de tormenta sobre la ciudad de Córdoba",
+        "credito": "Tormenta sobre la ciudad de Córdoba. Imagen de archivo de 2009. (Nahuel Patiño/Wikimedia Commons, CC BY 2.0)"
       },
       {
-        "slug": "villaguay-balance-fuertes-interna-pj-2027",
-        "href": "notas/villaguay-balance-fuertes-interna-pj-2027.html",
-        "kicker": "Provincias · Entre Ríos",
-        "titulo": "Fuertes hizo balance de su gestión en Villaguay y propuso internas abiertas del PJ en febrero y mediciones para definir la candidatura de 2027",
-        "bajada": "El intendente Adrián Fuertes dijo en Debate Abierto Radio que cierra 2026 con superávit, sin deudas y sueldos al día, y confirmó internas del PJ entrerriano en febrero. La Caldera Noticias analizó que la propuesta abre la discusión por el método y los nombres, y aclaró que no hay candidatura confirmada de la exintendenta Claudia Monjo ni un pacto de sucesión documentado.",
-        "imagen": "img/villaguay.jpg",
-        "alt": "Fachada de la Municipalidad de Villaguay, en Entre Ríos",
-        "credito": "La Municipalidad de Villaguay, en Entre Ríos. El intendente Adrián Fuertes hizo balance de su tercer año de gestión y fijó como prioridad conservar el gobierno municipal en 2027. (Consejo General de Educación de Entre Ríos/Wikimedia Commons, CC BY-SA 4.0)"
+        "slug": "g20-miami-trump-putin-videoconferencia-milei-agenda-doral",
+        "href": "notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html",
+        "kicker": "Mundo · G20",
+        "titulo": "Cumbre del G20 en Miami: Putin participará por videoconferencia y Milei viaja hoy para exponer sobre crecimiento, energía e innovación",
+        "bajada": "Donald Trump recibe a los líderes el lunes 14 y el martes 15 en su complejo Trump National Doral. Confirmó que Vladimir Putin se conectará a distancia y que el canciller ruso, Serguéi Lavrov, irá en persona. Ucrania no fue invitada. Milei parte este domingo a las 10.",
+        "imagen": "img/g20-miami-cumbre-trump-national-doral.jpg",
+        "alt": "Atardecer sobre la cancha de golf del complejo Trump National Doral, en Miami, con palmeras y un lago",
+        "credito": "La cancha de golf del complejo Trump National Doral, en Miami, sede de la cumbre de líderes del G20. Imagen de archivo de 2021, recortada. (Albert Boneta/Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
-        "slug": "serbia-explosiones-fabrica-baric-12-diciembre",
-        "href": "notas/serbia-explosiones-fabrica-baric-12-diciembre.html",
-        "kicker": "Mundo · Serbia",
-        "titulo": "Serbia: al menos 11 muertos y más de 1.700 heridos por una serie de explosiones en una fábrica de explosivos cerca de Belgrado",
-        "bajada": "Una cadena de detonaciones arrasó en la madrugada del sábado la planta Prva Iskra, en la localidad de Barič, obligó a evacuar a toda la población y dejó cientos de viviendas dañadas. Las autoridades no descartan un sabotaje, pero advierten que la causa todavía no está determinada.",
-        "imagen": "img/serbia-explosiones-fabrica-baric-12-diciembre.jpg",
-        "alt": "Vista aérea de Barič, a orillas del río Sava, con el complejo de la fábrica de explosivos y las viviendas del pueblo",
-        "credito": "Vista aérea de archivo de Barič, a orillas del río Sava, con el complejo de la fábrica de explosivos y las viviendas del pueblo a su alrededor. Imagen de 2015. (Bjoertvedt/Wikimedia Commons, CC BY-SA 4.0)"
+        "slug": "frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso",
+        "href": "notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html",
+        "kicker": "Política · Entre Ríos",
+        "titulo": "Frigerio cumplió tres años al frente de Entre Ríos: reconoció obras pendientes y dijo que definirá con su familia si busca la reelección",
+        "bajada": "El gobernador dijo que ordenar la administración fue lo más difícil y que la Provincia intervino algo más de la mitad de las escuelas que lo necesitaban, el 60% de los hospitales y la mitad de las rutas. Su reforma electoral, que suspende las PASO de 2027, ya tiene media sanción.",
+        "imagen": "img/cronograma-haberes-noviembre-entre-rios.jpg",
+        "alt": "Imagen de archivo del Palacio de Gobierno de Entre Ríos, en Paraná, visto desde la Plaza Carbó",
+        "credito": "El Palacio de Gobierno de Entre Ríos, en Paraná, visto desde la Plaza Carbó. Imagen de archivo. (Marcos Combet/Wikimedia Commons, CC BY-SA 4.0)"
       }
     ]
   }

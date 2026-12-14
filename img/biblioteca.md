@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **99** imágenes catalogadas. Actualizado el 13 de diciembre de 2026.
+Total: **102** imágenes catalogadas. Actualizado el 14 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Total: **99** imágenes catalogadas. Actualizado el 13 de diciembre de 2026.
 | `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html`, `notas/villaguay-fuertes-proyecto-condonar-deudas-clubes-contribucion-mejoras.html`, `notas/villaguay-balance-fuertes-interna-pj-2027.html` |
 | `tesla.jpg` | tecnología, autos, tesla, negocios | Alexander-93 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesla-venta-online.html` |
 | `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html`, `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html` |
-| `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html` |
+| `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html`, `notas/cordoba-vacunacion-dengue-36-centros-salud-vacuneta-martes-15.html` |
 | `hidratacion.jpg` | vida sana, calor, salud, prevención | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/recomendaciones-calor.html` |
 | `recoleta.jpg` | artes, cultura, buenos aires | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/fidba-cierre.html`, `notas/guia-cultural-semana.html` |
 | `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html`, `notas/ventas-minoristas-pyme-noviembre-2026-came.html`, `notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html` |
@@ -59,7 +59,7 @@ Total: **99** imágenes catalogadas. Actualizado el 13 de diciembre de 2026.
 | `chart-alacranes-cordoba.jpg` | salud, alacranes, córdoba, gráfico | Gráfico: Equipo GGM Data, con datos del Ministerio de Salud de la Nación (BIV 2015-2016; BEN N°745 y N°792) | Gráfico propio (InfoDataGGM / GGM Data) | `notas/alacranes-cordoba.html` |
 | `acueducto-canos-coronda.jpg` | acueducto, agua, córdoba, santa fe, infraestructura, obras | Prensa Gobierno de Santa Fe, 27/06/2026 | Comunicado oficial (Prensa Gobierno de Santa Fe) | `portada (index.html)`, `notas/acueducto-parana.html` |
 | `chart-acueducto-parana.jpg` | acueducto, agua, córdoba, santa fe, gráfico, infraestructura | Gráfico: Equipo GGM Data, con anuncios oficiales de las provincias de Santa Fe y Córdoba (Unidad Ejecutora Biprovincial) | Gráfico propio (InfoDataGGM / GGM Data) | `notas/acueducto-parana.html` |
-| `congreso-ultima-semana.jpg` | congreso, política, presupuesto, paso, buenos aires | Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-ultima-semana-presupuesto-paso.html`, `notas/extraordinarias-decreto-1433-temario-once-asuntos.html` |
+| `congreso-ultima-semana.jpg` | congreso, política, presupuesto, paso, buenos aires | Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-ultima-semana-presupuesto-paso.html`, `notas/extraordinarias-decreto-1433-temario-once-asuntos.html`, `notas/congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17.html` |
 | `obesidad-oms-aplanar-curva-2030.jpg` | vida sana, obesidad, alimentación, salud, oms, santa fe, feria | Berna Gaitán Otarán / Wikimedia Commons (CC BY-SA 4.0), 12/06/2021 | CC BY-SA 4.0 | `portada (index.html)`, `notas/obesidad-oms-aplanar-curva-2030.html` |
 | `instituto-river-cuartos-alta-cordoba.jpg` | deportes, fútbol, instituto, córdoba, alta córdoba, estadio | Javier Zengaro / Wikimedia Commons (CC BY-SA 4.0), 23/03/2007 | CC BY-SA 4.0 | `portada (index.html)`, `notas/instituto-river-cuartos-alta-cordoba.html` |
 | `pulso-urbano-2026.jpg` | artes, danza, córdoba, teatro comedia, cultura, pulso urbano | Santi Cba / Wikimedia Commons (CC0), julio de 2023 | CC0 | `portada (index.html)`, `notas/pulso-urbano-2026.html` |
@@ -120,6 +120,9 @@ Total: **99** imágenes catalogadas. Actualizado el 13 de diciembre de 2026.
 | `marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.jpg` | salud, quirófano, cirugía, hospital, neurorehabilitación, marcos juárez, córdoba | Piotr Bodzek, MD / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.html` |
 | `dia-salud-universal-atencion-primaria-diciembre-2026.jpg` | vida sana, atención primaria, centro de salud, día de la salud universal, malvinas argentinas, córdoba | J3D3 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/dia-salud-universal-atencion-primaria-diciembre-2026.html` |
 | `g20-miami-cumbre-trump-national-doral.jpg` | mundo, g20, miami, doral, estados unidos, cumbre, trump | Albert Boneta / Wikimedia Commons (CC BY-SA 4.0), 14/11/2021 | CC BY-SA 4.0 | `portada (index.html)`, `notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html` |
+| `fmi-sede-washington.jpg` | economía, fmi, fondo monetario internacional, deuda, reservas, washington | Fondo Monetario Internacional / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg.html` |
+| `gansu-huining-terremoto.jpg` | mundo, china, gansu, huining, baiyin, terremoto, sismo, nieve | hexg / Panoramio vía Wikimedia Commons (CC BY 3.0), 08/02/2008 | CC BY 3.0 | `portada (index.html)`, `notas/terremoto-gansu-china-huining-61-muertos-rescate.html` |
+| `padel-juan-lebron-premier-padel.jpg` | deportes, pádel, premier padel, juan lebrón, augsburger, barcelona | Hombrey / Wikimedia Commons (CC0), 04/10/2024, recortada | CC0 | `portada (index.html)`, `notas/augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello.html` |
 ## Detalle por archivo
 
 ### `milei-bullrich.jpg`
@@ -357,6 +360,8 @@ Total: **99** imágenes catalogadas. Actualizado el 13 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/unlp-linaje-covid.html` — La UNLP detectó el linaje PJ.2.1 de COVID-19 en tres muestras de la provincia de Buenos Aires
   - `notas/vacunacion-cierre-campana-cordoba.html` — Se aplicaron 4.969 dosis en el cierre nocturno de la campaña &quot;Las vacunas salvan vidas&quot; en Córdoba
+  - `notas/cordoba-vacunacion-dengue-36-centros-salud-vacuneta-martes-15.html` — Córdoba amplía a 36 los centros de vacunación contra el dengue y hace una Vacuneta el martes 15 (14/12/2026)
+
 
 ### `hidratacion.jpg`
 
@@ -610,6 +615,8 @@ Total: **99** imágenes catalogadas. Actualizado el 13 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/congreso-ultima-semana-presupuesto-paso.html` — El Congreso cierra las ordinarias con el Presupuesto 2027 y la suspensión de las PASO todavía sin sesión convocada
   - `notas/extraordinarias-decreto-1433-temario-once-asuntos.html` — Arrancan las sesiones extraordinarias: el Decreto 1433/2026 habilita 11 asuntos
+  - `notas/congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17.html` — Semana clave en el Congreso: PASO, ley Malvinas, biocombustibles y Presupuesto 2027 (14/12/2026)
+
 
 ### `obesidad-oms-aplanar-curva-2030.jpg`
 
@@ -1278,3 +1285,36 @@ Total: **99** imágenes catalogadas. Actualizado el 13 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html` — G20 en Miami: Trump confirmó que Putin participará por videoconferencia y Milei viaja hoy a la cumbre (13/12/2026)
+
+### `fmi-sede-washington.jpg`
+
+- **Etiquetas:** economía, fmi, fondo monetario internacional, deuda, reservas, washington
+- **Autor:** Fondo Monetario Internacional / Wikimedia Commons (dominio público)
+- **Licencia:** Dominio público
+- **Origen:** File:IMF building HR.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg.html` — El directorio del FMI trata esta semana la tercera revisión del acuerdo: habilitaría un desembolso de unos USD 900 millones (14/12/2026)
+
+### `gansu-huining-terremoto.jpg`
+
+- **Etiquetas:** mundo, china, gansu, huining, baiyin, terremoto, sismo, nieve
+- **Autor:** hexg / Panoramio vía Wikimedia Commons (CC BY 3.0), 08/02/2008
+- **Licencia:** CC BY 3.0
+- **Origen:** File:Huining, Baiyin, Gansu, China - panoramio.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Huining,_Baiyin,_Gansu,_China_-_panoramio.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/terremoto-gansu-china-huining-61-muertos-rescate.html` — Un terremoto de magnitud 5,8 en la provincia china de Gansu dejó al menos 61 muertos y 121 heridos (14/12/2026)
+
+### `padel-juan-lebron-premier-padel.jpg`
+
+- **Etiquetas:** deportes, pádel, premier padel, juan lebrón, augsburger, barcelona
+- **Autor:** Hombrey / Wikimedia Commons (CC0), 04/10/2024, recortada
+- **Licencia:** CC0
+- **Origen:** File:Juan Lebron.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Juan_Lebron.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello.html` — El misionero Leo Augsburger y Juan Lebrón les ganaron la final a Tapia y Coello y son campeones del Premier Padel Finals (14/12/2026)
