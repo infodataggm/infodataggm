@@ -1455,6 +1455,7 @@
       cursor: pointer;
     }
     .share-btn:hover { border-color: var(--mint); color: var(--mint-d); }
+    .share-btn:focus-visible { border-color: var(--mint); color: var(--mint-d); outline: 2px solid var(--mint); outline-offset: 2px; }
     .nota-body {
       max-width: 42em;
       padding-top: 8px;

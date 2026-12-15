@@ -96,12 +96,12 @@ def nota(slug, seccion, kicker, title, bajada, fecha, foto, alt, epigrafe, credi
       <h1 class="nota-title">{e(title)}</h1>
       <p class="nota-bajada">{e(bajada)}</p>
       <p class="nota-meta"><span class="byline">Por Redacción InfoDataGGM</span> · {fecha} · {minutos} min de lectura</p>
-      <div class="share-row" aria-label="Compartir (próximamente)">
+      <div class="share-row" aria-label="Compartir">
         <span class="share-label">Compartir</span>
-        <button type="button" class="share-btn" aria-disabled="true">X</button>
-        <button type="button" class="share-btn" aria-disabled="true">WhatsApp</button>
-        <button type="button" class="share-btn" aria-disabled="true">Facebook</button>
-        <button type="button" class="share-btn" aria-disabled="true">Mail</button>
+        <button type="button" class="share-btn">X</button>
+        <button type="button" class="share-btn">WhatsApp</button>
+        <button type="button" class="share-btn">Facebook</button>
+        <button type="button" class="share-btn">Mail</button>
       </div>
       <figure class="nota-photo">
         <img src="../img/{foto}" alt="{e(alt)}" title="{e(epigrafe)} {e(credito)}">
