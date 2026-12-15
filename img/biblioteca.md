@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **102** imágenes catalogadas. Actualizado el 14 de diciembre de 2026.
+Total: **104** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ Total: **102** imágenes catalogadas. Actualizado el 14 de diciembre de 2026.
 | `recoleta.jpg` | artes, cultura, buenos aires | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/fidba-cierre.html`, `notas/guia-cultural-semana.html` |
 | `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html`, `notas/ventas-minoristas-pyme-noviembre-2026-came.html`, `notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html` |
 | `tenis-bjk.jpg` | deportes, tenis, billie jean king cup | jmmuguerza / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `notas/billie-jean-king-cup-japon.html` |
-| `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html`, `notas/extraordinarias-diciembre-presupuesto-paso.html`, `notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html` |
+| `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html`, `notas/extraordinarias-diciembre-presupuesto-paso.html`, `notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html`, `notas/ley-27831-propiedad-privada-rige-desde-hoy-desalojos-expropiaciones-tierras-rurales.html` |
 | `chart-ipc.jpg` | economía, inflación, ipc, precios, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/ipc-octubre-2026.html`, `notas/que-muestran-datos-ipc.html` |
 | `chart-riesgo.jpg` | mercados, riesgo país, deuda, bolsa, gráfico | Gráfico: Equipo GGM Data, con datos de la agencia NA (EMBI J.P. Morgan) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/financial-times-riesgo-pais.html`, `notas/mercados-semana-wall-street-riesgo.html`, `notas/riesgo-pais-1070.html`, `notas/riesgo-pais-rebote-adrs-feriado-23-noviembre.html` |
 | `chart-dolar.jpg` | dólar, mercados, tipo de cambio, gráfico | Gráfico: Equipo GGM Data, con cotizaciones de Clarín y El Cronista | Gráfico propio (InfoDataGGM / GGM Data) | `notas/dolar-22-noviembre.html` |
@@ -73,7 +73,7 @@ Total: **102** imágenes catalogadas. Actualizado el 14 de diciembre de 2026.
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html`, `notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html` |
 | `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html` |
-| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`, `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html`, `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html` |
+| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`, `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html`, `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html`, `notas/riesgo-pais-971-bcra-tres-ruedas-sin-compras-reservas-49732-caputo-bessent.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
 | `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html`, `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html`, `notas/ypf-buffer-precios-garrafas-descuento-10-app.html` |
@@ -119,10 +119,12 @@ Total: **102** imágenes catalogadas. Actualizado el 14 de diciembre de 2026.
 | `cascanueces-libertador-cordoba.jpg` | artes, córdoba, danza, ballet, el cascanueces, teatro del libertador, nora irinova | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0), noviembre de 2020 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cascanueces-libertador-cordoba.html` |
 | `marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.jpg` | salud, quirófano, cirugía, hospital, neurorehabilitación, marcos juárez, córdoba | Piotr Bodzek, MD / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.html` |
 | `dia-salud-universal-atencion-primaria-diciembre-2026.jpg` | vida sana, atención primaria, centro de salud, día de la salud universal, malvinas argentinas, córdoba | J3D3 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/dia-salud-universal-atencion-primaria-diciembre-2026.html` |
-| `g20-miami-cumbre-trump-national-doral.jpg` | mundo, g20, miami, doral, estados unidos, cumbre, trump | Albert Boneta / Wikimedia Commons (CC BY-SA 4.0), 14/11/2021 | CC BY-SA 4.0 | `portada (index.html)`, `notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html` |
+| `g20-miami-cumbre-trump-national-doral.jpg` | mundo, g20, miami, doral, estados unidos, cumbre, trump | Albert Boneta / Wikimedia Commons (CC BY-SA 4.0), 14/11/2021 | CC BY-SA 4.0 | `portada (index.html)`, `notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html`, `notas/milei-g20-miami-discurso-correr-al-estado-del-medio-desregulacion.html` |
 | `fmi-sede-washington.jpg` | economía, fmi, fondo monetario internacional, deuda, reservas, washington | Fondo Monetario Internacional / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg.html` |
 | `gansu-huining-terremoto.jpg` | mundo, china, gansu, huining, baiyin, terremoto, sismo, nieve | hexg / Panoramio vía Wikimedia Commons (CC BY 3.0), 08/02/2008 | CC BY 3.0 | `portada (index.html)`, `notas/terremoto-gansu-china-huining-61-muertos-rescate.html` |
 | `padel-juan-lebron-premier-padel.jpg` | deportes, pádel, premier padel, juan lebrón, augsburger, barcelona | Hombrey / Wikimedia Commons (CC0), 04/10/2024, recortada | CC0 | `portada (index.html)`, `notas/augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello.html` |
+| `villa-ciudad-parque-los-reartes-calamuchita.jpg` | provincias, córdoba, calamuchita, villa ciudad parque, los reartes, río, comunas, municipios | Roberto Ettore / Wikimedia Commons (dominio público), 13/10/2008 | Dominio público | `portada (index.html)`, `notas/cordoba-11-comunas-municipios-decretos-llaryora-legislatura.html` |
+| `estadio-brigadier-lopez-colon-santa-fe.jpg` | deportes, fútbol, colón, santa fe, estadio brigadier lópez, primera nacional, reducido, ascenso | HighViewDrone / Wikimedia Commons (CC BY-SA 4.0), 25/10/2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/colon-deportivo-madryn-1-1-final-ida-reducido-primera-nacional.html` |
 ## Detalle por archivo
 
 ### `milei-bullrich.jpg`
@@ -424,6 +426,7 @@ Total: **102** imágenes catalogadas. Actualizado el 14 de diciembre de 2026.
   - `notas/congreso-semana-presupuesto-paso.html` — Semana decisiva en el Congreso: el oficialismo busca quórum para el Presupuesto 2027 y 37 votos para suspender las PASO
   - `notas/extraordinarias-diciembre-presupuesto-paso.html` — El Gobierno convocó a extraordinarias del 1 al 31 de diciembre para completar el Presupuesto 2027 y la suspensión de las PASO
   - `notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html` — Presupuesto 2027: los rectores y la oferta de $9,3 billones (10/12/2026)
+  - `notas/ley-27831-propiedad-privada-rige-desde-hoy-desalojos-expropiaciones-tierras-rurales.html` — Rige la Ley 27.831 de Inviolabilidad de la Propiedad Privada (15/12/2026)
 
 
 ### `chart-ipc.jpg`
@@ -784,6 +787,7 @@ Total: **102** imágenes catalogadas. Actualizado el 14 de diciembre de 2026.
   - `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html` — Mercados: riesgo país 951 puntos y Merval −1,7% el lunes 7 (08/12/2026)
   - `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html` — BCRA: mayor compra de diciembre y riesgo país en 911 (10/12/2026)
   - `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html` — Dólar oficial en máximo de $1.655 y reservas (11/12/2026)
+  - `notas/riesgo-pais-971-bcra-tres-ruedas-sin-compras-reservas-49732-caputo-bessent.html` — Riesgo país en 971 puntos, BCRA tres ruedas sin compras y reservas en US$ 49.732 millones (15/12/2026)
 
 
 ### `estadio-centenario-montevideo.jpg`
@@ -1285,6 +1289,8 @@ Total: **102** imágenes catalogadas. Actualizado el 14 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html` — G20 en Miami: Trump confirmó que Putin participará por videoconferencia y Milei viaja hoy a la cumbre (13/12/2026)
+  - `notas/milei-g20-miami-discurso-correr-al-estado-del-medio-desregulacion.html` — Discurso de Milei en la primera sesión del G20 en Miami (15/12/2026)
+
 
 ### `fmi-sede-washington.jpg`
 
@@ -1318,3 +1324,25 @@ Total: **102** imágenes catalogadas. Actualizado el 14 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello.html` — El misionero Leo Augsburger y Juan Lebrón les ganaron la final a Tapia y Coello y son campeones del Premier Padel Finals (14/12/2026)
+
+### `villa-ciudad-parque-los-reartes-calamuchita.jpg`
+
+- **Etiquetas:** provincias, córdoba, calamuchita, villa ciudad parque, los reartes, río, comunas, municipios
+- **Autor:** Roberto Ettore / Wikimedia Commons (dominio público), 13/10/2008
+- **Licencia:** Dominio público
+- **Origen:** File:Ciudad Parque Los Reartes 2008-10-13.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Ciudad_Parque_Los_Reartes_2008-10-13.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-11-comunas-municipios-decretos-llaryora-legislatura.html` — Córdoba: Llaryora firmó los decretos para que 11 comunas de Santa María, Calamuchita, Punilla, San Alberto y San Javier pasen a ser municipios (15/12/2026)
+
+### `estadio-brigadier-lopez-colon-santa-fe.jpg`
+
+- **Etiquetas:** deportes, fútbol, colón, santa fe, estadio brigadier lópez, primera nacional, reducido, ascenso
+- **Autor:** HighViewDrone / Wikimedia Commons (CC BY-SA 4.0), 25/10/2015
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Estadio Brigadier General Estanislao López - Colón de Santa Fe.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Estadio_Brigadier_General_Estanislao_L%C3%B3pez_-_Col%C3%B3n_de_Santa_Fe.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/colon-deportivo-madryn-1-1-final-ida-reducido-primera-nacional.html` — Colón y Deportivo Madryn empataron 1-1 en la final de ida del Reducido; el ascenso se define el sábado en Puerto Madryn (15/12/2026)
