@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **105** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
+Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -126,6 +126,7 @@ Total: **105** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 | `villa-ciudad-parque-los-reartes-calamuchita.jpg` | provincias, córdoba, calamuchita, villa ciudad parque, los reartes, río, comunas, municipios | Roberto Ettore / Wikimedia Commons (dominio público), 13/10/2008 | Dominio público | `portada (index.html)`, `notas/cordoba-11-comunas-municipios-decretos-llaryora-legislatura.html` |
 | `estadio-brigadier-lopez-colon-santa-fe.jpg` | deportes, fútbol, colón, santa fe, estadio brigadier lópez, primera nacional, reducido, ascenso | HighViewDrone / Wikimedia Commons (CC BY-SA 4.0), 25/10/2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/colon-deportivo-madryn-1-1-final-ida-reducido-primera-nacional.html` |
 | `brasil-banco-central-sede-brasilia.jpg` | mundo, brasil, banco central do brasil, selic, copom, brasilia, economía | Jonas Pereira / Agência Senado vía Wikimedia Commons (CC BY 2.0), 23/02/2015 | CC BY 2.0 | `portada (index.html)`, `notas/brasil-selic-13-75-recesion-tecnica-inflacion-servicios-jp-morgan.html` |
+| `supermercado-pasillo-gondolas-hilera.jpg` | economía, inflación, ipc, precios, supermercado, góndolas, pasillo, indec | Franco el estudiante / Wikimedia Commons (CC BY 4.0), 19/03/2024 | CC BY 4.0 | `portada (index.html)`, `notas/ipc-noviembre-2026-1-5-indec.html` |
 
 ## Detalle por archivo
 
@@ -1359,3 +1360,14 @@ Total: **105** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/brasil-selic-13-75-recesion-tecnica-inflacion-servicios-jp-morgan.html` — Brasil: el Banco Central mantuvo la tasa Selic en 13,75% y J.P. Morgan ve cada vez más probable una recesión técnica en el segundo semestre (15/12/2026)
+
+### `supermercado-pasillo-gondolas-hilera.jpg`
+
+- **Etiquetas:** economía, inflación, ipc, precios, supermercado, góndolas, pasillo, indec
+- **Autor:** Franco el estudiante / Wikimedia Commons (CC BY 4.0), 19/03/2024
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Hilera de supermercado.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Hilera_de_supermercado.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/ipc-noviembre-2026-1-5-indec.html` — La inflación de noviembre fue de 1,5%, la más baja del año, y acumuló 28,3% en 2026, según el INDEC (15/12/2026)
