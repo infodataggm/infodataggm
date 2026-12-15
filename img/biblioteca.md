@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **104** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
+Total: **105** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -125,6 +125,8 @@ Total: **104** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 | `padel-juan-lebron-premier-padel.jpg` | deportes, pádel, premier padel, juan lebrón, augsburger, barcelona | Hombrey / Wikimedia Commons (CC0), 04/10/2024, recortada | CC0 | `portada (index.html)`, `notas/augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello.html` |
 | `villa-ciudad-parque-los-reartes-calamuchita.jpg` | provincias, córdoba, calamuchita, villa ciudad parque, los reartes, río, comunas, municipios | Roberto Ettore / Wikimedia Commons (dominio público), 13/10/2008 | Dominio público | `portada (index.html)`, `notas/cordoba-11-comunas-municipios-decretos-llaryora-legislatura.html` |
 | `estadio-brigadier-lopez-colon-santa-fe.jpg` | deportes, fútbol, colón, santa fe, estadio brigadier lópez, primera nacional, reducido, ascenso | HighViewDrone / Wikimedia Commons (CC BY-SA 4.0), 25/10/2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/colon-deportivo-madryn-1-1-final-ida-reducido-primera-nacional.html` |
+| `brasil-banco-central-sede-brasilia.jpg` | mundo, brasil, banco central do brasil, selic, copom, brasilia, economía | Jonas Pereira / Agência Senado vía Wikimedia Commons (CC BY 2.0), 23/02/2015 | CC BY 2.0 | `portada (index.html)`, `notas/brasil-selic-13-75-recesion-tecnica-inflacion-servicios-jp-morgan.html` |
+
 ## Detalle por archivo
 
 ### `milei-bullrich.jpg`
@@ -1346,3 +1348,14 @@ Total: **104** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/colon-deportivo-madryn-1-1-final-ida-reducido-primera-nacional.html` — Colón y Deportivo Madryn empataron 1-1 en la final de ida del Reducido; el ascenso se define el sábado en Puerto Madryn (15/12/2026)
+
+### `brasil-banco-central-sede-brasilia.jpg`
+
+- **Etiquetas:** mundo, brasil, banco central do brasil, selic, copom, brasilia, economía
+- **Autor:** Jonas Pereira / Agência Senado vía Wikimedia Commons (CC BY 2.0), 23/02/2015
+- **Licencia:** CC BY 2.0
+- **Origen:** File:Edifício sede do Banco Central do Brasil (16011634694).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16011634694).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/brasil-selic-13-75-recesion-tecnica-inflacion-servicios-jp-morgan.html` — Brasil: el Banco Central mantuvo la tasa Selic en 13,75% y J.P. Morgan ve cada vez más probable una recesión técnica en el segundo semestre (15/12/2026)
