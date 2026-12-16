@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
+Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 | `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html`, `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html`, `notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html` |
 | `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
-| `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html`, `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html` |
+| `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html`, `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html`, `notas/cordoba-772-nuevos-policias-bono-300-mil-llaryora-homicidios-menor-nivel-20-anos.html` |
 | `pullaro.jpg` | política, santa fe, gobernadores, provincias | Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR) | CC BY-SA 2.5 AR | `portada (index.html)` |
 | `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html`, `notas/southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
@@ -50,7 +50,7 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 | `video-espacio.jpg` | placeholder, video, sitio | InfoDataGGM | Imagen propia (InfoDataGGM) | `portada (index.html)` |
 | `palacio-municipal-cordoba.jpg` | córdoba, política, municipalidad, coys | Belgrano / Wikimedia Commons (dominio público) | Dominio público | `notas/coys-surrbac.html` |
 | `tormenta-cordoba.jpg` | córdoba, clima, tormentas | Nahuel Patiño / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/tormentas-como-prepararse.html`, `notas/tormentas-cordoba-alerta.html`, `notas/alerta-naranja-tormentas-cordoba-lunes-7-diciembre-granizo-90-kmh.html`, `notas/alerta-naranja-tormentas-cordoba-miercoles-9-diciembre-120-milimetros.html`, `notas/alerta-naranja-tormentas-cordoba-domingo-13-diciembre-granizo-washington-96-mm.html` |
-| `kempes.jpg` | deportes, fútbol, córdoba, instituto | Municipalidad de Córdoba / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/instituto-huracan-river.html` |
+| `kempes.jpg` | deportes, fútbol, córdoba, instituto | Municipalidad de Córdoba / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/instituto-huracan-river.html`, `notas/belgrano-river-trofeo-de-campeones-kempes-sabado-19-1930-entradas.html` |
 | `rutte-zelenski.jpg` | mundo, otan, ucrania, internacional | Vinnytsia Oblast State Administration / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/otan-rutte-ucrania.html` |
 | `chart-comercio-oct.jpg` | economía, exportaciones, importaciones, comercio, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Intercambio comercial argentino, octubre 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/exportaciones-record-octubre.html`, `notas/superavit-comercial-octubre-2026.html` |
 | `chart-confianza-nov.jpg` | economía, consumo, confianza, gráfico | Gráfico: Equipo GGM Data, con datos del CIF, Universidad Torcuato Di Tella | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/confianza-consumidor-noviembre.html` |
@@ -59,7 +59,7 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 | `chart-alacranes-cordoba.jpg` | salud, alacranes, córdoba, gráfico | Gráfico: Equipo GGM Data, con datos del Ministerio de Salud de la Nación (BIV 2015-2016; BEN N°745 y N°792) | Gráfico propio (InfoDataGGM / GGM Data) | `notas/alacranes-cordoba.html` |
 | `acueducto-canos-coronda.jpg` | acueducto, agua, córdoba, santa fe, infraestructura, obras | Prensa Gobierno de Santa Fe, 27/06/2026 | Comunicado oficial (Prensa Gobierno de Santa Fe) | `portada (index.html)`, `notas/acueducto-parana.html` |
 | `chart-acueducto-parana.jpg` | acueducto, agua, córdoba, santa fe, gráfico, infraestructura | Gráfico: Equipo GGM Data, con anuncios oficiales de las provincias de Santa Fe y Córdoba (Unidad Ejecutora Biprovincial) | Gráfico propio (InfoDataGGM / GGM Data) | `notas/acueducto-parana.html` |
-| `congreso-ultima-semana.jpg` | congreso, política, presupuesto, paso, buenos aires | Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-ultima-semana-presupuesto-paso.html`, `notas/extraordinarias-decreto-1433-temario-once-asuntos.html`, `notas/congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17.html` |
+| `congreso-ultima-semana.jpg` | congreso, política, presupuesto, paso, buenos aires | Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-ultima-semana-presupuesto-paso.html`, `notas/extraordinarias-decreto-1433-temario-once-asuntos.html`, `notas/congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17.html`, `notas/diputados-sesion-hoy-suspension-paso-2027-ley-malvinas-biocombustibles.html` |
 | `obesidad-oms-aplanar-curva-2030.jpg` | vida sana, obesidad, alimentación, salud, oms, santa fe, feria | Berna Gaitán Otarán / Wikimedia Commons (CC BY-SA 4.0), 12/06/2021 | CC BY-SA 4.0 | `portada (index.html)`, `notas/obesidad-oms-aplanar-curva-2030.html` |
 | `instituto-river-cuartos-alta-cordoba.jpg` | deportes, fútbol, instituto, córdoba, alta córdoba, estadio | Javier Zengaro / Wikimedia Commons (CC BY-SA 4.0), 23/03/2007 | CC BY-SA 4.0 | `portada (index.html)`, `notas/instituto-river-cuartos-alta-cordoba.html` |
 | `pulso-urbano-2026.jpg` | artes, danza, córdoba, teatro comedia, cultura, pulso urbano | Santi Cba / Wikimedia Commons (CC0), julio de 2023 | CC0 | `portada (index.html)`, `notas/pulso-urbano-2026.html` |
@@ -68,7 +68,7 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 | `la-maquinita-coworking-palermo.jpg` | tecnología, software, empleo, coworking, buenos aires, palermo | Ffmendez / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/software-argentino-estancamiento-empleo-demanda-ia.html` |
 | `antibioticos-uso-responsable-ram.jpg` | vida sana, salud, antibióticos, prevención, medicamentos | Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/antibioticos-uso-responsable-ram.html`, `notas/medicamentos-alto-costo-resolucion-1758-2026-dinadic.html` |
 | `laboulaye-mamografo-esterilizacion-hospital-regional.jpg` | salud, córdoba, laboulaye, mamógrafo, hospital, archivo | Bill Branson / US National Cancer Institute (dominio público) | Dominio público | `portada (index.html)`, `notas/laboulaye-mamografo-esterilizacion-hospital-regional.html` |
-| `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html`, `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html`, `notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html`, `notas/riesgo-pais-898-milei-recompra-deuda-bid-dfc.html` |
+| `bolsa-comercio-buenos-aires.jpg` | mercados, bolsa, buenos aires, finanzas, riesgo país | Antonio García / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/mercados-cierre-semanal-27-noviembre.html`, `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html`, `notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html`, `notas/riesgo-pais-898-milei-recompra-deuda-bid-dfc.html`, `notas/bcra-compro-101-millones-reservas-superan-50000-millones-riesgo-pais-978.html` |
 | `elena-roger-libertador-cordoba.jpg` | artes, música, córdoba, teatro libertador, elena roger | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014 | CC BY-SA 3.0 | `portada (index.html)`, `notas/elena-roger-libertador-cordoba.html`, `notas/palacio-de-la-memoria-libertador.html` |
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html`, `notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html` |
@@ -120,7 +120,7 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 | `marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.jpg` | salud, quirófano, cirugía, hospital, neurorehabilitación, marcos juárez, córdoba | Piotr Bodzek, MD / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `portada (index.html)`, `notas/marcos-juarez-neurorehabilitacion-quirofanos-hospital-ayerza.html` |
 | `dia-salud-universal-atencion-primaria-diciembre-2026.jpg` | vida sana, atención primaria, centro de salud, día de la salud universal, malvinas argentinas, córdoba | J3D3 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/dia-salud-universal-atencion-primaria-diciembre-2026.html` |
 | `g20-miami-cumbre-trump-national-doral.jpg` | mundo, g20, miami, doral, estados unidos, cumbre, trump | Albert Boneta / Wikimedia Commons (CC BY-SA 4.0), 14/11/2021 | CC BY-SA 4.0 | `portada (index.html)`, `notas/g20-miami-trump-putin-videoconferencia-milei-agenda-doral.html`, `notas/milei-g20-miami-discurso-correr-al-estado-del-medio-desregulacion.html` |
-| `fmi-sede-washington.jpg` | economía, fmi, fondo monetario internacional, deuda, reservas, washington | Fondo Monetario Internacional / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg.html` |
+| `fmi-sede-washington.jpg` | economía, fmi, fondo monetario internacional, deuda, reservas, washington | Fondo Monetario Internacional / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg.html`, `notas/fmi-aprueba-tercera-revision-900-millones-waiver-meta-fiscal-bessent-renovacion-swap.html` |
 | `gansu-huining-terremoto.jpg` | mundo, china, gansu, huining, baiyin, terremoto, sismo, nieve | hexg / Panoramio vía Wikimedia Commons (CC BY 3.0), 08/02/2008 | CC BY 3.0 | `portada (index.html)`, `notas/terremoto-gansu-china-huining-61-muertos-rescate.html` |
 | `padel-juan-lebron-premier-padel.jpg` | deportes, pádel, premier padel, juan lebrón, augsburger, barcelona | Hombrey / Wikimedia Commons (CC0), 04/10/2024, recortada | CC0 | `portada (index.html)`, `notas/augsburger-lebron-campeones-premier-padel-finals-barcelona-tapia-coello.html` |
 | `villa-ciudad-parque-los-reartes-calamuchita.jpg` | provincias, córdoba, calamuchita, villa ciudad parque, los reartes, río, comunas, municipios | Roberto Ettore / Wikimedia Commons (dominio público), 13/10/2008 | Dominio público | `portada (index.html)`, `notas/cordoba-11-comunas-municipios-decretos-llaryora-legislatura.html` |
@@ -230,6 +230,7 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
   - `notas/sellos-propuesta-nacion-provincias-cordoba.html` — Sellos: la Nación ofreció compensar el 50% a las provincias que eliminen el impuesto (29/11/2026)
   - `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html` — Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas (05/12/2026)
   - `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html` — Córdoba Ciencia en Empresas y concursos del Ceprocor (10/12/2026)
+  - `notas/cordoba-772-nuevos-policias-bono-300-mil-llaryora-homicidios-menor-nivel-20-anos.html` — Córdoba incorpora 772 policías; bono de $300.000 (16/12/2026)
 
 
 ### `pullaro.jpg`
@@ -530,6 +531,8 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/instituto-huracan-river.html` — Instituto le ganó 2-1 a Huracán en el Kempes y recibirá a River en los cuartos de final del Clausura
+  - `notas/belgrano-river-trofeo-de-campeones-kempes-sabado-19-1930-entradas.html` — Belgrano-River, Trofeo de Campeones en el Kempes (16/12/2026)
+
 
 ### `rutte-zelenski.jpg`
 
@@ -622,6 +625,7 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
   - `notas/congreso-ultima-semana-presupuesto-paso.html` — El Congreso cierra las ordinarias con el Presupuesto 2027 y la suspensión de las PASO todavía sin sesión convocada
   - `notas/extraordinarias-decreto-1433-temario-once-asuntos.html` — Arrancan las sesiones extraordinarias: el Decreto 1433/2026 habilita 11 asuntos
   - `notas/congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17.html` — Semana clave en el Congreso: PASO, ley Malvinas, biocombustibles y Presupuesto 2027 (14/12/2026)
+  - `notas/diputados-sesion-hoy-suspension-paso-2027-ley-malvinas-biocombustibles.html` — Diputados sesiona por la suspensión de las PASO, la ley Malvinas y biocombustibles (16/12/2026)
 
 
 ### `obesidad-oms-aplanar-curva-2030.jpg`
@@ -727,6 +731,7 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
   - `notas/riesgo-pais-923-bcra-compro-241-millones-semana-reservas-49251.html` — El riesgo país bajó a 923 puntos y el BCRA cerró la semana con compras por USD 241 millones (05/12/2026)
   - `notas/semana-corta-licitacion-15-billones-fgs-hipotecarios-inflacion-caba-ipi.html` — Semana corta: el Tesoro enfrenta vencimientos por casi $15 billones (07/12/2026)
   - `notas/riesgo-pais-898-milei-recompra-deuda-bid-dfc.html` — Riesgo país en 898 tras los dichos de Milei sobre recompra de deuda (09/12/2026)
+  - `notas/bcra-compro-101-millones-reservas-superan-50000-millones-riesgo-pais-978.html` — BCRA compra US$ 101 millones y reservas en US$ 50.133 millones (16/12/2026)
 
 
 ### `elena-roger-libertador-cordoba.jpg`
@@ -1305,6 +1310,8 @@ Total: **106** imágenes catalogadas. Actualizado el 15 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/fmi-directorio-tercera-revision-semana-14-18-diciembre-desembolso-600-millones-deg.html` — El directorio del FMI trata esta semana la tercera revisión del acuerdo: habilitaría un desembolso de unos USD 900 millones (14/12/2026)
+  - `notas/fmi-aprueba-tercera-revision-900-millones-waiver-meta-fiscal-bessent-renovacion-swap.html` — El FMI aprueba la tercera revisión y un desembolso de US$ 900 millones (16/12/2026)
+
 
 ### `gansu-huining-terremoto.jpg`
 
