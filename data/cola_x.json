@@ -547,6 +547,15 @@
       "posted_at": "2026-12-08T10:40:50-03:00"
     },
     {
+      "slug": "tapa-2026-12-16",
+      "text": "La tapa de hoy de InfoDataGGM 📰 miércoles 16 de diciembre de 2026\n\nhttps://infodataggm.ar",
+      "status": "pending",
+      "posted_id": null,
+      "posted_at": null,
+      "image": "data/tapa_hoy.png",
+      "tipo": "tapa"
+    },
+    {
       "slug": "tapa-2026-12-15",
       "text": "La tapa de hoy de InfoDataGGM 📰 martes 15 de diciembre de 2026\n\nhttps://infodataggm.ar",
       "status": "pending",
