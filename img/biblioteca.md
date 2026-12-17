@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
+Total: **107** imágenes catalogadas. Actualizado el 17 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -23,9 +23,9 @@ Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html` |
 | `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html`, `notas/final-clausura-rosario-central-river-sabado-12-la-plata-19-horas.html` |
 | `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html`, `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html`, `notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html` |
-| `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html` |
+| `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html`, `notas/onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
-| `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html`, `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html`, `notas/cordoba-772-nuevos-policias-bono-300-mil-llaryora-homicidios-menor-nivel-20-anos.html` |
+| `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html`, `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html`, `notas/cordoba-772-nuevos-policias-bono-300-mil-llaryora-homicidios-menor-nivel-20-anos.html`, `notas/cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil.html` |
 | `pullaro.jpg` | política, santa fe, gobernadores, provincias | Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR) | CC BY-SA 2.5 AR | `portada (index.html)` |
 | `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html`, `notas/southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
@@ -41,7 +41,7 @@ Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
 | `recoleta.jpg` | artes, cultura, buenos aires | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/fidba-cierre.html`, `notas/guia-cultural-semana.html` |
 | `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html`, `notas/ventas-minoristas-pyme-noviembre-2026-came.html`, `notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html` |
 | `tenis-bjk.jpg` | deportes, tenis, billie jean king cup | jmmuguerza / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `notas/billie-jean-king-cup-japon.html` |
-| `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html`, `notas/extraordinarias-diciembre-presupuesto-paso.html`, `notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html`, `notas/ley-27831-propiedad-privada-rige-desde-hoy-desalojos-expropiaciones-tierras-rurales.html` |
+| `congreso.jpg` | congreso, política, presupuesto, buenos aires | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/congreso-semana-presupuesto-paso.html`, `notas/extraordinarias-diciembre-presupuesto-paso.html`, `notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html`, `notas/ley-27831-propiedad-privada-rige-desde-hoy-desalojos-expropiaciones-tierras-rurales.html`, `notas/diputados-sanciono-suspension-paso-2027-ficha-limpia-biocombustibles-media-sancion-ley-malvinas.html` |
 | `chart-ipc.jpg` | economía, inflación, ipc, precios, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/ipc-octubre-2026.html`, `notas/que-muestran-datos-ipc.html` |
 | `chart-riesgo.jpg` | mercados, riesgo país, deuda, bolsa, gráfico | Gráfico: Equipo GGM Data, con datos de la agencia NA (EMBI J.P. Morgan) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/financial-times-riesgo-pais.html`, `notas/mercados-semana-wall-street-riesgo.html`, `notas/riesgo-pais-1070.html`, `notas/riesgo-pais-rebote-adrs-feriado-23-noviembre.html` |
 | `chart-dolar.jpg` | dólar, mercados, tipo de cambio, gráfico | Gráfico: Equipo GGM Data, con cotizaciones de Clarín y El Cronista | Gráfico propio (InfoDataGGM / GGM Data) | `notas/dolar-22-noviembre.html` |
@@ -73,7 +73,7 @@ Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html`, `notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html` |
 | `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html` |
-| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`, `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html`, `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html`, `notas/riesgo-pais-971-bcra-tres-ruedas-sin-compras-reservas-49732-caputo-bessent.html` |
+| `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`, `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html`, `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html`, `notas/riesgo-pais-971-bcra-tres-ruedas-sin-compras-reservas-49732-caputo-bessent.html`, `notas/bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
 | `surtidor-combustible-chaco.jpg` | economía, combustibles, nafta, gasoil, estación de servicio, impuestos | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), recortada | CC BY-SA 4.0 | `portada (index.html)`, `notas/combustibles-postergacion-impuestos-enero-2027.html`, `notas/biocombustibles-dictamen-diputados-61-firmas-cordoba-corte-15-10.html`, `notas/ypf-buffer-precios-garrafas-descuento-10-app.html` |
@@ -128,6 +128,7 @@ Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
 | `brasil-banco-central-sede-brasilia.jpg` | mundo, brasil, banco central do brasil, selic, copom, brasilia, economía | Jonas Pereira / Agência Senado vía Wikimedia Commons (CC BY 2.0), 23/02/2015 | CC BY 2.0 | `portada (index.html)`, `notas/brasil-selic-13-75-recesion-tecnica-inflacion-servicios-jp-morgan.html` |
 | `supermercado-pasillo-gondolas-hilera.jpg` | economía, inflación, ipc, precios, supermercado, góndolas, pasillo, indec | Franco el estudiante / Wikimedia Commons (CC BY 4.0), 19/03/2024 | CC BY 4.0 | `portada (index.html)`, `notas/ipc-noviembre-2026-1-5-indec.html` |
 
+| `pib-tercer-trimestre-2026-indec.jpg` | economía, pib, actividad, recesión, inversión, consumo, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Informe de avance del nivel de actividad, tercer trimestre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica.html` |
 ## Detalle por archivo
 
 ### `milei-bullrich.jpg`
@@ -207,6 +208,8 @@ Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/cancilleria-amenazas-grossi.html` — La Cancillería condenó las amenazas de Irán contra Rafael Grossi, director del OIEA
+  - `notas/onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino.html` — ONU: undécimo sondeo sin sucesor de Guterres; Grossi suma un apoyo (17/12/2026)
+
 
 ### `pacto-mayo.jpg`
 
@@ -231,6 +234,7 @@ Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
   - `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html` — Córdoba destina $6.257 millones a viviendas y obras de cordón cuneta en 35 municipios y comunas (05/12/2026)
   - `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html` — Córdoba Ciencia en Empresas y concursos del Ceprocor (10/12/2026)
   - `notas/cordoba-772-nuevos-policias-bono-300-mil-llaryora-homicidios-menor-nivel-20-anos.html` — Córdoba incorpora 772 policías; bono de $300.000 (16/12/2026)
+  - `notas/cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil.html` — Córdoba: plan de reparación para jubilados, mínima de $1 millón (17/12/2026)
 
 
 ### `pullaro.jpg`
@@ -431,6 +435,7 @@ Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
   - `notas/extraordinarias-diciembre-presupuesto-paso.html` — El Gobierno convocó a extraordinarias del 1 al 31 de diciembre para completar el Presupuesto 2027 y la suspensión de las PASO
   - `notas/presupuesto-2027-universidades-cin-rechaza-9-3-billones-senado-dictamen-jueves-10.html` — Presupuesto 2027: los rectores y la oferta de $9,3 billones (10/12/2026)
   - `notas/ley-27831-propiedad-privada-rige-desde-hoy-desalojos-expropiaciones-tierras-rurales.html` — Rige la Ley 27.831 de Inviolabilidad de la Propiedad Privada (15/12/2026)
+  - `notas/diputados-sanciono-suspension-paso-2027-ficha-limpia-biocombustibles-media-sancion-ley-malvinas.html` — Diputados sanciona la suspensión de las PASO 2027 y biocombustibles; media sanción de la ley Malvinas (17/12/2026)
 
 
 ### `chart-ipc.jpg`
@@ -796,6 +801,7 @@ Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
   - `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html` — BCRA: mayor compra de diciembre y riesgo país en 911 (10/12/2026)
   - `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html` — Dólar oficial en máximo de $1.655 y reservas (11/12/2026)
   - `notas/riesgo-pais-971-bcra-tres-ruedas-sin-compras-reservas-49732-caputo-bessent.html` — Riesgo país en 971 puntos, BCRA tres ruedas sin compras y reservas en US$ 49.732 millones (15/12/2026)
+  - `notas/bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618.html` — BCRA compra US$ 175 millones; reservas en US$ 50.248 millones (17/12/2026)
 
 
 ### `estadio-centenario-montevideo.jpg`
@@ -1378,3 +1384,13 @@ Total: **106** imágenes catalogadas. Actualizado el 16 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/ipc-noviembre-2026-1-5-indec.html` — La inflación de noviembre fue de 1,5%, la más baja del año, y acumuló 28,3% en 2026, según el INDEC (15/12/2026)
+
+### `pib-tercer-trimestre-2026-indec.jpg`
+
+- **Etiquetas:** economía, pib, actividad, recesión, inversión, consumo, gráfico, indec
+- **Autor:** Gráfico: Equipo GGM Data, con datos del INDEC (Informe de avance del nivel de actividad, tercer trimestre de 2026)
+- **Licencia:** Gráfico propio (InfoDataGGM / GGM Data)
+- **Origen:** Gráfico propio
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica.html` — El PIB cayó 1,6% en el tercer trimestre y la economía encadenó dos trimestres de baja, según el INDEC (17/12/2026)
