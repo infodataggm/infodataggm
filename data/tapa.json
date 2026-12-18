@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-12-17",
+  "edicion": "2026-12-18",
   "lead": {
-    "slug": "indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica",
-    "href": "notas/indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica.html",
-    "kicker": "Economía · INDEC",
-    "titulo": "El PIB cayó 1,6% en el tercer trimestre y la economía encadenó dos trimestres de baja, según el INDEC",
-    "bajada": "La contracción desestacionalizada se suma a la caída de 1% del segundo trimestre, lo que configura una recesión técnica. Frente a igual período de 2025, el producto bajó 1,3%, aunque en los primeros nueve meses acumula un alza de 1%. La inversión fue el componente más débil.",
-    "imagen": "img/pib-tercer-trimestre-2026-indec.jpg",
-    "alt": "Gráfico de barras con la variación trimestral desestacionalizada del PIB y de sus componentes en el tercer trimestre de 2026",
-    "credito": "Variación del PIB y de los componentes de la demanda en el tercer trimestre de 2026 respecto del segundo, en la serie desestacionalizada. (Gráfico: Equipo GGM Data, con datos del INDEC)"
+    "slug": "senado-aprobo-presupuesto-2027-super-rigi-ley-hojarasca-vuelve-diputados",
+    "href": "notas/senado-aprobo-presupuesto-2027-super-rigi-ley-hojarasca-vuelve-diputados.html",
+    "kicker": "Política · Congreso",
+    "titulo": "El Senado aprobó el Presupuesto 2027, el Súper RIGI y sancionó la Ley Hojarasca",
+    "bajada": "En una megasesión que terminó en la madrugada del viernes, la Cámara alta avaló el presupuesto con $9,3 billones para universidades y el régimen para inversiones de más de US$ 1.000 millones. Ambos vuelven a Diputados por cambios; la Ley Hojarasca ya es ley.",
+    "imagen": "img/senado.jpg",
+    "alt": "Recinto de la Cámara de Senadores de la Nación en Buenos Aires",
+    "credito": "Senado de la Nación, en Buenos Aires. La Cámara alta aprobó en sesiones extraordinarias el Presupuesto 2027, el Súper RIGI y la Ley Hojarasca. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons, CC BY-SA 4.0)"
   },
   "secundarias": [
     {
-      "slug": "diputados-sanciono-suspension-paso-2027-ficha-limpia-biocombustibles-media-sancion-ley-malvinas",
-      "href": "notas/diputados-sanciono-suspension-paso-2027-ficha-limpia-biocombustibles-media-sancion-ley-malvinas.html",
-      "kicker": "Política · Congreso",
-      "titulo": "Diputados sancionó la suspensión de las PASO 2027 y la ley de biocombustibles; la ley Malvinas pasó al Senado",
-      "bajada": "La reforma electoral, que también incorpora Ficha Limpia, se aprobó por 139 votos contra 113. El nuevo régimen de biocombustibles, que eleva los cortes obligatorios, obtuvo 145 votos afirmativos. La ley de Defensa de la Soberanía Nacional logró media sanción por 138 a 110. Hoy sesiona el Senado por el Presupuesto 2027.",
-      "imagen": "img/congreso.jpg",
-      "alt": "Palacio del Congreso de la Nación Argentina, en Buenos Aires",
-      "credito": "El Palacio del Congreso, en Buenos Aires. Diputados sancionó la reforma electoral y la ley de biocombustibles, y dio media sanción a la ley Malvinas. Imagen de archivo. (Ezarate/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "bcra-cumplio-meta-anual-compras-17002-reservas-51574-riesgo-pais-832",
+      "href": "notas/bcra-cumplio-meta-anual-compras-17002-reservas-51574-riesgo-pais-832.html",
+      "kicker": "Mercados · BCRA",
+      "titulo": "El BCRA cumplió su meta anual de compras, las reservas llegaron a US$ 51.574 millones y el riesgo país cayó a 832 puntos",
+      "bajada": "El Banco Central adquirió US$ 36 millones el jueves y alcanzó US$ 17.002 millones en 2026. Con el desembolso del FMI y la suba del oro, las reservas brutas marcaron un nuevo récord de la era Milei y el dólar mayorista cerró a $1.619.",
+      "imagen": "img/bcra-edificio-reconquista.jpg",
+      "alt": "Fachada histórica del Banco Central de la República Argentina en la calle Reconquista, Buenos Aires",
+      "credito": "Sede del Banco Central de la República Argentina (BCRA), en Buenos Aires. Las reservas brutas alcanzaron US$ 51.574 millones. Imagen de archivo. (Casa Rosada/Wikimedia Commons, CC BY 2.5 AR)"
     },
     {
-      "slug": "bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618",
-      "href": "notas/bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618.html",
-      "kicker": "Mercados · BCRA",
-      "titulo": "El BCRA compró US$ 175 millones, su mayor compra en dos meses, y el dólar mayorista bajó a $1.618",
-      "bajada": "La entidad se quedó con el 37% del volumen operado y acumula en el año casi US$ 17.000 millones. Las reservas brutas subieron US$ 115 millones, a US$ 50.248 millones, y hoy recibirán el desembolso del FMI. Los bonos en dólares subieron y el riesgo país retrocedió hacia los 910 puntos.",
-      "imagen": "img/bcra-edificio-reconquista.jpg",
-      "alt": "Edificio del Banco Central de la República Argentina, en Buenos Aires",
-      "credito": "El edificio del Banco Central, en Buenos Aires. La entidad compró US$ 175 millones el miércoles. Imagen de archivo. (Casa Rosada/Wikimedia Commons, CC BY 2.5 AR)"
+      "slug": "canasta-basica-noviembre-2026-indec-familia-tipo-1697128-baja-alimentaria",
+      "href": "notas/canasta-basica-noviembre-2026-indec-familia-tipo-1697128-baja-alimentaria.html",
+      "kicker": "Economía · INDEC",
+      "titulo": "Canasta básica: una familia tipo necesitó $1.697.128 en noviembre para no ser pobre y bajó la canasta alimentaria",
+      "bajada": "La Canasta Básica Total subió 0,4% mensual —la menor variación del año, por debajo del IPC de 1,5%—, mientras la Canasta Básica Alimentaria cayó 0,5% y ubicó la línea de indigencia en $757.647 para un hogar de cuatro integrantes.",
+      "imagen": "img/supermercado.jpg",
+      "alt": "Góndolas con productos de consumo masivo en un supermercado",
+      "credito": "Góndolas de supermercado. Según el INDEC, la Canasta Básica Total subió 0,4% en noviembre y la Canasta Básica Alimentaria cayó 0,5%. Imagen de archivo. (MewMeowth/Wikimedia Commons, CC0)"
     }
   ],
   "abajo": [
     {
-      "slug": "cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil",
-      "href": "notas/cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil.html",
+      "slug": "cordoba-presento-festival-jesus-maria-2027-once-noches-60-artistas",
+      "href": "notas/cordoba-presento-festival-jesus-maria-2027-once-noches-60-artistas.html",
       "kicker": "Provincias · Córdoba",
-      "titulo": "Córdoba adelantó el aguinaldo y lanzó un plan para jubilados: la mínima sube a $1 millón y bajan los aportes",
-      "bajada": "El gobernador Martín Llaryora anunció un Plan de Reparación que alcanza al 90% de los jubilados provinciales: suspende el diferimiento y el artículo 58 de la ley de Equidad Jubilatoria para haberes menores a $2,5 millones. El medio aguinaldo comenzó a pagarse el miércoles, junto con un bono de $100.000.",
+      "titulo": "Córdoba lanzó el 61° Festival de Jesús María 2027: once noches, más de 60 artistas y fuerte apuesta turística",
+      "bajada": "El gobernador Martín Llaryora y la comisión organizadora presentaron en el Centro Cívico la edición que irá del 7 al 17 de enero en el Anfiteatro José Hernández, combinando jineteada, folklore, cuarteto y música urbana.",
       "imagen": "img/llaryora.jpg",
-      "alt": "Retrato oficial del gobernador de Córdoba, Martín Llaryora",
-      "credito": "Imagen de archivo del gobernador de Córdoba, Martín Llaryora. (Gobierno argentino/Wikimedia Commons, CC BY 4.0)"
+      "alt": "El gobernador de Córdoba, Martín Llaryora",
+      "credito": "El gobernador de Córdoba, Martín Llaryora, encabezó en el Centro Cívico la presentación del 61° Festival Nacional de Doma y Folklore de Jesús María. Imagen de archivo. (Gobierno argentino, CC BY 4.0)"
     },
     {
-      "slug": "onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino",
-      "href": "notas/onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino.html",
-      "kicker": "Mundo · ONU",
-      "titulo": "La ONU sigue sin sucesor de Guterres tras la undécima votación: Grynspan quedó primera y Grossi sumó un apoyo",
-      "bajada": "Ningún candidato logró despejar las objeciones de los cinco miembros permanentes del Consejo de Seguridad. El mandato de António Guterres vence el 31 de diciembre y gana fuerza la posibilidad de un secretario general interino. El argentino Rafael Grossi reunió ocho apoyos.",
-      "imagen": "img/grossi.jpg",
-      "alt": "Rafael Grossi, director general del Organismo Internacional de Energía Atómica",
-      "credito": "Imagen de archivo de Rafael Grossi, director general del OIEA y candidato argentino a secretario general de la ONU. (IAEA Imagebank/Wikimedia Commons, CC BY 4.0)"
+      "slug": "bce-subio-tasas-interes-2-75-tercera-vez-2026-inflacion-eurozona",
+      "href": "notas/bce-subio-tasas-interes-2-75-tercera-vez-2026-inflacion-eurozona.html",
+      "kicker": "Mundo · Europa",
+      "titulo": "El Banco Central Europeo subió las tasas al 2,75% por tercera vez en 2026 y retrasó la meta de inflación a 2029",
+      "bajada": "El Consejo de Gobierno que preside Christine Lagarde dispuso un alza de 25 puntos básicos desde el 23 de diciembre ante la persistencia de la crisis energética y elevó al 3,1% su proyección de inflación para 2026 y 2027.",
+      "imagen": "img/bce-sede-francfort.jpg",
+      "alt": "Edificio sede del Banco Central Europeo en Fráncfort, Alemania",
+      "credito": "Sede del Banco Central Europeo (BCE) en Fráncfort, Alemania. La entidad subió 25 puntos básicos sus tasas oficiales por tercera vez en 2026. Imagen de archivo. (Kiefer/Wikimedia Commons, CC BY-SA 2.0)"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica",
-      "href": "notas/indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica.html",
-      "kicker": "Economía · INDEC",
-      "titulo": "El PIB cayó 1,6% en el tercer trimestre y la economía encadenó dos trimestres de baja, según el INDEC",
-      "bajada": "La contracción desestacionalizada se suma a la caída de 1% del segundo trimestre, lo que configura una recesión técnica. Frente a igual período de 2025, el producto bajó 1,3%, aunque en los primeros nueve meses acumula un alza de 1%. La inversión fue el componente más débil.",
-      "imagen": "img/pib-tercer-trimestre-2026-indec.jpg",
-      "alt": "Gráfico de barras con la variación trimestral desestacionalizada del PIB y de sus componentes en el tercer trimestre de 2026",
-      "credito": "Variación del PIB y de los componentes de la demanda en el tercer trimestre de 2026 respecto del segundo, en la serie desestacionalizada. (Gráfico: Equipo GGM Data, con datos del INDEC)"
-    },
-    {
-      "slug": "diputados-sanciono-suspension-paso-2027-ficha-limpia-biocombustibles-media-sancion-ley-malvinas",
-      "href": "notas/diputados-sanciono-suspension-paso-2027-ficha-limpia-biocombustibles-media-sancion-ley-malvinas.html",
+      "slug": "senado-aprobo-presupuesto-2027-super-rigi-ley-hojarasca-vuelve-diputados",
+      "href": "notas/senado-aprobo-presupuesto-2027-super-rigi-ley-hojarasca-vuelve-diputados.html",
       "kicker": "Política · Congreso",
-      "titulo": "Diputados sancionó la suspensión de las PASO 2027 y la ley de biocombustibles; la ley Malvinas pasó al Senado",
-      "bajada": "La reforma electoral, que también incorpora Ficha Limpia, se aprobó por 139 votos contra 113. El nuevo régimen de biocombustibles, que eleva los cortes obligatorios, obtuvo 145 votos afirmativos. La ley de Defensa de la Soberanía Nacional logró media sanción por 138 a 110. Hoy sesiona el Senado por el Presupuesto 2027.",
-      "imagen": "img/congreso.jpg",
-      "alt": "Palacio del Congreso de la Nación Argentina, en Buenos Aires",
-      "credito": "El Palacio del Congreso, en Buenos Aires. Diputados sancionó la reforma electoral y la ley de biocombustibles, y dio media sanción a la ley Malvinas. Imagen de archivo. (Ezarate/Wikimedia Commons, CC BY-SA 4.0)"
+      "titulo": "El Senado aprobó el Presupuesto 2027, el Súper RIGI y sancionó la Ley Hojarasca",
+      "bajada": "En una megasesión que terminó en la madrugada del viernes, la Cámara alta avaló el presupuesto con $9,3 billones para universidades y el régimen para inversiones de más de US$ 1.000 millones. Ambos vuelven a Diputados por cambios; la Ley Hojarasca ya es ley.",
+      "imagen": "img/senado.jpg",
+      "alt": "Recinto de la Cámara de Senadores de la Nación en Buenos Aires",
+      "credito": "Senado de la Nación, en Buenos Aires. La Cámara alta aprobó en sesiones extraordinarias el Presupuesto 2027, el Súper RIGI y la Ley Hojarasca. Imagen de archivo. (Cacen Gymraeg/Wikimedia Commons, CC BY-SA 4.0)"
     },
     {
-      "slug": "bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618",
-      "href": "notas/bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618.html",
+      "slug": "bcra-cumplio-meta-anual-compras-17002-reservas-51574-riesgo-pais-832",
+      "href": "notas/bcra-cumplio-meta-anual-compras-17002-reservas-51574-riesgo-pais-832.html",
       "kicker": "Mercados · BCRA",
-      "titulo": "El BCRA compró US$ 175 millones, su mayor compra en dos meses, y el dólar mayorista bajó a $1.618",
-      "bajada": "La entidad se quedó con el 37% del volumen operado y acumula en el año casi US$ 17.000 millones. Las reservas brutas subieron US$ 115 millones, a US$ 50.248 millones, y hoy recibirán el desembolso del FMI. Los bonos en dólares subieron y el riesgo país retrocedió hacia los 910 puntos.",
+      "titulo": "El BCRA cumplió su meta anual de compras, las reservas llegaron a US$ 51.574 millones y el riesgo país cayó a 832 puntos",
+      "bajada": "El Banco Central adquirió US$ 36 millones el jueves y alcanzó US$ 17.002 millones en 2026. Con el desembolso del FMI y la suba del oro, las reservas brutas marcaron un nuevo récord de la era Milei y el dólar mayorista cerró a $1.619.",
       "imagen": "img/bcra-edificio-reconquista.jpg",
-      "alt": "Edificio del Banco Central de la República Argentina, en Buenos Aires",
-      "credito": "El edificio del Banco Central, en Buenos Aires. La entidad compró US$ 175 millones el miércoles. Imagen de archivo. (Casa Rosada/Wikimedia Commons, CC BY 2.5 AR)"
+      "alt": "Fachada histórica del Banco Central de la República Argentina en la calle Reconquista, Buenos Aires",
+      "credito": "Sede del Banco Central de la República Argentina (BCRA), en Buenos Aires. Las reservas brutas alcanzaron US$ 51.574 millones. Imagen de archivo. (Casa Rosada/Wikimedia Commons, CC BY 2.5 AR)"
     },
     {
-      "slug": "cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil",
-      "href": "notas/cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil.html",
+      "slug": "canasta-basica-noviembre-2026-indec-familia-tipo-1697128-baja-alimentaria",
+      "href": "notas/canasta-basica-noviembre-2026-indec-familia-tipo-1697128-baja-alimentaria.html",
+      "kicker": "Economía · INDEC",
+      "titulo": "Canasta básica: una familia tipo necesitó $1.697.128 en noviembre para no ser pobre y bajó la canasta alimentaria",
+      "bajada": "La Canasta Básica Total subió 0,4% mensual —la menor variación del año, por debajo del IPC de 1,5%—, mientras la Canasta Básica Alimentaria cayó 0,5% y ubicó la línea de indigencia en $757.647 para un hogar de cuatro integrantes.",
+      "imagen": "img/supermercado.jpg",
+      "alt": "Góndolas con productos de consumo masivo en un supermercado",
+      "credito": "Góndolas de supermercado. Según el INDEC, la Canasta Básica Total subió 0,4% en noviembre y la Canasta Básica Alimentaria cayó 0,5%. Imagen de archivo. (MewMeowth/Wikimedia Commons, CC0)"
+    },
+    {
+      "slug": "cordoba-presento-festival-jesus-maria-2027-once-noches-60-artistas",
+      "href": "notas/cordoba-presento-festival-jesus-maria-2027-once-noches-60-artistas.html",
       "kicker": "Provincias · Córdoba",
-      "titulo": "Córdoba adelantó el aguinaldo y lanzó un plan para jubilados: la mínima sube a $1 millón y bajan los aportes",
-      "bajada": "El gobernador Martín Llaryora anunció un Plan de Reparación que alcanza al 90% de los jubilados provinciales: suspende el diferimiento y el artículo 58 de la ley de Equidad Jubilatoria para haberes menores a $2,5 millones. El medio aguinaldo comenzó a pagarse el miércoles, junto con un bono de $100.000.",
+      "titulo": "Córdoba lanzó el 61° Festival de Jesús María 2027: once noches, más de 60 artistas y fuerte apuesta turística",
+      "bajada": "El gobernador Martín Llaryora y la comisión organizadora presentaron en el Centro Cívico la edición que irá del 7 al 17 de enero en el Anfiteatro José Hernández, combinando jineteada, folklore, cuarteto y música urbana.",
       "imagen": "img/llaryora.jpg",
-      "alt": "Retrato oficial del gobernador de Córdoba, Martín Llaryora",
-      "credito": "Imagen de archivo del gobernador de Córdoba, Martín Llaryora. (Gobierno argentino/Wikimedia Commons, CC BY 4.0)"
+      "alt": "El gobernador de Córdoba, Martín Llaryora",
+      "credito": "El gobernador de Córdoba, Martín Llaryora, encabezó en el Centro Cívico la presentación del 61° Festival Nacional de Doma y Folklore de Jesús María. Imagen de archivo. (Gobierno argentino, CC BY 4.0)"
     },
     {
-      "slug": "onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino",
-      "href": "notas/onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino.html",
-      "kicker": "Mundo · ONU",
-      "titulo": "La ONU sigue sin sucesor de Guterres tras la undécima votación: Grynspan quedó primera y Grossi sumó un apoyo",
-      "bajada": "Ningún candidato logró despejar las objeciones de los cinco miembros permanentes del Consejo de Seguridad. El mandato de António Guterres vence el 31 de diciembre y gana fuerza la posibilidad de un secretario general interino. El argentino Rafael Grossi reunió ocho apoyos.",
-      "imagen": "img/grossi.jpg",
-      "alt": "Rafael Grossi, director general del Organismo Internacional de Energía Atómica",
-      "credito": "Imagen de archivo de Rafael Grossi, director general del OIEA y candidato argentino a secretario general de la ONU. (IAEA Imagebank/Wikimedia Commons, CC BY 4.0)"
+      "slug": "bce-subio-tasas-interes-2-75-tercera-vez-2026-inflacion-eurozona",
+      "href": "notas/bce-subio-tasas-interes-2-75-tercera-vez-2026-inflacion-eurozona.html",
+      "kicker": "Mundo · Europa",
+      "titulo": "El Banco Central Europeo subió las tasas al 2,75% por tercera vez en 2026 y retrasó la meta de inflación a 2029",
+      "bajada": "El Consejo de Gobierno que preside Christine Lagarde dispuso un alza de 25 puntos básicos desde el 23 de diciembre ante la persistencia de la crisis energética y elevó al 3,1% su proyección de inflación para 2026 y 2027.",
+      "imagen": "img/bce-sede-francfort.jpg",
+      "alt": "Edificio sede del Banco Central Europeo en Fráncfort, Alemania",
+      "credito": "Sede del Banco Central Europeo (BCE) en Fráncfort, Alemania. La entidad subió 25 puntos básicos sus tasas oficiales por tercera vez en 2026. Imagen de archivo. (Kiefer/Wikimedia Commons, CC BY-SA 2.0)"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-16",
+    "edicion": "2026-12-17",
     "notas": [
       {
-        "slug": "fmi-aprueba-tercera-revision-900-millones-waiver-meta-fiscal-bessent-renovacion-swap",
-        "href": "notas/fmi-aprueba-tercera-revision-900-millones-waiver-meta-fiscal-bessent-renovacion-swap.html",
-        "kicker": "Economía · FMI",
-        "titulo": "El FMI aprobó la tercera revisión del acuerdo y habilitó un desembolso de US$ 900 millones; Estados Unidos confirmó la renovación del swap",
-        "bajada": "El directorio del Fondo otorgó una dispensa por el incumplimiento de la meta fiscal de junio y destacó que se superó ampliamente la meta de reservas. Con este giro, los desembolsos del acuerdo llegan a unos US$ 16.700 millones. En Miami, el secretario del Tesoro estadounidense, Scott Bessent, confirmó la renovación de la línea de swap.",
-        "imagen": "img/fmi-sede-washington.jpg",
-        "alt": "Edificio de la sede del Fondo Monetario Internacional en Washington",
-        "credito": "La sede del Fondo Monetario Internacional, en Washington. El directorio aprobó la tercera revisión del acuerdo con la Argentina. Imagen de archivo. (FMI/Wikimedia Commons, dominio público)"
+        "slug": "indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica",
+        "href": "notas/indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica.html",
+        "kicker": "Economía · INDEC",
+        "titulo": "El PIB cayó 1,6% en el tercer trimestre y la economía encadenó dos trimestres de baja, según el INDEC",
+        "bajada": "La contracción desestacionalizada se suma a la caída de 1% del segundo trimestre, lo que configura una recesión técnica. Frente a igual período de 2025, el producto bajó 1,3%, aunque en los primeros nueve meses acumula un alza de 1%. La inversión fue el componente más débil.",
+        "imagen": "img/pib-tercer-trimestre-2026-indec.jpg",
+        "alt": "Gráfico de barras con la variación trimestral desestacionalizada del PIB y de sus componentes en el tercer trimestre de 2026",
+        "credito": "Variación del PIB y de los componentes de la demanda en el tercer trimestre de 2026 respecto del segundo, en la serie desestacionalizada. (Gráfico: Equipo GGM Data, con datos del INDEC)"
       },
       {
-        "slug": "diputados-sesion-hoy-suspension-paso-2027-ley-malvinas-biocombustibles",
-        "href": "notas/diputados-sesion-hoy-suspension-paso-2027-ley-malvinas-biocombustibles.html",
+        "slug": "diputados-sanciono-suspension-paso-2027-ficha-limpia-biocombustibles-media-sancion-ley-malvinas",
+        "href": "notas/diputados-sanciono-suspension-paso-2027-ficha-limpia-biocombustibles-media-sancion-ley-malvinas.html",
         "kicker": "Política · Congreso",
-        "titulo": "Diputados sesiona hoy: la suspensión de las PASO y los biocombustibles, a una votación de ser ley",
-        "bajada": "La sesión, convocada para las 12, es la primera de las extraordinarias en la Cámara baja. Los dos proyectos ya tienen media sanción del Senado; si se aprueban sin cambios, quedan sancionados. La ley de Defensa de la Soberanía Nacional busca su media sanción. El jueves, el Senado trata el Presupuesto 2027.",
-        "imagen": "img/congreso-ultima-semana.jpg",
+        "titulo": "Diputados sancionó la suspensión de las PASO 2027 y la ley de biocombustibles; la ley Malvinas pasó al Senado",
+        "bajada": "La reforma electoral, que también incorpora Ficha Limpia, se aprobó por 139 votos contra 113. El nuevo régimen de biocombustibles, que eleva los cortes obligatorios, obtuvo 145 votos afirmativos. La ley de Defensa de la Soberanía Nacional logró media sanción por 138 a 110. Hoy sesiona el Senado por el Presupuesto 2027.",
+        "imagen": "img/congreso.jpg",
         "alt": "Palacio del Congreso de la Nación Argentina, en Buenos Aires",
-        "credito": "El Palacio del Congreso, en Buenos Aires. Diputados sesiona hoy desde las 12. Imagen de archivo. (Felipe Restrepo Acosta/Wikimedia Commons, CC BY-SA 4.0)"
+        "credito": "El Palacio del Congreso, en Buenos Aires. Diputados sancionó la reforma electoral y la ley de biocombustibles, y dio media sanción a la ley Malvinas. Imagen de archivo. (Ezarate/Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
-        "slug": "bcra-compro-101-millones-reservas-superan-50000-millones-riesgo-pais-978",
-        "href": "notas/bcra-compro-101-millones-reservas-superan-50000-millones-riesgo-pais-978.html",
+        "slug": "bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618",
+        "href": "notas/bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618.html",
         "kicker": "Mercados · BCRA",
-        "titulo": "El BCRA compró US$ 101 millones, su mayor compra de diciembre, y las reservas volvieron a superar los US$ 50.000 millones",
-        "bajada": "Tras tres ruedas sin intervenir, el Banco Central acumuló US$ 295 millones en el mes y US$ 16.775 millones en el año. Las reservas cerraron en US$ 50.133 millones. El dólar mayorista bajó $4, a $1.625; las acciones subieron, pero el riesgo país llegó a 978 puntos.",
-        "imagen": "img/bolsa-comercio-buenos-aires.jpg",
-        "alt": "Fachada de la Bolsa de Comercio de Buenos Aires",
-        "credito": "Bolsa de Comercio de Buenos Aires. El Merval subió 2,7% en pesos el martes. Imagen de archivo. (Antonio García/Wikimedia Commons, CC BY 2.0)"
+        "titulo": "El BCRA compró US$ 175 millones, su mayor compra en dos meses, y el dólar mayorista bajó a $1.618",
+        "bajada": "La entidad se quedó con el 37% del volumen operado y acumula en el año casi US$ 17.000 millones. Las reservas brutas subieron US$ 115 millones, a US$ 50.248 millones, y hoy recibirán el desembolso del FMI. Los bonos en dólares subieron y el riesgo país retrocedió hacia los 910 puntos.",
+        "imagen": "img/bcra-edificio-reconquista.jpg",
+        "alt": "Edificio del Banco Central de la República Argentina, en Buenos Aires",
+        "credito": "El edificio del Banco Central, en Buenos Aires. La entidad compró US$ 175 millones el miércoles. Imagen de archivo. (Casa Rosada/Wikimedia Commons, CC BY 2.5 AR)"
       },
       {
-        "slug": "cordoba-772-nuevos-policias-bono-300-mil-llaryora-homicidios-menor-nivel-20-anos",
-        "href": "notas/cordoba-772-nuevos-policias-bono-300-mil-llaryora-homicidios-menor-nivel-20-anos.html",
+        "slug": "cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil",
+        "href": "notas/cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil.html",
         "kicker": "Provincias · Córdoba",
-        "titulo": "Córdoba sumó 772 policías y Llaryora anunció un bono de $300.000; afirmó que los homicidios están en el menor nivel en 20 años",
-        "bajada": "El gobernador encabezó en el Parque Sarmiento la jura de 157 oficiales ayudantes y 615 agentes. El bono se pagará en dos cuotas de $150.000, en enero y febrero, y cada efectivo recibirá además $800.000 para uniformes.",
+        "titulo": "Córdoba adelantó el aguinaldo y lanzó un plan para jubilados: la mínima sube a $1 millón y bajan los aportes",
+        "bajada": "El gobernador Martín Llaryora anunció un Plan de Reparación que alcanza al 90% de los jubilados provinciales: suspende el diferimiento y el artículo 58 de la ley de Equidad Jubilatoria para haberes menores a $2,5 millones. El medio aguinaldo comenzó a pagarse el miércoles, junto con un bono de $100.000.",
         "imagen": "img/llaryora.jpg",
         "alt": "Retrato oficial del gobernador de Córdoba, Martín Llaryora",
         "credito": "Imagen de archivo del gobernador de Córdoba, Martín Llaryora. (Gobierno argentino/Wikimedia Commons, CC BY 4.0)"
       },
       {
-        "slug": "belgrano-river-trofeo-de-campeones-kempes-sabado-19-1930-entradas",
-        "href": "notas/belgrano-river-trofeo-de-campeones-kempes-sabado-19-1930-entradas.html",
-        "kicker": "Deportes · Fútbol",
-        "titulo": "Belgrano y River juegan el sábado en el Kempes el Trofeo de Campeones: el partido se adelantó a las 19.30",
-        "bajada": "La Liga Profesional adelantó media hora la final entre el campeón del Apertura y el del Clausura. Hoy continúa la venta de entradas para socios de Belgrano. El Pirata llegará con 29 días sin partidos oficiales.",
-        "imagen": "img/kempes.jpg",
-        "alt": "Vista aérea del estadio Mario Alberto Kempes, en Córdoba",
-        "credito": "Vista aérea del estadio Mario Alberto Kempes, en Córdoba, sede del Trofeo de Campeones. (Municipalidad de Córdoba/Wikimedia Commons, CC BY 2.5 AR)"
+        "slug": "onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino",
+        "href": "notas/onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino.html",
+        "kicker": "Mundo · ONU",
+        "titulo": "La ONU sigue sin sucesor de Guterres tras la undécima votación: Grynspan quedó primera y Grossi sumó un apoyo",
+        "bajada": "Ningún candidato logró despejar las objeciones de los cinco miembros permanentes del Consejo de Seguridad. El mandato de António Guterres vence el 31 de diciembre y gana fuerza la posibilidad de un secretario general interino. El argentino Rafael Grossi reunió ocho apoyos.",
+        "imagen": "img/grossi.jpg",
+        "alt": "Rafael Grossi, director general del Organismo Internacional de Energía Atómica",
+        "credito": "Imagen de archivo de Rafael Grossi, director general del OIEA y candidato argentino a secretario general de la ONU. (IAEA Imagebank/Wikimedia Commons, CC BY 4.0)"
       }
     ]
   }

@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **107** imágenes catalogadas. Actualizado el 17 de diciembre de 2026.
+Total: **108** imágenes catalogadas. Actualizado el 18 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -1394,3 +1394,4 @@ Total: **107** imágenes catalogadas. Actualizado el 17 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica.html` — El PIB cayó 1,6% en el tercer trimestre y la economía encadenó dos trimestres de baja, según el INDEC (17/12/2026)
+| `bce-sede-francfort.jpg` | mundo, europa, bce, banco central europeo, tasas, inflación, fráncfort | Kiefer / Wikimedia Commons (CC BY-SA 2.0), recortada | CC BY-SA 2.0 | `notas/bce-subio-tasas-interes-2-75-tercera-vez-2026-inflacion-eurozona.html` |
