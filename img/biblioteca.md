@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **108** imágenes catalogadas. Actualizado el 18 de diciembre de 2026.
+Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ Total: **108** imágenes catalogadas. Actualizado el 18 de diciembre de 2026.
 | `donacion-sangre-cordoba-diciembre-2026.jpg` | salud, donación de sangre, córdoba, banco de sangre | Noesedeno / Wikimedia Commons (CC BY-SA 4.0), abril de 2022 | CC BY-SA 4.0 | `notas/donacion-sangre-cordoba-diciembre-2026.html` |
 | `reserva-federal-eccles.jpg` | mundo, estados unidos, reserva federal, fed, tasas, washington | Federal Reserve / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/reserva-federal-define-tasas-suba-25-puntos-4-4-25-ultima-reunion-2026.html`, `notas/reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027.html` |
 | `mar-del-plata-la-perla.jpg` | economía, turismo, mar del plata, playa, costa atlántica, fin de semana largo | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/fin-de-semana-largo-diciembre-came-1-51-millones-turistas-399290-millones.html` |
-| `ley-fede-autismo-legislatura-cordoba.jpg` | salud, córdoba, legislatura, autismo, ley fede | Aguzanotti / Wikimedia Commons (CC BY-SA 4.0), marzo de 2023 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ley-fede-autismo-legislatura-cordoba.html`, `notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html` |
+| `ley-fede-autismo-legislatura-cordoba.jpg` | salud, córdoba, legislatura, autismo, ley fede | Aguzanotti / Wikimedia Commons (CC BY-SA 4.0), marzo de 2023 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ley-fede-autismo-legislatura-cordoba.html`, `notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html`, `notas/cordoba-reforma-electoral-llaryora-oposicion-unicameral.html` |
 | `vicuna-josemaria-cobre-san-juan.jpg` | negocios, minería, cobre, san juan, vicuna, josemaría, rigi | McEwen Copper Inc. / Wikimedia Commons (CC BY-SA 4.0), 2024 | CC BY-SA 4.0 | `portada (index.html)`, `notas/vicuna-josemaria-cobre-san-juan.html` |
 | `cannabis-fumado-iarc-probablemente-cancerigeno.jpg` | vida sana, cannabis, cáncer, iarc, oms | Motiur Rahman Oni / Wikimedia Commons (CC BY-SA 4.0), 15/02/2016 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cannabis-fumado-iarc-probablemente-cancerigeno.html` |
 | `final-clausura-river-central-estadio-unico-la-plata.jpg` | deportes, fútbol, final clausura, river, rosario central, estadio único, la plata | Iván Furlan / Wikimedia Commons (CC BY-SA 4.0), 13/10/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html`, `notas/river-campeon-clausura-2026-penales-rosario-central-beltran-almada.html` |
@@ -112,7 +112,7 @@ Total: **108** imágenes catalogadas. Actualizado el 18 de diciembre de 2026.
 | `centro-de-datos-servidores-balticservers.jpg` | tecnología, inteligencia artificial, centros de datos, pampa energía, kaszek, patagonia, rigi | BalticServers.com / Wikimedia Commons (CC BY-SA 3.0), 17/03/2013 | CC BY-SA 3.0 | `portada (index.html)`, `notas/pampa-energia-kaszek-centro-de-datos-ia-patagonia.html` |
 
 | `construccion-privada-indice-construya-noviembre-2026.jpg` | economía, construcción, índice construya, cemento, edificios, córdoba, vivienda | Javier Luque / Wikimedia Commons (CC BY 2.0), 08/04/2013 | CC BY 2.0 | `portada (index.html)`, `notas/construccion-privada-indice-construya-noviembre-2026.html` |
-| `palacio-hacienda-ministerio-economia.jpg` | mercados, ministerio de economía, palacio de hacienda, licitación, tesoro, deuda, buenos aires | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesoro-renovo-91-vencimientos-licitacion-11-diciembre.html` |
+| `palacio-hacienda-ministerio-economia.jpg` | mercados, ministerio de economía, palacio de hacienda, licitación, tesoro, deuda, buenos aires | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesoro-renovo-91-vencimientos-licitacion-11-diciembre.html`, `notas/resultado-fiscal-noviembre-2026-superavit-financiero.html` |
 | `serbia-explosiones-fabrica-baric-12-diciembre.jpg` | mundo, serbia, barič, explosiones, fábrica de explosivos, prva iskra, río sava, belgrado | Bjoertvedt / Wikimedia Commons (CC BY-SA 4.0), 2015 | CC BY-SA 4.0 | `portada (index.html)`, `notas/serbia-explosiones-fabrica-baric-12-diciembre.html` |
 | `petroleo-millon-barriles-diarios-dia-del-petroleo-iapg.jpg` | negocios, petróleo, yacimiento, los perales, santa cruz, vaca muerta, producción, día del petróleo | nestor galina / Wikimedia Commons (CC BY 2.0), 02/11/2007 | CC BY 2.0 | `portada (index.html)`, `notas/petroleo-millon-barriles-diarios-dia-del-petroleo-iapg.html` |
 | `starlink-satelites-new-mexico.jpg` | tecnología, starlink, satélites, direct to cell, celulares, méxico, telecomunicaciones | M. Lewinsky / Wikimedia Commons (CC BY 4.0), febrero de 2022 | CC BY 4.0 | `portada (index.html)`, `notas/starlink-direct-to-cell-mexico-argentina-sin-fecha.html` |
@@ -129,7 +129,27 @@ Total: **108** imágenes catalogadas. Actualizado el 18 de diciembre de 2026.
 | `supermercado-pasillo-gondolas-hilera.jpg` | economía, inflación, ipc, precios, supermercado, góndolas, pasillo, indec | Franco el estudiante / Wikimedia Commons (CC BY 4.0), 19/03/2024 | CC BY 4.0 | `portada (index.html)`, `notas/ipc-noviembre-2026-1-5-indec.html` |
 
 | `pib-tercer-trimestre-2026-indec.jpg` | economía, pib, actividad, recesión, inversión, consumo, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Informe de avance del nivel de actividad, tercer trimestre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica.html` |
-## Detalle por archivo
+
+| `ara-san-juan-casacion-revisa-condenas-2027.jpg` | política, justicia, ara san juan, submarino, casación, armada, apostadero naval | JeanValjean1988 / Wikimedia Commons (CC BY-SA 4.0), 17/05/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ara-san-juan-casacion-revisa-condenas-2027.html` |
+| `indice-salarios-octubre-2026-indec.jpg` | economía, salarios, índice de salarios, inflación, ipc, indec, gráfico | Gráfico: Equipo GGM Data, con datos del INDEC (índice de salarios de octubre de 2026 e IPC nacional) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/indice-salarios-octubre-2026-indec.html` |
+| `bolsa-comercio-buenos-aires-otrebski.jpg` | mercados, bolsa de comercio de buenos aires, merval, acciones, adr, buenos aires | Andrzej Otrębski / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/merval-acciones-adr-cierre-viernes-18-diciembre.html` |
+| `nyse-broad-street-fachada.jpg` | mercados, wall street, bolsa de nueva york, nyse, nasdaq, s&p 500, estados unidos | Beyond My Ken / Wikimedia Commons (CC BY-SA 4.0), recortada a formato horizontal | CC BY-SA 4.0 | `portada (index.html)`, `notas/wall-street-cierre-semanal-nasdaq-18-diciembre.html` |
+| `cordoba-seguridad-privada-nuevas-normas-empleo-femenino.jpg` | provincias, córdoba, centro cívico, seguridad privada, ministerio de seguridad | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cordoba-seguridad-privada-nuevas-normas-empleo-femenino.html` |
+| `villaguay-mancomunidad-parque-ambiental-centro-norte-entre-rios.jpg` | provincias, entre ríos, villaguay, plaza 25 de mayo, mancomunidad, parque ambiental, residuos | Consejo General de Educación de Entre Ríos / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/villaguay-mancomunidad-parque-ambiental-centro-norte-entre-rios.html` |
+| `ecuador-el-nino-85-muertos-lluvias-21-diciembre.jpg` | mundo, ecuador, el niño, lluvias, inundaciones, mapa, ercc, comisión europea | ERCC - Emergency Response Coordination Centre (Comisión Europea) / Wikimedia Commons (dominio público), 30/11/2026 | Dominio público | `portada (index.html)`, `notas/ecuador-el-nino-85-muertos-lluvias-21-diciembre.html` |
+| `senado-eeuu-control-exportacion-chips-ia-china-21-diciembre.jpg` | mundo, estados unidos, capitolio, congreso, senado, chips, inteligencia artificial, china | Raul654 / Wikimedia Commons (CC BY-SA 3.0), 07/05/2005 | CC BY-SA 3.0 | `portada (index.html)`, `notas/senado-eeuu-control-exportacion-chips-ia-china-21-diciembre.html` |
+| `ventas-navidad-2026-comercio-jugueterias.jpg` | negocios, comercio, navidad, ventas, jugueterías, florida, corrientes, buenos aires | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), 21/12/2025 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ventas-navidad-2026-comercio-jugueterias.html` |
+| `trafico-aereo-noviembre-2026-anac-pasajeros.jpg` | negocios, aviación, tráfico aéreo, anac, aeropuerto, córdoba, pasajeros | Horacio Cambeiro / Wikimedia Commons (CC BY-SA 3.0), 29/10/2026 | CC BY-SA 3.0 | `portada (index.html)`, `notas/trafico-aereo-noviembre-2026-anac-pasajeros.html` |
+| `coto-supermercado-flores.jpg` | tecnología, ciberseguridad, coto, la anónima, supermercados, compras online, flores, buenos aires | Just a Man / Wikimedia Commons (CC BY 4.0), 05/12/2026 | CC BY 4.0 | `portada (index.html)`, `notas/coto-la-anonima-incidentes-informaticos-compras-online-navidad.html` |
+| `whatsapp-chat-celular-manos.jpg` | tecnología, whatsapp, zaps, celular, chat, mensajería | Santeri Viinamäki / Wikimedia Commons (CC BY-SA 4.0), 08/08/2018 | CC BY-SA 4.0 | `portada (index.html)`, `notas/whatsapp-zaps-fotos-videos-desaparecen-24-horas.html` |
+| `racing-campeon-trofeo-de-campeonas-penales-boca-quilmes.jpg` | deportes, fútbol femenino, racing, boca, trofeo de campeonas, estadio centenario, quilmes | Ulises Icardi / Wikimedia Commons (CC BY-SA 4.0), 01/04/2021 | CC BY-SA 4.0 | `portada (index.html)`, `notas/racing-campeon-trofeo-de-campeonas-penales-boca-libertadores-2027.html` |
+| `solana-sierra-campeona-road-to-australia-baltc.jpg` | deportes, tenis, buenos aires lawn tennis club, palermo, road to australia, solana sierra | OMAR.ERRE / Wikimedia Commons (CC BY 4.0), 15/02/2025 | CC BY 4.0 | `portada (index.html)`, `notas/solana-sierra-campeona-road-to-australia-vallejo-ugo-carabelli.html` |
+| `cordoba-lee-2026-bibliotecas-populares.jpg` | artes, literatura, bibliotecas populares, córdoba lee, biblioteca nacional, sala del tesoro | Hijadelalagrima / Wikimedia Commons (CC BY-SA 4.0), 11/01/2019 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cordoba-lee-2026-bibliotecas-populares.html` |
+| `filarmonica-buenos-aires-80-anos-teatro-colon.jpg` | artes, música, orquesta filarmónica de buenos aires, teatro colón, buenos aires | EEJCC / Wikimedia Commons (CC0), 01/01/2024 | CC0 | `portada (index.html)`, `notas/filarmonica-buenos-aires-80-anos-teatro-colon.html` |
+| `sarampion-vacunacion-triple-viral-cordoba-diciembre-2026.jpg` | salud, sarampión, vacunación, triple viral, vacuna, córdoba | Dctrzl / Wikimedia Commons (CC BY-SA 4.0), 17/01/2019 | CC BY-SA 4.0 | `portada (index.html)`, `notas/sarampion-vacunacion-triple-viral-cordoba-diciembre-2026.html` |
+| `anmat-decreto-1497-nueva-denominacion-evaluacion-tecnologias.jpg` | salud, anmat, medicamentos, tecnologías sanitarias, decreto, buenos aires, avenida de mayo | Just a Man / Wikimedia Commons (CC BY 4.0), 05/09/2026 | CC BY 4.0 | `portada (index.html)`, `notas/anmat-decreto-1497-nueva-denominacion-evaluacion-tecnologias.html` |
+| `actividad-fisica-convenio-salud-comite-olimpico-diciembre-2026.jpg` | vida sana, actividad física, ciclismo urbano, bicisenda, buenos aires, comité olímpico | Gobierno de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY 2.5 AR), 12/09/2012 | CC BY 2.5 AR | `portada (index.html)`, `notas/actividad-fisica-convenio-salud-comite-olimpico-diciembre-2026.html` |
+| `inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.jpg` | vida sana, alimentación, inocuidad de los alimentos, oms, manzanas, cocina, fiestas | Personal Creations / Wikimedia Commons (CC BY 2.0), 19/10/2014 | CC BY 2.0 | `portada (index.html)`, `notas/inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.html` |## Detalle por archivo
 
 ### `milei-bullrich.jpg`
 
@@ -1089,6 +1109,7 @@ Total: **108** imágenes catalogadas. Actualizado el 18 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/ley-fede-autismo-legislatura-cordoba.html` — Córdoba aprobó por unanimidad la “Ley Fede”, de capacitación obligatoria en autismo (10/12/2026)
   - `notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html` — Karina Milei lanzó a Bornoroni como candidato a gobernador de Córdoba (12/12/2026)
+  - `notas/cordoba-reforma-electoral-llaryora-oposicion-unicameral.html` — La reforma electoral de Llaryora llega a comisión con la oposición unificada en contra y los votos justos en la Unicameral (21/12/2026)
 
 
 ### `vicuna-josemaria-cobre-san-juan.jpg`
@@ -1226,6 +1247,8 @@ Total: **108** imágenes catalogadas. Actualizado el 18 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/tesoro-renovo-91-vencimientos-licitacion-11-diciembre.html` — El Tesoro renovó el 91% de los vencimientos en la última licitación del año y estiró plazos hacia 2028 y 2029 (12/12/2026)
+  - `notas/resultado-fiscal-noviembre-2026-superavit-financiero.html` — El Sector Público Nacional tuvo superávit financiero de $33.148 millones en noviembre: los intereses de la deuda absorbieron casi todo el saldo primario (21/12/2026)
+
 
 ### `serbia-explosiones-fabrica-baric-12-diciembre.jpg`
 
@@ -1395,3 +1418,223 @@ Total: **108** imágenes catalogadas. Actualizado el 18 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/indec-pib-tercer-trimestre-2026-cae-1-6-recesion-tecnica.html` — El PIB cayó 1,6% en el tercer trimestre y la economía encadenó dos trimestres de baja, según el INDEC (17/12/2026)
 | `bce-sede-francfort.jpg` | mundo, europa, bce, banco central europeo, tasas, inflación, fráncfort | Kiefer / Wikimedia Commons (CC BY-SA 2.0), recortada | CC BY-SA 2.0 | `notas/bce-subio-tasas-interes-2-75-tercera-vez-2026-inflacion-eurozona.html` |
+
+### `ara-san-juan-casacion-revisa-condenas-2027.jpg`
+
+- **Etiquetas:** política, justicia, ara san juan, submarino, casación, armada, apostadero naval
+- **Autor:** JeanValjean1988 / Wikimedia Commons (CC BY-SA 4.0), 17/05/2017
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Submarino clase TR-1700 ARA "San Juan".jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Submarino_clase_TR-1700_ARA_%22San_Juan%22.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/ara-san-juan-casacion-revisa-condenas-2027.html` — ARA San Juan: Casación vuelve a escuchar a los cuatro exmarinos imputados y la decisión final quedará para 2027 (21/12/2026)
+
+### `indice-salarios-octubre-2026-indec.jpg`
+
+- **Etiquetas:** economía, salarios, índice de salarios, inflación, ipc, indec, gráfico
+- **Autor:** Gráfico: Equipo GGM Data, con datos del INDEC (índice de salarios de octubre de 2026 e IPC nacional)
+- **Licencia:** Gráfico propio (InfoDataGGM / GGM Data)
+- **Origen:** Gráfico propio
+- **Fuente:** Gráfico propio
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/indice-salarios-octubre-2026-indec.html` — Los salarios subieron 1,6% en octubre y quedaron por debajo de la inflación por segundo mes seguido, según el INDEC (21/12/2026)
+
+### `bolsa-comercio-buenos-aires-otrebski.jpg`
+
+- **Etiquetas:** mercados, bolsa de comercio de buenos aires, merval, acciones, adr, buenos aires
+- **Autor:** Andrzej Otrębski / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Buenos Aires gielda.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Buenos_Aires_gielda.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/merval-acciones-adr-cierre-viernes-18-diciembre.html` — El Merval cerró el viernes en máximos desde fines de octubre y todos los ADR argentinos subieron en Wall Street (21/12/2026)
+
+### `nyse-broad-street-fachada.jpg`
+
+- **Etiquetas:** mercados, wall street, bolsa de nueva york, nyse, nasdaq, s&p 500, estados unidos
+- **Autor:** Beyond My Ken / Wikimedia Commons (CC BY-SA 4.0), recortada a formato horizontal
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:New York Stock Exchange Broad Street facade.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/wall-street-cierre-semanal-nasdaq-18-diciembre.html` — Wall Street cerró la semana con el Nasdaq en alza de 5,5% y el S&P 500 de vuelta sobre los 7.300 puntos (21/12/2026)
+
+### `cordoba-seguridad-privada-nuevas-normas-empleo-femenino.jpg`
+
+- **Etiquetas:** provincias, córdoba, centro cívico, seguridad privada, ministerio de seguridad
+- **Autor:** Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Centro Cívico del Bicentenario 01.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Centro_C%C3%ADvico_del_Bicentenario_01.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-seguridad-privada-nuevas-normas-empleo-femenino.html` — Córdoba actualizó las reglas de la seguridad privada: trámites digitales, incentivos al empleo femenino y un banco de horas para sanciones (21/12/2026)
+
+### `villaguay-mancomunidad-parque-ambiental-centro-norte-entre-rios.jpg`
+
+- **Etiquetas:** provincias, entre ríos, villaguay, plaza 25 de mayo, mancomunidad, parque ambiental, residuos
+- **Autor:** Consejo General de Educación de Entre Ríos / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Aprender (Entre Ríos) - Villaguay - Plaza 25 de Mayo (1).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Aprender_(Entre_R%C3%ADos)_-_Villaguay_-_Plaza_25_de_Mayo_(1).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/villaguay-mancomunidad-parque-ambiental-centro-norte-entre-rios.html` — Villaguay se sumó a la Mancomunidad Parque Ambiental del Centro-Norte Entrerriano junto a otros siete municipios y una comuna (21/12/2026)
+
+### `ecuador-el-nino-85-muertos-lluvias-21-diciembre.jpg`
+
+- **Etiquetas:** mundo, ecuador, el niño, lluvias, inundaciones, mapa, ercc, comisión europea
+- **Autor:** ERCC - Emergency Response Coordination Centre (Comisión Europea) / Wikimedia Commons (dominio público), 30/11/2026
+- **Licencia:** Dominio público
+- **Origen:** File:20261130 Mid-term seasonal flood forecast Ecuador.png
+- **Fuente:** https://commons.wikimedia.org/wiki/File:20261130_Mid-term_seasonal_flood_forecast_Ecuador.png
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/ecuador-el-nino-85-muertos-lluvias-21-diciembre.html` — Ecuador: las lluvias de El Niño dejan 85 muertos y más de 307.000 personas afectadas, y se esperan nuevas precipitaciones hasta Navidad (21/12/2026)
+
+### `senado-eeuu-control-exportacion-chips-ia-china-21-diciembre.jpg`
+
+- **Etiquetas:** mundo, estados unidos, capitolio, congreso, senado, chips, inteligencia artificial, china
+- **Autor:** Raul654 / Wikimedia Commons (CC BY-SA 3.0), 07/05/2005
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:US capitol building.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:US_capitol_building.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/senado-eeuu-control-exportacion-chips-ia-china-21-diciembre.html` — El Senado de EE.UU. aprobó por unanimidad endurecer el control de exportación de chips de IA y China advirtió que tomará "medidas decididas" (21/12/2026)
+
+### `ventas-navidad-2026-comercio-jugueterias.jpg`
+
+- **Etiquetas:** negocios, comercio, navidad, ventas, jugueterías, florida, corrientes, buenos aires
+- **Autor:** Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0), 21/12/2025
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Dexter en intersección de Calle Florida y Avenida Corrientes (Ciudad de Buenos Aires, Argentina).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Dexter_en_intersecci%C3%B3n_de_Calle_Florida_y_Avenida_Corrientes_(Ciudad_de_Buenos_Aires,_Argentina).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/ventas-navidad-2026-comercio-jugueterias.html` — Ventas de Navidad: el comercio llega a la semana clave con promociones, cuotas y señales cruzadas (21/12/2026)
+
+### `trafico-aereo-noviembre-2026-anac-pasajeros.jpg`
+
+- **Etiquetas:** negocios, aviación, tráfico aéreo, anac, aeropuerto, córdoba, pasajeros
+- **Autor:** Horacio Cambeiro / Wikimedia Commons (CC BY-SA 3.0), 29/10/2026
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Plataforma de estacionamiento de aeronaves del Aeropuerto Internacional de Córdoba, Argentina.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Plataforma_de_estacionamiento_de_aeronaves_del_Aeropuerto_Internacional_de_C%C3%B3rdoba,_Argentina.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/trafico-aereo-noviembre-2026-anac-pasajeros.html` — El tráfico aéreo cayó 5% en noviembre y el segmento internacional tuvo su mayor baja del año (21/12/2026)
+
+### `coto-supermercado-flores.jpg`
+
+- **Etiquetas:** tecnología, ciberseguridad, coto, la anónima, supermercados, compras online, flores, buenos aires
+- **Autor:** Just a Man / Wikimedia Commons (CC BY 4.0), 05/12/2026
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Supermercado Coto en Flores, Ciudad de Buenos Aires.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Supermercado_Coto_en_Flores,_Ciudad_de_Buenos_Aires.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/coto-la-anonima-incidentes-informaticos-compras-online-navidad.html` — Coto suspendió sus compras online por un incidente informático y La Anónima detectó un acceso no autorizado a días de Navidad (21/12/2026)
+
+### `whatsapp-chat-celular-manos.jpg`
+
+- **Etiquetas:** tecnología, whatsapp, zaps, celular, chat, mensajería
+- **Autor:** Santeri Viinamäki / Wikimedia Commons (CC BY-SA 4.0), 08/08/2018
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Whatsapp chatting 20180808.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Whatsapp_chatting_20180808.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/whatsapp-zaps-fotos-videos-desaparecen-24-horas.html` — WhatsApp suma los Zaps, fotos y videos instantáneos que desaparecen a las 24 horas y no permiten capturas de pantalla (21/12/2026)
+
+### `racing-campeon-trofeo-de-campeonas-penales-boca-quilmes.jpg`
+
+- **Etiquetas:** deportes, fútbol femenino, racing, boca, trofeo de campeonas, estadio centenario, quilmes
+- **Autor:** Ulises Icardi / Wikimedia Commons (CC BY-SA 4.0), 01/04/2021
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Vista exterior del estadio Centenario (Quilmes Atlético Club).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Vista_exterior_del_estadio_Centenario_(Quilmes_Atl%C3%A9tico_Club).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/racing-campeon-trofeo-de-campeonas-penales-boca-libertadores-2027.html` — Racing le ganó 7-6 por penales a Boca, se quedó con el Trofeo de Campeonas y jugará por primera vez la Libertadores femenina (21/12/2026)
+
+### `solana-sierra-campeona-road-to-australia-baltc.jpg`
+
+- **Etiquetas:** deportes, tenis, buenos aires lawn tennis club, palermo, road to australia, solana sierra
+- **Autor:** OMAR.ERRE / Wikimedia Commons (CC BY 4.0), 15/02/2025
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Argentina Open 2025.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Argentina_Open_2025.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/solana-sierra-campeona-road-to-australia-vallejo-ugo-carabelli.html` — Solana Sierra le ganó la final a Julia Riera y se consagró campeona del Road to Australia en el Buenos Aires Lawn Tennis (21/12/2026)
+
+### `cordoba-lee-2026-bibliotecas-populares.jpg`
+
+- **Etiquetas:** artes, literatura, bibliotecas populares, córdoba lee, biblioteca nacional, sala del tesoro
+- **Autor:** Hijadelalagrima / Wikimedia Commons (CC BY-SA 4.0), 11/01/2019
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Sala del Tesoro de la Biblioteca Nacional Mariano Moreno.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Sala_del_Tesoro_de_la_Biblioteca_Nacional_Mariano_Moreno.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-lee-2026-bibliotecas-populares.html` — Córdoba Lee 2026: 76 bibliotecas populares de la provincia recibirán $1.500.000 cada una (21/12/2026)
+
+### `filarmonica-buenos-aires-80-anos-teatro-colon.jpg`
+
+- **Etiquetas:** artes, música, orquesta filarmónica de buenos aires, teatro colón, buenos aires
+- **Autor:** EEJCC / Wikimedia Commons (CC0), 01/01/2024
+- **Licencia:** CC0
+- **Origen:** File:Fachada del Teatro Colón en Buenos Aires, Argentina.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires,_Argentina.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/filarmonica-buenos-aires-80-anos-teatro-colon.html` — La Filarmónica de Buenos Aires celebra hoy sus 80 años con una gala en el Teatro Colón (21/12/2026)
+
+### `sarampion-vacunacion-triple-viral-cordoba-diciembre-2026.jpg`
+
+- **Etiquetas:** salud, sarampión, vacunación, triple viral, vacuna, córdoba
+- **Autor:** Dctrzl / Wikimedia Commons (CC BY-SA 4.0), 17/01/2019
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Priorix.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Priorix.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/sarampion-vacunacion-triple-viral-cordoba-diciembre-2026.html` — Sarampión: Córdoba pide revisar el carnet de vacunación y completar la triple viral ante el riesgo de reintroducción del virus (21/12/2026)
+
+### `anmat-decreto-1497-nueva-denominacion-evaluacion-tecnologias.jpg`
+
+- **Etiquetas:** salud, anmat, medicamentos, tecnologías sanitarias, decreto, buenos aires, avenida de mayo
+- **Autor:** Just a Man / Wikimedia Commons (CC BY 4.0), 05/09/2026
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Entrada del edificio de ANMAT en Avenida de Mayo.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Entrada_del_edificio_de_ANMAT_en_Avenida_de_Mayo.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/anmat-decreto-1497-nueva-denominacion-evaluacion-tecnologias.html` — La ANMAT cambia de nombre y suma la evaluación de tecnologías sanitarias: qué establece el decreto 1497/2026 (21/12/2026)
+
+### `actividad-fisica-convenio-salud-comite-olimpico-diciembre-2026.jpg`
+
+- **Etiquetas:** vida sana, actividad física, ciclismo urbano, bicisenda, buenos aires, comité olímpico
+- **Autor:** Gobierno de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY 2.5 AR), 12/09/2012
+- **Licencia:** CC BY 2.5 AR
+- **Origen:** File:Ciclismo urbano en Buenos Aires.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Ciclismo_urbano_en_Buenos_Aires.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/actividad-fisica-convenio-salud-comite-olimpico-diciembre-2026.html` — Actividad física: Salud y el Comité Olímpico Argentino firmaron un convenio para promover una vida más activa (21/12/2026)
+
+### `inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.jpg`
+
+- **Etiquetas:** vida sana, alimentación, inocuidad de los alimentos, oms, manzanas, cocina, fiestas
+- **Autor:** Personal Creations / Wikimedia Commons (CC BY 2.0), 19/10/2014
+- **Licencia:** CC BY 2.0
+- **Origen:** File:Washing apples with water in a sink (15042552883).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Washing_apples_with_water_in_a_sink_(15042552883).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.html` — Inocuidad de los alimentos: la OMS presentó su primer informe mundial y recordó cómo evitar enfermedades en la cocina (21/12/2026)
