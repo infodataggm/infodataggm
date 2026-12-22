@@ -430,7 +430,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
   - `notas/inflacion-noviembre-consultoras-1-8-dolar.html` — Inflación de noviembre: las consultoras proyectan entre 1,8% y 2%
   - `notas/ventas-minoristas-pyme-noviembre-2026-came.html` — CAME: ventas minoristas pyme de noviembre (08/12/2026)
   - `notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html` — Semana clave: IPC de noviembre, PBI del tercer trimestre y FMI (13/12/2026)
-
+  - `notas/emae-octubre-2026-indec-actividad-economica-cayo-1-8.html` — La actividad económica cayó 1,8% interanual en octubre y sumó su cuarta baja consecutiva (22/12/2026)
 
 ### `tenis-bjk.jpg`
 
@@ -529,6 +529,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Palacio_Municipal_de_Cordoba.JPG
 - **Uso:**
   - `notas/coys-surrbac.html` — COyS: un ente que nació con votos de dos partidos, creció sin balances a la vista y hoy está en manos de la Justicia
+  - `notas/cordoba-passerini-intendentes-corte-suprema-subsidios-transporte.html` — Passerini y otros intendentes llevarán a la Corte Suprema el reclamo por los subsidios al transporte (22/12/2026)
 
 ### `tormenta-cordoba.jpg`
 
@@ -651,7 +652,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
   - `notas/extraordinarias-decreto-1433-temario-once-asuntos.html` — Arrancan las sesiones extraordinarias: el Decreto 1433/2026 habilita 11 asuntos
   - `notas/congreso-semana-clave-paso-ley-malvinas-biocombustibles-presupuesto-2027-senado-jueves-17.html` — Semana clave en el Congreso: PASO, ley Malvinas, biocombustibles y Presupuesto 2027 (14/12/2026)
   - `notas/diputados-sesion-hoy-suspension-paso-2027-ley-malvinas-biocombustibles.html` — Diputados sesiona por la suspensión de las PASO, la ley Malvinas y biocombustibles (16/12/2026)
-
+  - `notas/balance-paro-cgt-gobierno-minimizo-convocatoria-dialogo-29-diciembre.html` — Tras el paro de cuatro horas, la CGT advirtió por el empleo y el Gobierno minimizó la medida (22/12/2026)
 
 ### `obesidad-oms-aplanar-curva-2030.jpg`
 
@@ -822,7 +823,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
   - `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html` — Dólar oficial en máximo de $1.655 y reservas (11/12/2026)
   - `notas/riesgo-pais-971-bcra-tres-ruedas-sin-compras-reservas-49732-caputo-bessent.html` — Riesgo país en 971 puntos, BCRA tres ruedas sin compras y reservas en US$ 49.732 millones (15/12/2026)
   - `notas/bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618.html` — BCRA compra US$ 175 millones; reservas en US$ 50.248 millones (17/12/2026)
-
+  - `notas/riesgo-pais-perforo-800-reservas-bcra-superaron-52000-millones.html` — El riesgo país perforó los 800 puntos y las reservas del BCRA superaron los USD 52.000 millones (22/12/2026)
 
 ### `estadio-centenario-montevideo.jpg`
 
@@ -1145,7 +1146,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html` — La final del Clausura ya tiene árbitro: Falcón Pérez dirigirá River-Central, y hoy se abre la venta para socios (10/12/2026)
   - `notas/river-campeon-clausura-2026-penales-rosario-central-beltran-almada.html` — River campeón del Clausura 2026 por penales ante Rosario Central (13/12/2026)
-
+  - `notas/afa-sortea-martes-22-fixtures-liga-profesional-copa-argentina-2027.html` — La AFA sortea este martes en Ezeiza los fixtures de la Liga Profesional y la Copa Argentina 2027 (22/12/2026)
 
 ### `antena-telecomunicaciones-villa-dominico.jpg`
 
