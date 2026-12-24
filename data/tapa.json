@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-12-23",
+  "edicion": "2026-12-24",
   "lead": {
-    "slug": "diputados-sanciono-presupuesto-2027-super-rigi-cabotaje",
-    "href": "notas/diputados-sanciono-presupuesto-2027-super-rigi-cabotaje.html",
-    "kicker": "CONGRESO · PRESUPUESTO 2027",
-    "titulo": "Diputados sancionó el Presupuesto 2027, el Súper RIGI y la reforma del cabotaje en el cierre del año legislativo",
-    "bajada": "La Cámara baja convalidó los cambios del Senado en el Presupuesto con 144 votos a favor y convirtió en ley el régimen para inversiones superiores a USD 1.000 millones. Javier Milei siguió parte del debate desde un palco tras grabar la cadena nacional.",
-    "imagen": "img/congreso-ultima-semana.jpg",
-    "alt": "Fachada del Palacio del Congreso de la Nación Argentina en Buenos Aires",
-    "credito": "El Palacio del Congreso en Buenos Aires, donde Diputados sancionó el paquete económico de fin de año. Foto: Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0)."
+    "slug": "senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada",
+    "href": "notas/senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada.html",
+    "kicker": "CONGRESO · RELACIONES EXTERIORES",
+    "titulo": "El Senado postergó el acuerdo comercial con EE. UU. hasta febrero y reavivó las tensiones con la Casa Rosada",
+    "bajada": "El oficialismo no reunió el quórum para tratar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI), de 68 artículos, y trasladó el debate a las extraordinarias de febrero.",
+    "imagen": "img/senado.jpg",
+    "alt": "Fachada del Palacio del Congreso de la Nación Argentina en la Ciudad de Buenos Aires",
+    "credito": "El Senado cerró el año sin quórum para tratar el acuerdo comercial con Estados Unidos, que quedó postergado para las sesiones extraordinarias de febrero."
   },
   "secundarias": [
     {
-      "slug": "balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones",
-      "href": "notas/balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones.html",
-      "kicker": "CUENTAS EXTERNAS · INDEC",
-      "titulo": "La balanza de pagos cerró el tercer trimestre con un superávit de USD 790 millones y la deuda externa llegó a USD 330.147 millones",
-      "bajada": "El informe oficial del INDEC mostró el segundo trimestre consecutivo con saldo positivo en cuenta corriente, impulsado por el superávit comercial de bienes de USD 8.455 millones. En el frente cambiario, el BCRA compró USD 17 millones el martes.",
-      "imagen": "img/bcra-edificio-reconquista.jpg",
-      "alt": "Fachada histórica del Banco Central de la República Argentina en la calle Reconquista, Buenos Aires",
-      "credito": "Edificio del Banco Central en la ciudad de Buenos Aires. Las reservas brutas cerraron el martes en USD 52.105 millones. Foto: Casa Rosada / Wikimedia Commons (CC BY 2.5 AR)."
+      "slug": "reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid",
+      "href": "notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html",
+      "kicker": "BCRA · MERCADO CAMBIARIO",
+      "titulo": "Las reservas del BCRA saltaron USD 567 millones y tocaron USD 52.672 millones, su mayor nivel desde 2019",
+      "bajada": "El salto respondió al ingreso de fondos del BID por USD 250 millones, la valorización de activos y compras oficiales por USD 21 millones. El dólar mayorista cerró en $1.629.",
+      "imagen": "img/bolsa-comercio-buenos-aires-otrebski.jpg",
+      "alt": "Edificio de la Bolsa de Comercio de Buenos Aires, en el microcentro porteño",
+      "credito": "Las reservas internacionales del Banco Central marcaron su mayor registro en más de siete años en la última rueda completa previa a Navidad."
     },
     {
-      "slug": "cordoba-llaryora-entrego-7958-millones-municipios-comunas-diciembre-2026",
-      "href": "notas/cordoba-llaryora-entrego-7958-millones-municipios-comunas-diciembre-2026.html",
-      "kicker": "CÓRDOBA · MUNICIPIOS Y COMUNAS",
-      "titulo": "Llaryora distribuyó $7.958 millones a municipios y comunas de Córdoba para obras y cierre de año",
-      "bajada": "El desembolso provincial incluye 42 aportes del Fondo Permanente para proyectos locales y anticipos de coparticipación destinados a sostener servicios y compromisos financieros de fin de año en localidades de todo el interior.",
-      "imagen": "img/llaryora.jpg",
-      "alt": "El gobernador de la provincia de Córdoba, Martín Llaryora",
-      "credito": "El gobernador de Córdoba, Martín Llaryora, encabezó la entrega de fondos a intendentes y jefes comunales. Foto: Gobierno argentino (CC BY 4.0)."
+      "slug": "legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral",
+      "href": "notas/legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral.html",
+      "kicker": "CÓRDOBA · UNICAMERAL",
+      "titulo": "La Legislatura de Córdoba aprobó el Presupuesto 2027 y la reforma electoral en una sesión marcada por la tensión",
+      "bajada": "Tras conseguir el quórum de 36 bancas luego del traspié del martes, el oficialismo sancionó el paquete fiscal y redujo de 90 a 60 días el plazo mínimo para convocar a elecciones.",
+      "imagen": "img/ley-fede-autismo-legislatura-cordoba.jpg",
+      "alt": "Edificio de la Legislatura de la Provincia de Córdoba en la ciudad de Córdoba",
+      "credito": "La Unicameral cordobesa sancionó el paquete económico 2027 y la reforma electoral en la última sesión ordinaria del año."
     }
   ],
   "abajo": [
     {
-      "slug": "ue-rechazo-restricciones-eeuu-exportacion-chips-ia-ley-match",
-      "href": "notas/ue-rechazo-restricciones-eeuu-exportacion-chips-ia-ley-match.html",
-      "kicker": "COMERCIO GLOBAL · UNIÓN EUROPEA",
-      "titulo": "La Unión Europea rechazó las restricciones de EE. UU. a la exportación de chips de IA y pidió replantear la ley Match",
-      "bajada": "Ursula von der Leyen cuestionó los controles extraterritoriales aprobados por el Congreso estadounidense, que alcanzan también a países aliados de Washington, y pidió abrir una negociación antes de su entrada en vigor.",
-      "imagen": "img/senado-eeuu-control-exportacion-chips-ia-china-21-diciembre.jpg",
-      "alt": "Fachada del Capitolio de los Estados Unidos en Washington D. C.",
-      "credito": "El Capitolio de los Estados Unidos en Washington, donde ambas cámaras aprobaron las nuevas restricciones sobre semiconductores de IA. Foto: Raul654 / Wikimedia Commons (CC BY-SA 3.0)."
+      "slug": "eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street",
+      "href": "notas/eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street.html",
+      "kicker": "COMERCIO GLOBAL · WALL STREET",
+      "titulo": "Estados Unidos y China prorrogaron hasta el 10 de julio su tregua arancelaria e impulsaron a Wall Street",
+      "bajada": "Donald Trump y el secretario del Tesoro, Scott Bessent, anunciaron una extensión de seis meses. El Nasdaq subió 1,1%, el S&amp;P 500 avanzó 0,8% y el Dow Jones ganó 0,7%.",
+      "imagen": "img/nyse-broad-street-fachada.jpg",
+      "alt": "Fachada de la Bolsa de Nueva York (NYSE) sobre Broad Street, en Manhattan",
+      "credito": "Los principales índices bursátiles de Nueva York aceleraron sus ganancias sobre el cierre tras confirmarse la extensión de la tregua comercial entre Washington y Pekín."
     },
     {
-      "slug": "sorteo-liga-profesional-2027-fixture-clasicos-equipos-cordobeses",
-      "href": "notas/sorteo-liga-profesional-2027-fixture-clasicos-equipos-cordobeses.html",
-      "kicker": "FÚTBOL ARGENTINO · LIGA PROFESIONAL 2027",
-      "titulo": "Se sorteó la Liga Profesional 2027: todos contra todos, Superclásico en la fecha 10 y Talleres-Instituto en el debut",
-      "bajada": "La AFA definió en Ezeiza el calendario de 30 fechas sin división por zonas. El Apertura comenzará el 24 de enero, Boca recibirá a River en la décima jornada y el clásico entre Belgrano y Talleres se jugará en la fecha 9.",
-      "imagen": "img/bombonera.jpg",
-      "alt": "Estadio Alberto J. Armando, La Bombonera, en la ciudad de Buenos Aires",
-      "credito": "La Bombonera será escenario del Superclásico entre Boca y River en la décima fecha del campeonato 2027. Foto: Matibro / Wikimedia Commons (CC BY-SA 4.0)."
+      "slug": "mercado-pases-boca-river-negociaciones-libertadores-2027",
+      "href": "notas/mercado-pases-boca-river-negociaciones-libertadores-2027.html",
+      "kicker": "FÚTBOL ARGENTINO · MERCADO DE PASES",
+      "titulo": "Mercado de pases: Boca y River activan negociaciones en diciembre con la mirada puesta en la Libertadores 2027",
+      "bajada": "El Xeneize abrió gestiones por Francisco Álvarez, Tiago Palacios y Matías Galarza, mientras que el Millonario negocia por Nicolás Tagliafico y Alex Arce de cara a la pretemporada.",
+      "imagen": "img/monumental.jpg",
+      "alt": "Estadio Monumental en el barrio de Núñez, Ciudad de Buenos Aires",
+      "credito": "Con los fixtures de 2027 ya definidos, River y Boca aceleran gestiones para sumar refuerzos antes del arranque de las pretemporadas."
     }
   ],
   "notas_hoy": [
     {
-      "slug": "diputados-sanciono-presupuesto-2027-super-rigi-cabotaje",
-      "href": "notas/diputados-sanciono-presupuesto-2027-super-rigi-cabotaje.html",
-      "kicker": "CONGRESO · PRESUPUESTO 2027",
-      "titulo": "Diputados sancionó el Presupuesto 2027, el Súper RIGI y la reforma del cabotaje en el cierre del año legislativo",
-      "bajada": "La Cámara baja convalidó los cambios del Senado en el Presupuesto con 144 votos a favor y convirtió en ley el régimen para inversiones superiores a USD 1.000 millones. Javier Milei siguió parte del debate desde un palco tras grabar la cadena nacional.",
-      "imagen": "img/congreso-ultima-semana.jpg",
-      "alt": "Fachada del Palacio del Congreso de la Nación Argentina en Buenos Aires",
-      "credito": "El Palacio del Congreso en Buenos Aires, donde Diputados sancionó el paquete económico de fin de año. Foto: Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0)."
+      "slug": "senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada",
+      "href": "notas/senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada.html",
+      "kicker": "CONGRESO · RELACIONES EXTERIORES",
+      "titulo": "El Senado postergó el acuerdo comercial con EE. UU. hasta febrero y reavivó las tensiones con la Casa Rosada",
+      "bajada": "El oficialismo no reunió el quórum para tratar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI), de 68 artículos, y trasladó el debate a las extraordinarias de febrero.",
+      "imagen": "img/senado.jpg",
+      "alt": "Fachada del Palacio del Congreso de la Nación Argentina en la Ciudad de Buenos Aires",
+      "credito": "El Senado cerró el año sin quórum para tratar el acuerdo comercial con Estados Unidos, que quedó postergado para las sesiones extraordinarias de febrero."
     },
     {
-      "slug": "balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones",
-      "href": "notas/balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones.html",
-      "kicker": "CUENTAS EXTERNAS · INDEC",
-      "titulo": "La balanza de pagos cerró el tercer trimestre con un superávit de USD 790 millones y la deuda externa llegó a USD 330.147 millones",
-      "bajada": "El informe oficial del INDEC mostró el segundo trimestre consecutivo con saldo positivo en cuenta corriente, impulsado por el superávit comercial de bienes de USD 8.455 millones. En el frente cambiario, el BCRA compró USD 17 millones el martes.",
-      "imagen": "img/bcra-edificio-reconquista.jpg",
-      "alt": "Fachada histórica del Banco Central de la República Argentina en la calle Reconquista, Buenos Aires",
-      "credito": "Edificio del Banco Central en la ciudad de Buenos Aires. Las reservas brutas cerraron el martes en USD 52.105 millones. Foto: Casa Rosada / Wikimedia Commons (CC BY 2.5 AR)."
+      "slug": "reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid",
+      "href": "notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html",
+      "kicker": "BCRA · MERCADO CAMBIARIO",
+      "titulo": "Las reservas del BCRA saltaron USD 567 millones y tocaron USD 52.672 millones, su mayor nivel desde 2019",
+      "bajada": "El salto respondió al ingreso de fondos del BID por USD 250 millones, la valorización de activos y compras oficiales por USD 21 millones. El dólar mayorista cerró en $1.629.",
+      "imagen": "img/bolsa-comercio-buenos-aires-otrebski.jpg",
+      "alt": "Edificio de la Bolsa de Comercio de Buenos Aires, en el microcentro porteño",
+      "credito": "Las reservas internacionales del Banco Central marcaron su mayor registro en más de siete años en la última rueda completa previa a Navidad."
     },
     {
-      "slug": "cordoba-llaryora-entrego-7958-millones-municipios-comunas-diciembre-2026",
-      "href": "notas/cordoba-llaryora-entrego-7958-millones-municipios-comunas-diciembre-2026.html",
-      "kicker": "CÓRDOBA · MUNICIPIOS Y COMUNAS",
-      "titulo": "Llaryora distribuyó $7.958 millones a municipios y comunas de Córdoba para obras y cierre de año",
-      "bajada": "El desembolso provincial incluye 42 aportes del Fondo Permanente para proyectos locales y anticipos de coparticipación destinados a sostener servicios y compromisos financieros de fin de año en localidades de todo el interior.",
-      "imagen": "img/llaryora.jpg",
-      "alt": "El gobernador de la provincia de Córdoba, Martín Llaryora",
-      "credito": "El gobernador de Córdoba, Martín Llaryora, encabezó la entrega de fondos a intendentes y jefes comunales. Foto: Gobierno argentino (CC BY 4.0)."
+      "slug": "legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral",
+      "href": "notas/legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral.html",
+      "kicker": "CÓRDOBA · UNICAMERAL",
+      "titulo": "La Legislatura de Córdoba aprobó el Presupuesto 2027 y la reforma electoral en una sesión marcada por la tensión",
+      "bajada": "Tras conseguir el quórum de 36 bancas luego del traspié del martes, el oficialismo sancionó el paquete fiscal y redujo de 90 a 60 días el plazo mínimo para convocar a elecciones.",
+      "imagen": "img/ley-fede-autismo-legislatura-cordoba.jpg",
+      "alt": "Edificio de la Legislatura de la Provincia de Córdoba en la ciudad de Córdoba",
+      "credito": "La Unicameral cordobesa sancionó el paquete económico 2027 y la reforma electoral en la última sesión ordinaria del año."
     },
     {
-      "slug": "ue-rechazo-restricciones-eeuu-exportacion-chips-ia-ley-match",
-      "href": "notas/ue-rechazo-restricciones-eeuu-exportacion-chips-ia-ley-match.html",
-      "kicker": "COMERCIO GLOBAL · UNIÓN EUROPEA",
-      "titulo": "La Unión Europea rechazó las restricciones de EE. UU. a la exportación de chips de IA y pidió replantear la ley Match",
-      "bajada": "Ursula von der Leyen cuestionó los controles extraterritoriales aprobados por el Congreso estadounidense, que alcanzan también a países aliados de Washington, y pidió abrir una negociación antes de su entrada en vigor.",
-      "imagen": "img/senado-eeuu-control-exportacion-chips-ia-china-21-diciembre.jpg",
-      "alt": "Fachada del Capitolio de los Estados Unidos en Washington D. C.",
-      "credito": "El Capitolio de los Estados Unidos en Washington, donde ambas cámaras aprobaron las nuevas restricciones sobre semiconductores de IA. Foto: Raul654 / Wikimedia Commons (CC BY-SA 3.0)."
+      "slug": "eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street",
+      "href": "notas/eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street.html",
+      "kicker": "COMERCIO GLOBAL · WALL STREET",
+      "titulo": "Estados Unidos y China prorrogaron hasta el 10 de julio su tregua arancelaria e impulsaron a Wall Street",
+      "bajada": "Donald Trump y el secretario del Tesoro, Scott Bessent, anunciaron una extensión de seis meses. El Nasdaq subió 1,1%, el S&amp;P 500 avanzó 0,8% y el Dow Jones ganó 0,7%.",
+      "imagen": "img/nyse-broad-street-fachada.jpg",
+      "alt": "Fachada de la Bolsa de Nueva York (NYSE) sobre Broad Street, en Manhattan",
+      "credito": "Los principales índices bursátiles de Nueva York aceleraron sus ganancias sobre el cierre tras confirmarse la extensión de la tregua comercial entre Washington y Pekín."
     },
     {
-      "slug": "sorteo-liga-profesional-2027-fixture-clasicos-equipos-cordobeses",
-      "href": "notas/sorteo-liga-profesional-2027-fixture-clasicos-equipos-cordobeses.html",
-      "kicker": "FÚTBOL ARGENTINO · LIGA PROFESIONAL 2027",
-      "titulo": "Se sorteó la Liga Profesional 2027: todos contra todos, Superclásico en la fecha 10 y Talleres-Instituto en el debut",
-      "bajada": "La AFA definió en Ezeiza el calendario de 30 fechas sin división por zonas. El Apertura comenzará el 24 de enero, Boca recibirá a River en la décima jornada y el clásico entre Belgrano y Talleres se jugará en la fecha 9.",
-      "imagen": "img/bombonera.jpg",
-      "alt": "Estadio Alberto J. Armando, La Bombonera, en la ciudad de Buenos Aires",
-      "credito": "La Bombonera será escenario del Superclásico entre Boca y River en la décima fecha del campeonato 2027. Foto: Matibro / Wikimedia Commons (CC BY-SA 4.0)."
+      "slug": "mercado-pases-boca-river-negociaciones-libertadores-2027",
+      "href": "notas/mercado-pases-boca-river-negociaciones-libertadores-2027.html",
+      "kicker": "FÚTBOL ARGENTINO · MERCADO DE PASES",
+      "titulo": "Mercado de pases: Boca y River activan negociaciones en diciembre con la mirada puesta en la Libertadores 2027",
+      "bajada": "El Xeneize abrió gestiones por Francisco Álvarez, Tiago Palacios y Matías Galarza, mientras que el Millonario negocia por Nicolás Tagliafico y Alex Arce de cara a la pretemporada.",
+      "imagen": "img/monumental.jpg",
+      "alt": "Estadio Monumental en el barrio de Núñez, Ciudad de Buenos Aires",
+      "credito": "Con los fixtures de 2027 ya definidos, River y Boca aceleran gestiones para sumar refuerzos antes del arranque de las pretemporadas."
     }
   ],
   "anterior": {
-    "edicion": "2026-12-22",
+    "edicion": "2026-12-23",
     "notas": [
       {
-        "slug": "emae-octubre-2026-indec-actividad-economica-cayo-1-8",
-        "href": "notas/emae-octubre-2026-indec-actividad-economica-cayo-1-8.html",
-        "kicker": "ACTIVIDAD ECONÓMICA · INDEC",
-        "titulo": "La actividad económica cayó 1,8% interanual en octubre y sumó su cuarta baja consecutiva",
-        "bajada": "El EMAE del INDEC no mostró variación mensual respecto de septiembre. Once de los 15 sectores relevados retrocedieron, encabezados por el comercio y la industria manufacturera.",
-        "imagen": "img/supermercado.jpg",
-        "alt": "Góndolas de un supermercado, sector comercial relevado en la actividad económica",
-        "credito": "El comercio mayorista y minorista se contrajo 5,6% interanual en octubre y explicó buena parte de la baja del EMAE."
-      },
-      {
-        "slug": "riesgo-pais-perforo-800-reservas-bcra-superaron-52000-millones",
-        "href": "notas/riesgo-pais-perforo-800-reservas-bcra-superaron-52000-millones.html",
-        "kicker": "MERCADOS · BCRA",
-        "titulo": "El riesgo país perforó los 800 puntos y las reservas del BCRA superaron los USD 52.000 millones",
-        "bajada": "El indicador de JP Morgan retrocedió hasta 785 unidades tras confirmarse el uso de USD 1.788 millones del swap con China para el pago de enero. Las reservas brutas tocaron USD 52.128 millones.",
-        "imagen": "img/bcra-edificio-reconquista.jpg",
-        "alt": "Fachada del Banco Central de la República Argentina en la calle Reconquista, Buenos Aires",
-        "credito": "El Banco Central acumuló once ruedas consecutivas con subas en sus reservas brutas y cerró el lunes en USD 52.128 millones."
-      },
-      {
-        "slug": "balance-paro-cgt-gobierno-minimizo-convocatoria-dialogo-29-diciembre",
-        "href": "notas/balance-paro-cgt-gobierno-minimizo-convocatoria-dialogo-29-diciembre.html",
-        "kicker": "GREMIALES · POLÍTICA",
-        "titulo": "Tras el paro de cuatro horas, la CGT advirtió por el empleo y el Gobierno minimizó la medida",
-        "bajada": "La central sindical realizó asambleas bajo la consigna de salud, salario y trabajo, mientras la Casa Rosada cuestionó el acatamiento y Capital Humano citó a los dirigentes para el 29 de diciembre.",
+        "slug": "diputados-sanciono-presupuesto-2027-super-rigi-cabotaje",
+        "href": "notas/diputados-sanciono-presupuesto-2027-super-rigi-cabotaje.html",
+        "kicker": "CONGRESO · PRESUPUESTO 2027",
+        "titulo": "Diputados sancionó el Presupuesto 2027, el Súper RIGI y la reforma del cabotaje en el cierre del año legislativo",
+        "bajada": "La Cámara baja convalidó los cambios del Senado en el Presupuesto con 144 votos a favor y convirtió en ley el régimen para inversiones superiores a USD 1.000 millones. Javier Milei siguió parte del debate desde un palco tras grabar la cadena nacional.",
         "imagen": "img/congreso-ultima-semana.jpg",
-        "alt": "Palacio del Congreso de la Nación en Buenos Aires",
-        "credito": "La jornada gremial combinó un cese de tareas de cuatro horas y asambleas en los lugares de trabajo en todo el país."
+        "alt": "Fachada del Palacio del Congreso de la Nación Argentina en Buenos Aires",
+        "credito": "El Palacio del Congreso en Buenos Aires, donde Diputados sancionó el paquete económico de fin de año. Foto: Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0)."
       },
       {
-        "slug": "cordoba-passerini-intendentes-corte-suprema-subsidios-transporte",
-        "href": "notas/cordoba-passerini-intendentes-corte-suprema-subsidios-transporte.html",
-        "kicker": "CÓRDOBA · TRANSPORTE",
-        "titulo": "Passerini y otros intendentes llevarán a la Corte Suprema el reclamo por los subsidios al transporte",
-        "bajada": "El intendente de Córdoba, junto a Pablo Javkin (Rosario) y Rosario Romero (Paraná), prepara una presentación judicial contra la Nación tras la ausencia de cambios en el Presupuesto 2027.",
-        "imagen": "img/palacio-municipal-cordoba.jpg",
-        "alt": "Palacio 6 de Julio, sede de la Municipalidad de Córdoba",
-        "credito": "Desde la Municipalidad de Córdoba confirmaron que trabajan junto a Rosario y Paraná en el planteo judicial por el reparto de subsidios."
+        "slug": "balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones",
+        "href": "notas/balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones.html",
+        "kicker": "CUENTAS EXTERNAS · INDEC",
+        "titulo": "La balanza de pagos cerró el tercer trimestre con un superávit de USD 790 millones y la deuda externa llegó a USD 330.147 millones",
+        "bajada": "El informe oficial del INDEC mostró el segundo trimestre consecutivo con saldo positivo en cuenta corriente, impulsado por el superávit comercial de bienes de USD 8.455 millones. En el frente cambiario, el BCRA compró USD 17 millones el martes.",
+        "imagen": "img/bcra-edificio-reconquista.jpg",
+        "alt": "Fachada histórica del Banco Central de la República Argentina en la calle Reconquista, Buenos Aires",
+        "credito": "Edificio del Banco Central en la ciudad de Buenos Aires. Las reservas brutas cerraron el martes en USD 52.105 millones. Foto: Casa Rosada / Wikimedia Commons (CC BY 2.5 AR)."
       },
       {
-        "slug": "afa-sortea-martes-22-fixtures-liga-profesional-copa-argentina-2027",
-        "href": "notas/afa-sortea-martes-22-fixtures-liga-profesional-copa-argentina-2027.html",
-        "kicker": "FÚTBOL ARGENTINO · AFA",
-        "titulo": "La AFA sortea este martes en Ezeiza los fixtures de la Liga Profesional y la Copa Argentina 2027",
-        "bajada": "La jornada comenzará a las 11 en el predio Lionel Andrés Messi con la diagramación de todas las categorías y seguirá a las 14 con el cuadro de 32avos de final de los 64 clubes de la Copa Argentina.",
-        "imagen": "img/final-clausura-river-central-estadio-unico-la-plata.jpg",
-        "alt": "Vista panorámica de un estadio de fútbol argentino",
-        "credito": "El calendario 2027 del fútbol argentino definirá hoy sus cruces de Primera División, el ascenso y la 15ª edición de la Copa Argentina."
+        "slug": "cordoba-llaryora-entrego-7958-millones-municipios-comunas-diciembre-2026",
+        "href": "notas/cordoba-llaryora-entrego-7958-millones-municipios-comunas-diciembre-2026.html",
+        "kicker": "CÓRDOBA · MUNICIPIOS Y COMUNAS",
+        "titulo": "Llaryora distribuyó $7.958 millones a municipios y comunas de Córdoba para obras y cierre de año",
+        "bajada": "El desembolso provincial incluye 42 aportes del Fondo Permanente para proyectos locales y anticipos de coparticipación destinados a sostener servicios y compromisos financieros de fin de año en localidades de todo el interior.",
+        "imagen": "img/llaryora.jpg",
+        "alt": "El gobernador de la provincia de Córdoba, Martín Llaryora",
+        "credito": "El gobernador de Córdoba, Martín Llaryora, encabezó la entrega de fondos a intendentes y jefes comunales. Foto: Gobierno argentino (CC BY 4.0)."
+      },
+      {
+        "slug": "ue-rechazo-restricciones-eeuu-exportacion-chips-ia-ley-match",
+        "href": "notas/ue-rechazo-restricciones-eeuu-exportacion-chips-ia-ley-match.html",
+        "kicker": "COMERCIO GLOBAL · UNIÓN EUROPEA",
+        "titulo": "La Unión Europea rechazó las restricciones de EE. UU. a la exportación de chips de IA y pidió replantear la ley Match",
+        "bajada": "Ursula von der Leyen cuestionó los controles extraterritoriales aprobados por el Congreso estadounidense, que alcanzan también a países aliados de Washington, y pidió abrir una negociación antes de su entrada en vigor.",
+        "imagen": "img/senado-eeuu-control-exportacion-chips-ia-china-21-diciembre.jpg",
+        "alt": "Fachada del Capitolio de los Estados Unidos en Washington D. C.",
+        "credito": "El Capitolio de los Estados Unidos en Washington, donde ambas cámaras aprobaron las nuevas restricciones sobre semiconductores de IA. Foto: Raul654 / Wikimedia Commons (CC BY-SA 3.0)."
+      },
+      {
+        "slug": "sorteo-liga-profesional-2027-fixture-clasicos-equipos-cordobeses",
+        "href": "notas/sorteo-liga-profesional-2027-fixture-clasicos-equipos-cordobeses.html",
+        "kicker": "FÚTBOL ARGENTINO · LIGA PROFESIONAL 2027",
+        "titulo": "Se sorteó la Liga Profesional 2027: todos contra todos, Superclásico en la fecha 10 y Talleres-Instituto en el debut",
+        "bajada": "La AFA definió en Ezeiza el calendario de 30 fechas sin división por zonas. El Apertura comenzará el 24 de enero, Boca recibirá a River en la décima jornada y el clásico entre Belgrano y Talleres se jugará en la fecha 9.",
+        "imagen": "img/bombonera.jpg",
+        "alt": "Estadio Alberto J. Armando, La Bombonera, en la ciudad de Buenos Aires",
+        "credito": "La Bombonera será escenario del Superclásico entre Boca y River en la décima fecha del campeonato 2027. Foto: Matibro / Wikimedia Commons (CC BY-SA 4.0)."
       }
     ]
   }

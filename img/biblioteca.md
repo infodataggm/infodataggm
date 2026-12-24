@@ -19,9 +19,9 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
 | `firma-guillermo.jpg` | firma, redacción, portada | Guillermo Monzón / InfoDataGGM | Foto propia | `index.html` (tapa) |
 | `firma-yuliana.jpg` | firma, redacción, portada | InfoDataGGM | Archivo InfoDataGGM | `index.html` (tapa) |
 | `milei-bullrich.jpg` | política, gobierno, congreso | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/tregua-paso-congreso.html`, `notas/milei-rosario-juventud-lla-primera-vuelta-reeleccion-2027.html` |
-| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html`, `notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html`, `notas/universidades-presupuesto-2027-gobierno-define-oferta-comision-senado-jueves-10.html`, `notas/presupuesto-2027-senado-dictamen-universidades-9-3-billones-cin-acuerdo.html` |
+| `senado.jpg` | congreso, senado, política, discapacidad | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/senado-ley-discapacidad.html`, `notas/privatizaciones-demoras-aysa-informe-senado.html`, `notas/senado-posterga-dictamen-presupuesto-2027-universidades-10-diciembre.html`, `notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html`, `notas/universidades-presupuesto-2027-gobierno-define-oferta-comision-senado-jueves-10.html`, `notas/presupuesto-2027-senado-dictamen-universidades-9-3-billones-cin-acuerdo.html`, `notas/senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada.html` |
 | `bombonera.jpg` | deportes, fútbol, boca, buenos aires | Matibro / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/boca-campeon-sudamericana.html`, `notas/sorteo-liga-profesional-2027-fixture-clasicos-equipos-cordobeses.html` |
-| `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html`, `notas/final-clausura-rosario-central-river-sabado-12-la-plata-19-horas.html` |
+| `monumental.jpg` | deportes, fútbol, river, buenos aires | Py4nf / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/river-lanus-clausura.html`, `notas/final-clausura-rosario-central-river-sabado-12-la-plata-19-horas.html`, `notas/mercado-pases-boca-river-negociaciones-libertadores-2027.html` |
 | `colapinto.jpg` | deportes, automovilismo, colapinto, fórmula 1 | Liauzh / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/colapinto-las-vegas.html`, `notas/colapinto-qatar-clasificacion-14.html`, `notas/colapinto-abu-dhabi-practicas-15-12-clasificacion-sabado.html`, `notas/colapinto-larga-13-abu-dhabi-hadjar-pole-carrera-domingo-10.html`, `notas/colapinto-11-abu-dhabi-verstappen-gana-cierre-temporada-2026.html` |
 | `grossi.jpg` | mundo, diplomacia, oiea, energía nuclear | IAEA Imagebank / Wikimedia Commons (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/cancilleria-amenazas-grossi.html`, `notas/onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino.html` |
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
@@ -99,7 +99,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
 | `donacion-sangre-cordoba-diciembre-2026.jpg` | salud, donación de sangre, córdoba, banco de sangre | Noesedeno / Wikimedia Commons (CC BY-SA 4.0), abril de 2022 | CC BY-SA 4.0 | `notas/donacion-sangre-cordoba-diciembre-2026.html` |
 | `reserva-federal-eccles.jpg` | mundo, estados unidos, reserva federal, fed, tasas, washington | Federal Reserve / Wikimedia Commons (dominio público) | Dominio público | `portada (index.html)`, `notas/reserva-federal-define-tasas-suba-25-puntos-4-4-25-ultima-reunion-2026.html`, `notas/reserva-federal-sube-tasas-4-4-25-unanimidad-proyecciones-2027.html` |
 | `mar-del-plata-la-perla.jpg` | economía, turismo, mar del plata, playa, costa atlántica, fin de semana largo | Ezarate / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/fin-de-semana-largo-diciembre-came-1-51-millones-turistas-399290-millones.html` |
-| `ley-fede-autismo-legislatura-cordoba.jpg` | salud, córdoba, legislatura, autismo, ley fede | Aguzanotti / Wikimedia Commons (CC BY-SA 4.0), marzo de 2023 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ley-fede-autismo-legislatura-cordoba.html`, `notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html`, `notas/cordoba-reforma-electoral-llaryora-oposicion-unicameral.html` |
+| `ley-fede-autismo-legislatura-cordoba.jpg` | salud, córdoba, legislatura, autismo, ley fede | Aguzanotti / Wikimedia Commons (CC BY-SA 4.0), marzo de 2023 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ley-fede-autismo-legislatura-cordoba.html`, `notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html`, `notas/cordoba-reforma-electoral-llaryora-oposicion-unicameral.html`, `notas/legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral.html` |
 | `vicuna-josemaria-cobre-san-juan.jpg` | negocios, minería, cobre, san juan, vicuna, josemaría, rigi | McEwen Copper Inc. / Wikimedia Commons (CC BY-SA 4.0), 2024 | CC BY-SA 4.0 | `portada (index.html)`, `notas/vicuna-josemaria-cobre-san-juan.html` |
 | `cannabis-fumado-iarc-probablemente-cancerigeno.jpg` | vida sana, cannabis, cáncer, iarc, oms | Motiur Rahman Oni / Wikimedia Commons (CC BY-SA 4.0), 15/02/2016 | CC BY-SA 4.0 | `portada (index.html)`, `notas/cannabis-fumado-iarc-probablemente-cancerigeno.html` |
 | `final-clausura-river-central-estadio-unico-la-plata.jpg` | deportes, fútbol, final clausura, river, rosario central, estadio único, la plata | Iván Furlan / Wikimedia Commons (CC BY-SA 4.0), 13/10/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/final-clausura-arbitro-falcon-perez-entradas-socios.html`, `notas/river-campeon-clausura-2026-penales-rosario-central-beltran-almada.html` |
@@ -132,8 +132,8 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
 
 | `ara-san-juan-casacion-revisa-condenas-2027.jpg` | política, justicia, ara san juan, submarino, casación, armada, apostadero naval | JeanValjean1988 / Wikimedia Commons (CC BY-SA 4.0), 17/05/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ara-san-juan-casacion-revisa-condenas-2027.html` |
 | `indice-salarios-octubre-2026-indec.jpg` | economía, salarios, índice de salarios, inflación, ipc, indec, gráfico | Gráfico: Equipo GGM Data, con datos del INDEC (índice de salarios de octubre de 2026 e IPC nacional) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/indice-salarios-octubre-2026-indec.html` |
-| `bolsa-comercio-buenos-aires-otrebski.jpg` | mercados, bolsa de comercio de buenos aires, merval, acciones, adr, buenos aires | Andrzej Otrębski / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/merval-acciones-adr-cierre-viernes-18-diciembre.html` |
-| `nyse-broad-street-fachada.jpg` | mercados, wall street, bolsa de nueva york, nyse, nasdaq, s&p 500, estados unidos | Beyond My Ken / Wikimedia Commons (CC BY-SA 4.0), recortada a formato horizontal | CC BY-SA 4.0 | `portada (index.html)`, `notas/wall-street-cierre-semanal-nasdaq-18-diciembre.html` |
+| `bolsa-comercio-buenos-aires-otrebski.jpg` | mercados, bolsa de comercio de buenos aires, merval, acciones, adr, buenos aires | Andrzej Otrębski / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/merval-acciones-adr-cierre-viernes-18-diciembre.html`, `notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html` |
+| `nyse-broad-street-fachada.jpg` | mercados, wall street, bolsa de nueva york, nyse, nasdaq, s&p 500, estados unidos | Beyond My Ken / Wikimedia Commons (CC BY-SA 4.0), recortada a formato horizontal | CC BY-SA 4.0 | `portada (index.html)`, `notas/wall-street-cierre-semanal-nasdaq-18-diciembre.html`, `notas/eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street.html` |
 | `cordoba-seguridad-privada-nuevas-normas-empleo-femenino.jpg` | provincias, córdoba, centro cívico, seguridad privada, ministerio de seguridad | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cordoba-seguridad-privada-nuevas-normas-empleo-femenino.html` |
 | `villaguay-mancomunidad-parque-ambiental-centro-norte-entre-rios.jpg` | provincias, entre ríos, villaguay, plaza 25 de mayo, mancomunidad, parque ambiental, residuos | Consejo General de Educación de Entre Ríos / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/villaguay-mancomunidad-parque-ambiental-centro-norte-entre-rios.html` |
 | `ecuador-el-nino-85-muertos-lluvias-21-diciembre.jpg` | mundo, ecuador, el niño, lluvias, inundaciones, mapa, ercc, comisión europea | ERCC - Emergency Response Coordination Centre (Comisión Europea) / Wikimedia Commons (dominio público), 30/11/2026 | Dominio público | `portada (index.html)`, `notas/ecuador-el-nino-85-muertos-lluvias-21-diciembre.html` |
@@ -176,7 +176,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
   - `notas/universidades-santilli-propuesta-formal-jueves-10-evitar-veto-presupuesto-2027.html` — Universidades: el Gobierno prepara una propuesta formal antes del jueves 10 (07/12/2026)
   - `notas/universidades-presupuesto-2027-gobierno-define-oferta-comision-senado-jueves-10.html` — Presupuesto 2027: el Gobierno define su oferta para las universidades (09/12/2026)
   - `notas/presupuesto-2027-senado-dictamen-universidades-9-3-billones-cin-acuerdo.html` — Presupuesto 2027: dictamen del Senado y acuerdo con el CIN (11/12/2026)
-
+  - `notas/senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada.html` — El Senado postergó el acuerdo comercial con EE. UU. hasta febrero y reavivó las tensiones con la Casa Rosada (24/12/2026)
 
 ### `bombonera.jpg`
 
@@ -201,7 +201,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/river-lanus-clausura.html` — River le ganó 3-1 a Lanús y avanzó a los cuartos de final del Torneo Clausura
   - `notas/final-clausura-rosario-central-river-sabado-12-la-plata-19-horas.html` — Final del Clausura: River y Rosario Central el sábado 12 en La Plata (08/12/2026)
-
+  - `notas/mercado-pases-boca-river-negociaciones-libertadores-2027.html` — Mercado de pases: Boca y River activan negociaciones en diciembre con la mirada puesta en la Libertadores 2027 (24/12/2026)
 
 ### `colapinto.jpg`
 
@@ -1111,7 +1111,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
   - `notas/ley-fede-autismo-legislatura-cordoba.html` — Córdoba aprobó por unanimidad la “Ley Fede”, de capacitación obligatoria en autismo (10/12/2026)
   - `notas/karina-milei-bornoroni-candidato-gobernador-cordoba.html` — Karina Milei lanzó a Bornoroni como candidato a gobernador de Córdoba (12/12/2026)
   - `notas/cordoba-reforma-electoral-llaryora-oposicion-unicameral.html` — La reforma electoral de Llaryora llega a comisión con la oposición unificada en contra y los votos justos en la Unicameral (21/12/2026)
-
+  - `notas/legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral.html` — La Legislatura de Córdoba aprobó el Presupuesto 2027 y la reforma electoral en una sesión marcada por la tensión (24/12/2026)
 
 ### `vicuna-josemaria-cobre-san-juan.jpg`
 
@@ -1452,6 +1452,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/merval-acciones-adr-cierre-viernes-18-diciembre.html` — El Merval cerró el viernes en máximos desde fines de octubre y todos los ADR argentinos subieron en Wall Street (21/12/2026)
+  - `notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html` — Las reservas del BCRA saltaron USD 567 millones y tocaron USD 52.672 millones, su mayor nivel desde 2019 (24/12/2026)
 
 ### `nyse-broad-street-fachada.jpg`
 
@@ -1463,6 +1464,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/wall-street-cierre-semanal-nasdaq-18-diciembre.html` — Wall Street cerró la semana con el Nasdaq en alza de 5,5% y el S&P 500 de vuelta sobre los 7.300 puntos (21/12/2026)
+  - `notas/eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street.html` — Estados Unidos y China prorrogaron hasta el 10 de julio su tregua arancelaria e impulsaron a Wall Street (24/12/2026)
 
 ### `cordoba-seguridad-privada-nuevas-normas-empleo-femenino.jpg`
 
