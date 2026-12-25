@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-12-24",
+  "edicion": "2026-12-25",
   "lead": {
-    "slug": "senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada",
-    "href": "notas/senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada.html",
-    "kicker": "CONGRESO · RELACIONES EXTERIORES",
-    "titulo": "El Senado postergó el acuerdo comercial con EE. UU. hasta febrero y reavivó las tensiones con la Casa Rosada",
-    "bajada": "El oficialismo no reunió el quórum para tratar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI), de 68 artículos, y trasladó el debate a las extraordinarias de febrero.",
-    "imagen": "img/senado.jpg",
-    "alt": "Fachada del Palacio del Congreso de la Nación Argentina en la Ciudad de Buenos Aires",
-    "credito": "El Senado cerró el año sin quórum para tratar el acuerdo comercial con Estados Unidos, que quedó postergado para las sesiones extraordinarias de febrero."
+    "slug": "bcra-asueto-bancario-31-diciembre-funcionamiento-fin-de-anio",
+    "href": "notas/bcra-asueto-bancario-31-diciembre-funcionamiento-fin-de-anio.html",
+    "kicker": "Sistema financiero",
+    "titulo": "El BCRA dio marcha atrás y dispuso asueto bancario para el 31 de diciembre",
+    "bajada": "Mediante el Comunicado N° 51247, el Banco Central otorgó asueto a su personal e invitó a las entidades financieras, que ya confirmaron su adhesión. El último día hábil presencial será el miércoles 30.",
+    "imagen": "img/bcra-edificio-reconquista.jpg",
+    "alt": "Fachada del Banco Central de la República Argentina en la calle Reconquista, Ciudad de Buenos Aires",
+    "credito": "Sede central del Banco Central de la República Argentina, en la ciudad de Buenos Aires."
   },
   "secundarias": [
     {
-      "slug": "reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid",
-      "href": "notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html",
-      "kicker": "BCRA · MERCADO CAMBIARIO",
-      "titulo": "Las reservas del BCRA saltaron USD 567 millones y tocaron USD 52.672 millones, su mayor nivel desde 2019",
-      "bajada": "El salto respondió al ingreso de fondos del BID por USD 250 millones, la valorización de activos y compras oficiales por USD 21 millones. El dólar mayorista cerró en $1.629.",
-      "imagen": "img/bolsa-comercio-buenos-aires-otrebski.jpg",
-      "alt": "Edificio de la Bolsa de Comercio de Buenos Aires, en el microcentro porteño",
-      "credito": "Las reservas internacionales del Banco Central marcaron su mayor registro en más de siete años en la última rueda completa previa a Navidad."
+      "slug": "cordoba-ventas-navidad-2026-subieron-unidades-cayo-rentabilidad",
+      "href": "notas/cordoba-ventas-navidad-2026-subieron-unidades-cayo-rentabilidad.html",
+      "kicker": "Córdoba",
+      "titulo": "Navidad 2026 en Córdoba: las ventas subieron hasta 2% en unidades, pero cayó la rentabilidad",
+      "bajada": "La Cámara de Comercio de Córdoba relevó un alza interanual del 2% y FEDECOM del 1,2% en pymes de la provincia. Casi siete de cada diez compras se pagaron con tarjeta de crédito.",
+      "imagen": "img/peatonal-cordoba-comercio-navidad-2026.jpg",
+      "alt": "Peatonal comercial en el centro de la ciudad de Córdoba",
+      "credito": "Zona peatonal del centro de la ciudad de Córdoba, uno de los principales corredores comerciales relevados en la campaña navideña."
     },
     {
-      "slug": "legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral",
-      "href": "notas/legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral.html",
-      "kicker": "CÓRDOBA · UNICAMERAL",
-      "titulo": "La Legislatura de Córdoba aprobó el Presupuesto 2027 y la reforma electoral en una sesión marcada por la tensión",
-      "bajada": "Tras conseguir el quórum de 36 bancas luego del traspié del martes, el oficialismo sancionó el paquete fiscal y redujo de 90 a 60 días el plazo mínimo para convocar a elecciones.",
-      "imagen": "img/ley-fede-autismo-legislatura-cordoba.jpg",
-      "alt": "Edificio de la Legislatura de la Provincia de Córdoba en la ciudad de Córdoba",
-      "credito": "La Unicameral cordobesa sancionó el paquete económico 2027 y la reforma electoral en la última sesión ordinaria del año."
+      "slug": "iglesia-carta-navidad-milei-pedido-dialogo-leon-xiv",
+      "href": "notas/iglesia-carta-navidad-milei-pedido-dialogo-leon-xiv.html",
+      "kicker": "Gobierno e Iglesia",
+      "titulo": "La Conferencia Episcopal le envió a Milei su carta de Navidad y pidió fortalecer el diálogo",
+      "bajada": "La Comisión Ejecutiva del Episcopado, con la firma del arzobispo de Córdoba Ángel Rossi, citó el discurso del papa León XIV en el Palacio Libertad y deseó paz para el país.",
+      "imagen": "img/casa-rosada-fachada-buenos-aires.jpg",
+      "alt": "Fachada de la Casa Rosada frente a la Plaza de Mayo, en la ciudad de Buenos Aires",
+      "credito": "La Casa Rosada, sede del Poder Ejecutivo Nacional en la ciudad de Buenos Aires."
     }
   ],
   "abajo": [
     {
-      "slug": "eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street",
-      "href": "notas/eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street.html",
-      "kicker": "COMERCIO GLOBAL · WALL STREET",
-      "titulo": "Estados Unidos y China prorrogaron hasta el 10 de julio su tregua arancelaria e impulsaron a Wall Street",
-      "bajada": "Donald Trump y el secretario del Tesoro, Scott Bessent, anunciaron una extensión de seis meses. Wall Street cerró en alza, con el Nasdaq (+1,1%) y el Dow Jones (+0,7%) impulsados por Nvidia.",
-      "imagen": "img/nyse-broad-street-fachada.jpg",
-      "alt": "Fachada de la Bolsa de Nueva York (NYSE) sobre Broad Street, en Manhattan",
-      "credito": "Los principales índices bursátiles de Nueva York aceleraron sus ganancias sobre el cierre tras confirmarse la extensión de la tregua comercial entre Washington y Pekín."
+      "slug": "papa-leon-xiv-misa-nochebuena-2026-vaticano-llamado-paz",
+      "href": "notas/papa-leon-xiv-misa-nochebuena-2026-vaticano-llamado-paz.html",
+      "kicker": "Vaticano",
+      "titulo": "León XIV encabezó la Misa de Nochebuena y llamó a servir a la humanidad herida y humillada",
+      "bajada": "En la segunda Nochebuena de su pontificado en la Basílica de San Pedro, el Papa citó a Isaías y a Pablo VI y convocó a tejer hilos de esperanza frente a las injusticias.",
+      "imagen": "img/vaticano-plaza-san-pedro-navidad-2026.jpg",
+      "alt": "Plaza y Basílica de San Pedro en la Ciudad del Vaticano",
+      "credito": "La Plaza y la Basílica de San Pedro, en la Ciudad del Vaticano, sede de las celebraciones navideñas del papa León XIV."
     },
     {
-      "slug": "mercado-pases-boca-river-negociaciones-libertadores-2027",
-      "href": "notas/mercado-pases-boca-river-negociaciones-libertadores-2027.html",
-      "kicker": "FÚTBOL ARGENTINO · MERCADO DE PASES",
-      "titulo": "Mercado de pases: Boca y River activan negociaciones en diciembre con la mirada puesta en la Libertadores 2027",
-      "bajada": "El Xeneize abrió gestiones por Francisco Álvarez, Tiago Palacios y Matías Galarza, mientras que el Millonario negocia por Nicolás Tagliafico y Alex Arce de cara a la pretemporada.",
-      "imagen": "img/monumental.jpg",
-      "alt": "Estadio Monumental en el barrio de Núñez, Ciudad de Buenos Aires",
-      "credito": "Con los fixtures de 2027 ya definidos, River y Boca aceleran gestiones para sumar refuerzos antes del arranque de las pretemporadas."
+      "slug": "nba-navidad-2026-cinco-partidos-horarios-argentina-tv",
+      "href": "notas/nba-navidad-2026-cinco-partidos-horarios-argentina-tv.html",
+      "kicker": "Básquet",
+      "titulo": "NBA en Navidad 2026: los cinco partidos de este viernes, horarios de Argentina y dónde verlos",
+      "bajada": "La jornada 79 del 25 de diciembre arranca a las 14 con Spurs-Knicks en el Madison Square Garden y tiene el regreso de LeBron James a Los Ángeles con Philadelphia ante Lakers.",
+      "imagen": "img/nba-madison-square-garden-navidad-2026.jpg",
+      "alt": "Cancha de básquet del Madison Square Garden en Nueva York",
+      "credito": "El Madison Square Garden de Nueva York, escenario del partido inaugural de la jornada navideña de la NBA entre Knicks y Spurs."
     }
   ],
   "notas_hoy": [
     {
-      "slug": "senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada",
-      "href": "notas/senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada.html",
-      "kicker": "CONGRESO · RELACIONES EXTERIORES",
-      "titulo": "El Senado postergó el acuerdo comercial con EE. UU. hasta febrero y reavivó las tensiones con la Casa Rosada",
-      "bajada": "El oficialismo no reunió el quórum para tratar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI), de 68 artículos, y trasladó el debate a las extraordinarias de febrero.",
-      "imagen": "img/senado.jpg",
-      "alt": "Fachada del Palacio del Congreso de la Nación Argentina en la Ciudad de Buenos Aires",
-      "credito": "El Senado cerró el año sin quórum para tratar el acuerdo comercial con Estados Unidos, que quedó postergado para las sesiones extraordinarias de febrero."
+      "slug": "bcra-asueto-bancario-31-diciembre-funcionamiento-fin-de-anio",
+      "href": "notas/bcra-asueto-bancario-31-diciembre-funcionamiento-fin-de-anio.html",
+      "kicker": "Sistema financiero",
+      "titulo": "El BCRA dio marcha atrás y dispuso asueto bancario para el 31 de diciembre",
+      "bajada": "Mediante el Comunicado N° 51247, el Banco Central otorgó asueto a su personal e invitó a las entidades financieras, que ya confirmaron su adhesión. El último día hábil presencial será el miércoles 30.",
+      "imagen": "img/bcra-edificio-reconquista.jpg",
+      "alt": "Fachada del Banco Central de la República Argentina en la calle Reconquista, Ciudad de Buenos Aires",
+      "credito": "Sede central del Banco Central de la República Argentina, en la ciudad de Buenos Aires."
     },
     {
-      "slug": "reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid",
-      "href": "notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html",
-      "kicker": "BCRA · MERCADO CAMBIARIO",
-      "titulo": "Las reservas del BCRA saltaron USD 567 millones y tocaron USD 52.672 millones, su mayor nivel desde 2019",
-      "bajada": "El salto respondió al ingreso de fondos del BID por USD 250 millones, la valorización de activos y compras oficiales por USD 21 millones. El dólar mayorista cerró en $1.629.",
-      "imagen": "img/bolsa-comercio-buenos-aires-otrebski.jpg",
-      "alt": "Edificio de la Bolsa de Comercio de Buenos Aires, en el microcentro porteño",
-      "credito": "Las reservas internacionales del Banco Central marcaron su mayor registro en más de siete años en la última rueda completa previa a Navidad."
+      "slug": "cordoba-ventas-navidad-2026-subieron-unidades-cayo-rentabilidad",
+      "href": "notas/cordoba-ventas-navidad-2026-subieron-unidades-cayo-rentabilidad.html",
+      "kicker": "Córdoba",
+      "titulo": "Navidad 2026 en Córdoba: las ventas subieron hasta 2% en unidades, pero cayó la rentabilidad",
+      "bajada": "La Cámara de Comercio de Córdoba relevó un alza interanual del 2% y FEDECOM del 1,2% en pymes de la provincia. Casi siete de cada diez compras se pagaron con tarjeta de crédito.",
+      "imagen": "img/peatonal-cordoba-comercio-navidad-2026.jpg",
+      "alt": "Peatonal comercial en el centro de la ciudad de Córdoba",
+      "credito": "Zona peatonal del centro de la ciudad de Córdoba, uno de los principales corredores comerciales relevados en la campaña navideña."
     },
     {
-      "slug": "legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral",
-      "href": "notas/legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral.html",
-      "kicker": "CÓRDOBA · UNICAMERAL",
-      "titulo": "La Legislatura de Córdoba aprobó el Presupuesto 2027 y la reforma electoral en una sesión marcada por la tensión",
-      "bajada": "Tras conseguir el quórum de 36 bancas luego del traspié del martes, el oficialismo sancionó el paquete fiscal y redujo de 90 a 60 días el plazo mínimo para convocar a elecciones.",
-      "imagen": "img/ley-fede-autismo-legislatura-cordoba.jpg",
-      "alt": "Edificio de la Legislatura de la Provincia de Córdoba en la ciudad de Córdoba",
-      "credito": "La Unicameral cordobesa sancionó el paquete económico 2027 y la reforma electoral en la última sesión ordinaria del año."
+      "slug": "iglesia-carta-navidad-milei-pedido-dialogo-leon-xiv",
+      "href": "notas/iglesia-carta-navidad-milei-pedido-dialogo-leon-xiv.html",
+      "kicker": "Gobierno e Iglesia",
+      "titulo": "La Conferencia Episcopal le envió a Milei su carta de Navidad y pidió fortalecer el diálogo",
+      "bajada": "La Comisión Ejecutiva del Episcopado, con la firma del arzobispo de Córdoba Ángel Rossi, citó el discurso del papa León XIV en el Palacio Libertad y deseó paz para el país.",
+      "imagen": "img/casa-rosada-fachada-buenos-aires.jpg",
+      "alt": "Fachada de la Casa Rosada frente a la Plaza de Mayo, en la ciudad de Buenos Aires",
+      "credito": "La Casa Rosada, sede del Poder Ejecutivo Nacional en la ciudad de Buenos Aires."
     },
     {
-      "slug": "eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street",
-      "href": "notas/eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street.html",
-      "kicker": "COMERCIO GLOBAL · WALL STREET",
-      "titulo": "Estados Unidos y China prorrogaron hasta el 10 de julio su tregua arancelaria e impulsaron a Wall Street",
-      "bajada": "Donald Trump y el secretario del Tesoro, Scott Bessent, anunciaron una extensión de seis meses. Wall Street cerró en alza, con el Nasdaq (+1,1%) y el Dow Jones (+0,7%) impulsados por Nvidia.",
-      "imagen": "img/nyse-broad-street-fachada.jpg",
-      "alt": "Fachada de la Bolsa de Nueva York (NYSE) sobre Broad Street, en Manhattan",
-      "credito": "Los principales índices bursátiles de Nueva York aceleraron sus ganancias sobre el cierre tras confirmarse la extensión de la tregua comercial entre Washington y Pekín."
+      "slug": "papa-leon-xiv-misa-nochebuena-2026-vaticano-llamado-paz",
+      "href": "notas/papa-leon-xiv-misa-nochebuena-2026-vaticano-llamado-paz.html",
+      "kicker": "Vaticano",
+      "titulo": "León XIV encabezó la Misa de Nochebuena y llamó a servir a la humanidad herida y humillada",
+      "bajada": "En la segunda Nochebuena de su pontificado en la Basílica de San Pedro, el Papa citó a Isaías y a Pablo VI y convocó a tejer hilos de esperanza frente a las injusticias.",
+      "imagen": "img/vaticano-plaza-san-pedro-navidad-2026.jpg",
+      "alt": "Plaza y Basílica de San Pedro en la Ciudad del Vaticano",
+      "credito": "La Plaza y la Basílica de San Pedro, en la Ciudad del Vaticano, sede de las celebraciones navideñas del papa León XIV."
     },
     {
-      "slug": "mercado-pases-boca-river-negociaciones-libertadores-2027",
-      "href": "notas/mercado-pases-boca-river-negociaciones-libertadores-2027.html",
-      "kicker": "FÚTBOL ARGENTINO · MERCADO DE PASES",
-      "titulo": "Mercado de pases: Boca y River activan negociaciones en diciembre con la mirada puesta en la Libertadores 2027",
-      "bajada": "El Xeneize abrió gestiones por Francisco Álvarez, Tiago Palacios y Matías Galarza, mientras que el Millonario negocia por Nicolás Tagliafico y Alex Arce de cara a la pretemporada.",
-      "imagen": "img/monumental.jpg",
-      "alt": "Estadio Monumental en el barrio de Núñez, Ciudad de Buenos Aires",
-      "credito": "Con los fixtures de 2027 ya definidos, River y Boca aceleran gestiones para sumar refuerzos antes del arranque de las pretemporadas."
+      "slug": "nba-navidad-2026-cinco-partidos-horarios-argentina-tv",
+      "href": "notas/nba-navidad-2026-cinco-partidos-horarios-argentina-tv.html",
+      "kicker": "Básquet",
+      "titulo": "NBA en Navidad 2026: los cinco partidos de este viernes, horarios de Argentina y dónde verlos",
+      "bajada": "La jornada 79 del 25 de diciembre arranca a las 14 con Spurs-Knicks en el Madison Square Garden y tiene el regreso de LeBron James a Los Ángeles con Philadelphia ante Lakers.",
+      "imagen": "img/nba-madison-square-garden-navidad-2026.jpg",
+      "alt": "Cancha de básquet del Madison Square Garden en Nueva York",
+      "credito": "El Madison Square Garden de Nueva York, escenario del partido inaugural de la jornada navideña de la NBA entre Knicks y Spurs."
     }
   ],
   "anterior": {
-    "edicion": "2026-12-23",
+    "edicion": "2026-12-24",
     "notas": [
       {
-        "slug": "diputados-sanciono-presupuesto-2027-super-rigi-cabotaje",
-        "href": "notas/diputados-sanciono-presupuesto-2027-super-rigi-cabotaje.html",
-        "kicker": "CONGRESO · PRESUPUESTO 2027",
-        "titulo": "Diputados sancionó el Presupuesto 2027, el Súper RIGI y la reforma del cabotaje en el cierre del año legislativo",
-        "bajada": "La Cámara baja convalidó los cambios del Senado en el Presupuesto con 144 votos a favor y convirtió en ley el régimen para inversiones superiores a USD 1.000 millones. Javier Milei siguió parte del debate desde un palco tras grabar la cadena nacional.",
-        "imagen": "img/congreso-ultima-semana.jpg",
-        "alt": "Fachada del Palacio del Congreso de la Nación Argentina en Buenos Aires",
-        "credito": "El Palacio del Congreso en Buenos Aires, donde Diputados sancionó el paquete económico de fin de año. Foto: Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0)."
+        "slug": "senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada",
+        "href": "notas/senado-postergo-acuerdo-comercial-eeuu-febrero-cortocircuitos-casa-rosada.html",
+        "kicker": "CONGRESO · RELACIONES EXTERIORES",
+        "titulo": "El Senado postergó el acuerdo comercial con EE. UU. hasta febrero y reavivó las tensiones con la Casa Rosada",
+        "bajada": "El oficialismo no reunió el quórum para tratar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI), de 68 artículos, y trasladó el debate a las extraordinarias de febrero.",
+        "imagen": "img/senado.jpg",
+        "alt": "Fachada del Palacio del Congreso de la Nación Argentina en la Ciudad de Buenos Aires",
+        "credito": "El Senado cerró el año sin quórum para tratar el acuerdo comercial con Estados Unidos, que quedó postergado para las sesiones extraordinarias de febrero."
       },
       {
-        "slug": "balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones",
-        "href": "notas/balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones.html",
-        "kicker": "CUENTAS EXTERNAS · INDEC",
-        "titulo": "La balanza de pagos cerró el tercer trimestre con un superávit de USD 790 millones y la deuda externa llegó a USD 330.147 millones",
-        "bajada": "El informe oficial del INDEC mostró el segundo trimestre consecutivo con saldo positivo en cuenta corriente, impulsado por el superávit comercial de bienes de USD 8.455 millones. En el frente cambiario, el BCRA compró USD 17 millones el martes.",
-        "imagen": "img/bcra-edificio-reconquista.jpg",
-        "alt": "Fachada histórica del Banco Central de la República Argentina en la calle Reconquista, Buenos Aires",
-        "credito": "Edificio del Banco Central en la ciudad de Buenos Aires. Las reservas brutas cerraron el martes en USD 52.105 millones. Foto: Casa Rosada / Wikimedia Commons (CC BY 2.5 AR)."
+        "slug": "reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid",
+        "href": "notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html",
+        "kicker": "BCRA · MERCADO CAMBIARIO",
+        "titulo": "Las reservas del BCRA saltaron USD 567 millones y tocaron USD 52.672 millones, su mayor nivel desde 2019",
+        "bajada": "El salto respondió al ingreso de fondos del BID por USD 250 millones, la valorización de activos y compras oficiales por USD 21 millones. El dólar mayorista cerró en $1.629.",
+        "imagen": "img/bolsa-comercio-buenos-aires-otrebski.jpg",
+        "alt": "Edificio de la Bolsa de Comercio de Buenos Aires, en el microcentro porteño",
+        "credito": "Las reservas internacionales del Banco Central marcaron su mayor registro en más de siete años en la última rueda completa previa a Navidad."
       },
       {
-        "slug": "cordoba-llaryora-entrego-7958-millones-municipios-comunas-diciembre-2026",
-        "href": "notas/cordoba-llaryora-entrego-7958-millones-municipios-comunas-diciembre-2026.html",
-        "kicker": "CÓRDOBA · MUNICIPIOS Y COMUNAS",
-        "titulo": "Llaryora distribuyó $7.958 millones a municipios y comunas de Córdoba para obras y cierre de año",
-        "bajada": "El desembolso provincial incluye 42 aportes del Fondo Permanente para proyectos locales y anticipos de coparticipación destinados a sostener servicios y compromisos financieros de fin de año en localidades de todo el interior.",
-        "imagen": "img/llaryora.jpg",
-        "alt": "El gobernador de la provincia de Córdoba, Martín Llaryora",
-        "credito": "El gobernador de Córdoba, Martín Llaryora, encabezó la entrega de fondos a intendentes y jefes comunales. Foto: Gobierno argentino (CC BY 4.0)."
+        "slug": "legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral",
+        "href": "notas/legislatura-cordoba-aprobo-presupuesto-2027-reforma-electoral.html",
+        "kicker": "CÓRDOBA · UNICAMERAL",
+        "titulo": "La Legislatura de Córdoba aprobó el Presupuesto 2027 y la reforma electoral en una sesión marcada por la tensión",
+        "bajada": "Tras conseguir el quórum de 36 bancas luego del traspié del martes, el oficialismo sancionó el paquete fiscal y redujo de 90 a 60 días el plazo mínimo para convocar a elecciones.",
+        "imagen": "img/ley-fede-autismo-legislatura-cordoba.jpg",
+        "alt": "Edificio de la Legislatura de la Provincia de Córdoba en la ciudad de Córdoba",
+        "credito": "La Unicameral cordobesa sancionó el paquete económico 2027 y la reforma electoral en la última sesión ordinaria del año."
       },
       {
-        "slug": "ue-rechazo-restricciones-eeuu-exportacion-chips-ia-ley-match",
-        "href": "notas/ue-rechazo-restricciones-eeuu-exportacion-chips-ia-ley-match.html",
-        "kicker": "COMERCIO GLOBAL · UNIÓN EUROPEA",
-        "titulo": "La Unión Europea rechazó las restricciones de EE. UU. a la exportación de chips de IA y pidió replantear la ley Match",
-        "bajada": "Ursula von der Leyen cuestionó los controles extraterritoriales aprobados por el Congreso estadounidense, que alcanzan también a países aliados de Washington, y pidió abrir una negociación antes de su entrada en vigor.",
-        "imagen": "img/senado-eeuu-control-exportacion-chips-ia-china-21-diciembre.jpg",
-        "alt": "Fachada del Capitolio de los Estados Unidos en Washington D. C.",
-        "credito": "El Capitolio de los Estados Unidos en Washington, donde ambas cámaras aprobaron las nuevas restricciones sobre semiconductores de IA. Foto: Raul654 / Wikimedia Commons (CC BY-SA 3.0)."
+        "slug": "eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street",
+        "href": "notas/eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street.html",
+        "kicker": "COMERCIO GLOBAL · WALL STREET",
+        "titulo": "Estados Unidos y China prorrogaron hasta el 10 de julio su tregua arancelaria e impulsaron a Wall Street",
+        "bajada": "Donald Trump y el secretario del Tesoro, Scott Bessent, anunciaron una extensión de seis meses. Wall Street cerró en alza, con el Nasdaq (+1,1%) y el Dow Jones (+0,7%) impulsados por Nvidia.",
+        "imagen": "img/nyse-broad-street-fachada.jpg",
+        "alt": "Fachada de la Bolsa de Nueva York (NYSE) sobre Broad Street, en Manhattan",
+        "credito": "Los principales índices bursátiles de Nueva York aceleraron sus ganancias sobre el cierre tras confirmarse la extensión de la tregua comercial entre Washington y Pekín."
       },
       {
-        "slug": "sorteo-liga-profesional-2027-fixture-clasicos-equipos-cordobeses",
-        "href": "notas/sorteo-liga-profesional-2027-fixture-clasicos-equipos-cordobeses.html",
-        "kicker": "FÚTBOL ARGENTINO · LIGA PROFESIONAL 2027",
-        "titulo": "Se sorteó la Liga Profesional 2027: todos contra todos, Superclásico en la fecha 10 y Talleres-Instituto en el debut",
-        "bajada": "La AFA definió en Ezeiza el calendario de 30 fechas sin división por zonas. El Apertura comenzará el 24 de enero, Boca recibirá a River en la décima jornada y el clásico entre Belgrano y Talleres se jugará en la fecha 9.",
-        "imagen": "img/bombonera.jpg",
-        "alt": "Estadio Alberto J. Armando, La Bombonera, en la ciudad de Buenos Aires",
-        "credito": "La Bombonera será escenario del Superclásico entre Boca y River en la décima fecha del campeonato 2027. Foto: Matibro / Wikimedia Commons (CC BY-SA 4.0)."
+        "slug": "mercado-pases-boca-river-negociaciones-libertadores-2027",
+        "href": "notas/mercado-pases-boca-river-negociaciones-libertadores-2027.html",
+        "kicker": "FÚTBOL ARGENTINO · MERCADO DE PASES",
+        "titulo": "Mercado de pases: Boca y River activan negociaciones en diciembre con la mirada puesta en la Libertadores 2027",
+        "bajada": "El Xeneize abrió gestiones por Francisco Álvarez, Tiago Palacios y Matías Galarza, mientras que el Millonario negocia por Nicolás Tagliafico y Alex Arce de cara a la pretemporada.",
+        "imagen": "img/monumental.jpg",
+        "alt": "Estadio Monumental en el barrio de Núñez, Ciudad de Buenos Aires",
+        "credito": "Con los fixtures de 2027 ya definidos, River y Boca aceleran gestiones para sumar refuerzos antes del arranque de las pretemporadas."
       }
     ]
   }

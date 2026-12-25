@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
+Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -824,6 +824,7 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
   - `notas/riesgo-pais-971-bcra-tres-ruedas-sin-compras-reservas-49732-caputo-bessent.html` — Riesgo país en 971 puntos, BCRA tres ruedas sin compras y reservas en US$ 49.732 millones (15/12/2026)
   - `notas/bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618.html` — BCRA compra US$ 175 millones; reservas en US$ 50.248 millones (17/12/2026)
   - `notas/riesgo-pais-perforo-800-reservas-bcra-superaron-52000-millones.html` — El riesgo país perforó los 800 puntos y las reservas del BCRA superaron los USD 52.000 millones (22/12/2026)
+  - `notas/bcra-asueto-bancario-31-diciembre-funcionamiento-fin-de-anio.html` — El BCRA dio marcha atrás y dispuso asueto bancario para el 31 de diciembre (25/12/2026)
 
 ### `estadio-centenario-montevideo.jpg`
 
@@ -1641,3 +1642,47 @@ Total: **128** imágenes catalogadas. Actualizado el 21 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.html` — Inocuidad de los alimentos: la OMS presentó su primer informe mundial y recordó cómo evitar enfermedades en la cocina (21/12/2026)
+
+### `peatonal-cordoba-comercio-navidad-2026.jpg`
+
+- **Etiquetas:** provincias, córdoba, comercio, peatonal, navidad, consumo
+- **Autor:** DINOCBA / Wikimedia Commons (CC BY 3.0), 28/12/2011
+- **Licencia:** CC BY 3.0
+- **Origen:** File:Peatonal Córdoba.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Peatonal_C%C3%B3rdoba.JPG
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-ventas-navidad-2026-subieron-unidades-cayo-rentabilidad.html` — Navidad 2026 en Córdoba: las ventas subieron hasta 2% en unidades, pero cayó la rentabilidad (25/12/2026)
+
+### `casa-rosada-fachada-buenos-aires.jpg`
+
+- **Etiquetas:** política, casa rosada, buenos aires, gobierno, poder ejecutivo
+- **Autor:** UrbanShift / Wikimedia Commons (dominio público), 22/10/2022
+- **Licencia:** Dominio público
+- **Origen:** File:La Casa Rosada, Buenos Aires, Argentina.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:La_Casa_Rosada,_Buenos_Aires,_Argentina.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/iglesia-carta-navidad-milei-pedido-dialogo-leon-xiv.html` — La Conferencia Episcopal le envió a Milei su carta de Navidad y pidió fortalecer el diálogo (25/12/2026)
+
+### `vaticano-plaza-san-pedro-navidad-2026.jpg`
+
+- **Etiquetas:** mundo, vaticano, basílica de san pedro, plaza de san pedro, papa león xiv, navidad, iglesia
+- **Autor:** Diliff / Wikimedia Commons (CC BY-SA 3.0), 29/04/2007
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:St Peter's Square, Vatican City - April 2007.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/papa-leon-xiv-misa-nochebuena-2026-vaticano-llamado-paz.html` — León XIV encabezó la Misa de Nochebuena y llamó a servir a la humanidad herida y humillada (25/12/2026)
+
+### `nba-madison-square-garden-navidad-2026.jpg`
+
+- **Etiquetas:** deportes, básquet, nba, madison square garden, nueva york, navidad
+- **Autor:** Ganley894 / Wikimedia Commons (dominio público), 10/12/2005
+- **Licencia:** Dominio público
+- **Origen:** File:Madison Square Garden court.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_court.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/nba-navidad-2026-cinco-partidos-horarios-argentina-tv.html` — NBA en Navidad 2026: los cinco partidos de este viernes, horarios de Argentina y dónde verlos (25/12/2026)
