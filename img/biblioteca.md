@@ -12,7 +12,7 @@ Las fotos viven en `repo/img/`. No hace falta crear una carpeta aparte ni volver
 
 Índice canónico en el repo: `repo/img/biblioteca.md`. Copia de trabajo: `/workspace/infodataggm/biblioteca-imagenes.md`.
 
-Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
+Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 
 | Archivo | Etiquetas | Autor | Licencia | Dónde se usa |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
 | `pacto-mayo.jpg` | política, gobernadores, provincias, pacto de mayo | Casa Rosada (CC BY 2.5 AR) | CC BY 2.5 AR | `notas/llaryora-pullaro-presupuesto.html` |
 | `llaryora.jpg` | política, córdoba, gobernadores, provincias, impuestos | Gobierno argentino (CC BY 4.0) | CC BY 4.0 | `portada (index.html)`, `notas/sellos-propuesta-nacion-provincias-cordoba.html`, `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html`, `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html`, `notas/cordoba-772-nuevos-policias-bono-300-mil-llaryora-homicidios-menor-nivel-20-anos.html`, `notas/cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil.html`, `notas/cordoba-llaryora-entrego-7958-millones-municipios-comunas-diciembre-2026.html` |
 | `pullaro.jpg` | política, santa fe, gobernadores, provincias | Gobierno de la Provincia de Santa Fe (CC BY-SA 2.5 AR) | CC BY-SA 2.5 AR | `portada (index.html)` |
-| `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html`, `notas/southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias.html` |
+| `anelo.jpg` | neuquén, añelo, vaca muerta, energía, negocios, lng | Horacio_Fernandez / Wikimedia Commons (CC BY 3.0) | CC BY 3.0 | `portada (index.html)`, `notas/argentina-lng-fid-ypf-eni-xrg.html`, `notas/halliburton-vaca-muerta.html`, `notas/pluspetrol-salud-anelo.html`, `notas/pymes-anelo-vaca-muerta.html`, `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html`, `notas/southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias.html`, `notas/rigi-2026-34-proyectos-aprobados-136420-millones-23-en-evaluacion.html` |
 | `quirno.jpg` | diplomacia, cancillería, malvinas, política | Cancillería Argentina (CC BY 4.0) | CC BY 4.0 | `notas/quirno-sea-lion-malvinas.html` |
 | `palacio-san-martin.jpg` | diplomacia, cancillería, malvinas, política | Cacen Gymraeg / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/rockhopper-contratistas-sea-lion.html`, `notas/milei-asume-presidencia-pro-tempore-mercosur-montevideo-tres-prioridades.html` |
 | `malvinas-monumento.jpg` | malvinas, diplomacia, buenos aires, política, tidm, sea lion | Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tidm-rechazo-medidas-sea-lion-28-noviembre.html`, `notas/malvinas-arbitraje-sea-lion-plazo-viernes-11-posible-prorroga-arbitros.html` |
@@ -35,9 +35,9 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
 | `traslasierra.jpg` | córdoba, clima, granizo, traslasierra | nestorgalina / Wikimedia Commons (CC BY 2.0) | CC BY 2.0 | `portada (index.html)`, `notas/temporal-granizo-cordoba-mendoza-tucuman-alerta-naranja-martes-8-diciembre.html`, `notas/cordoba-crecidas-rios-anisacate-tala-huasi-tres-muertes-prevencion.html` |
 | `villaguay.jpg` | entre ríos, villaguay, provincias | Consejo General de Educación de Entre Ríos (CC BY-SA 4.0) | CC BY-SA 4.0 | `notas/ajedrez-villaguay-sarli.html`, `notas/camion-villaguay.html`, `notas/villaguay-homicidio-avenida-rocamora-investigacion.html`, `notas/villaguay-fuertes-proyecto-condonar-deudas-clubes-contribucion-mejoras.html`, `notas/villaguay-balance-fuertes-interna-pj-2027.html` |
 | `tesla.jpg` | tecnología, autos, tesla, negocios | Alexander-93 / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/tesla-venta-online.html` |
-| `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html`, `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html` |
+| `aedes.jpg` | salud, dengue, mosquito, prevención, córdoba | James Gathany / CDC (dominio público) | Dominio público | `portada (index.html)`, `notas/dengue-casos-importados-cordoba.html`, `notas/prevencion-dengue.html`, `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html`, `notas/boletin-epidemiologico-semana-49-dengue-20-casos-sarampion-sin-casos-nuevos.html` |
 | `vacunacion.jpg` | salud, vacunación, córdoba | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/unlp-linaje-covid.html`, `notas/vacunacion-cierre-campana-cordoba.html`, `notas/cordoba-vacunacion-dengue-36-centros-salud-vacuneta-martes-15.html` |
-| `hidratacion.jpg` | vida sana, calor, salud, prevención | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/recomendaciones-calor.html` |
+| `hidratacion.jpg` | vida sana, calor, salud, prevención | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/recomendaciones-calor.html`, `notas/alerta-roja-naranja-calor-extremo-tormentas-smn-sabado-26-diciembre.html` |
 | `recoleta.jpg` | artes, cultura, buenos aires | Gobierno de la Ciudad Autónoma de Buenos Aires (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/fidba-cierre.html`, `notas/guia-cultural-semana.html` |
 | `supermercado.jpg` | economía, consumo, comercio, precios, supermercados | MewMeowth / Wikimedia Commons (CC0) | CC0 | `portada (index.html)`, `notas/came-ventas-minoristas.html`, `notas/supermercados-septiembre-2026-indec.html`, `notas/ventas-minoristas-pyme-noviembre-2026-came.html`, `notas/semana-clave-ipc-noviembre-pbi-tercer-trimestre-fmi-comercio-exterior-15-18-diciembre.html` |
 | `tenis-bjk.jpg` | deportes, tenis, billie jean king cup | jmmuguerza / Wikimedia Commons (CC BY-SA 3.0) | CC BY-SA 3.0 | `notas/billie-jean-king-cup-japon.html` |
@@ -72,7 +72,7 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
 | `elena-roger-libertador-cordoba.jpg` | artes, música, córdoba, teatro libertador, elena roger | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), febrero de 2014 | CC BY-SA 3.0 | `portada (index.html)`, `notas/elena-roger-libertador-cordoba.html`, `notas/palacio-de-la-memoria-libertador.html` |
 | `emae-septiembre-2026-indec.jpg` | economía, emae, actividad, gráfico, indec | Gráfico: Equipo GGM Data, con datos del INDEC (Estimador mensual de actividad económica, estimación preliminar de septiembre de 2026) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/emae-septiembre-2026-indec.html` |
 | `cronograma-haberes-noviembre-entre-rios.jpg` | provincias, entre ríos, paraná, haberes, administración pública | Marcos Combet / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cronograma-haberes-noviembre-entre-rios.html`, `notas/frigerio-tres-anos-gestion-entre-rios-obras-reeleccion-2027-paso.html` |
-| `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html` |
+| `c3-centro-cultural-ciencia.jpg` | tecnología, inteligencia artificial, ciencia, buenos aires, c3 | Juandedeboca / Wikimedia Commons (CC0), 17/09/2016 | CC0 | `portada (index.html)`, `notas/segunda-semana-ia-cierre-2026.html`, `notas/personal-masia-plataforma-ia-empresa.html`, `notas/openai-investigacion-17-agentes-ia-retoma-uso-interno-eim-1.html` |
 | `bcra-edificio-reconquista.jpg` | economía, bcra, banco central, deuda, reservas, buenos aires | Casa Rosada / Wikimedia Commons (CC BY 2.5 AR) | CC BY 2.5 AR | `portada (index.html)`, `notas/vencimiento-enero-caputo-fuentes-bcra.html`, `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`, `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`, `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html`, `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html`, `notas/riesgo-pais-971-bcra-tres-ruedas-sin-compras-reservas-49732-caputo-bessent.html`, `notas/bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618.html`, `notas/balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones.html` |
 | `estadio-centenario-montevideo.jpg` | deportes, fútbol, libertadores, montevideo, uruguay, estadio | Stefano Vigorelli / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/palmeiras-estudiantes-final-libertadores-2026.html` |
 | `maanshan-central-nuclear-taiwan.jpg` | mundo, energía nuclear, taiwán, energía, internacional | Taiwankengo / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/taiwan-referendum-energia-nuclear.html` |
@@ -132,7 +132,7 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
 
 | `ara-san-juan-casacion-revisa-condenas-2027.jpg` | política, justicia, ara san juan, submarino, casación, armada, apostadero naval | JeanValjean1988 / Wikimedia Commons (CC BY-SA 4.0), 17/05/2017 | CC BY-SA 4.0 | `portada (index.html)`, `notas/ara-san-juan-casacion-revisa-condenas-2027.html` |
 | `indice-salarios-octubre-2026-indec.jpg` | economía, salarios, índice de salarios, inflación, ipc, indec, gráfico | Gráfico: Equipo GGM Data, con datos del INDEC (índice de salarios de octubre de 2026 e IPC nacional) | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)`, `notas/indice-salarios-octubre-2026-indec.html` |
-| `bolsa-comercio-buenos-aires-otrebski.jpg` | mercados, bolsa de comercio de buenos aires, merval, acciones, adr, buenos aires | Andrzej Otrębski / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/merval-acciones-adr-cierre-viernes-18-diciembre.html`, `notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html` |
+| `bolsa-comercio-buenos-aires-otrebski.jpg` | mercados, bolsa de comercio de buenos aires, merval, acciones, adr, buenos aires | Andrzej Otrębski / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/merval-acciones-adr-cierre-viernes-18-diciembre.html`, `notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html`, `notas/semana-financiera-merval-95438-riesgo-pais-791-reservas-52978-millones.html` |
 | `nyse-broad-street-fachada.jpg` | mercados, wall street, bolsa de nueva york, nyse, nasdaq, s&p 500, estados unidos | Beyond My Ken / Wikimedia Commons (CC BY-SA 4.0), recortada a formato horizontal | CC BY-SA 4.0 | `portada (index.html)`, `notas/wall-street-cierre-semanal-nasdaq-18-diciembre.html`, `notas/eeuu-china-prorrogaron-tregua-arancelaria-hasta-julio-impulso-wall-street.html` |
 | `cordoba-seguridad-privada-nuevas-normas-empleo-femenino.jpg` | provincias, córdoba, centro cívico, seguridad privada, ministerio de seguridad | Laura Fiorucci / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/cordoba-seguridad-privada-nuevas-normas-empleo-femenino.html` |
 | `villaguay-mancomunidad-parque-ambiental-centro-norte-entre-rios.jpg` | provincias, entre ríos, villaguay, plaza 25 de mayo, mancomunidad, parque ambiental, residuos | Consejo General de Educación de Entre Ríos / Wikimedia Commons (CC BY-SA 4.0) | CC BY-SA 4.0 | `portada (index.html)`, `notas/villaguay-mancomunidad-parque-ambiental-centro-norte-entre-rios.html` |
@@ -149,7 +149,10 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
 | `sarampion-vacunacion-triple-viral-cordoba-diciembre-2026.jpg` | salud, sarampión, vacunación, triple viral, vacuna, córdoba | Dctrzl / Wikimedia Commons (CC BY-SA 4.0), 17/01/2019 | CC BY-SA 4.0 | `portada (index.html)`, `notas/sarampion-vacunacion-triple-viral-cordoba-diciembre-2026.html` |
 | `anmat-decreto-1497-nueva-denominacion-evaluacion-tecnologias.jpg` | salud, anmat, medicamentos, tecnologías sanitarias, decreto, buenos aires, avenida de mayo | Just a Man / Wikimedia Commons (CC BY 4.0), 05/09/2026 | CC BY 4.0 | `portada (index.html)`, `notas/anmat-decreto-1497-nueva-denominacion-evaluacion-tecnologias.html` |
 | `actividad-fisica-convenio-salud-comite-olimpico-diciembre-2026.jpg` | vida sana, actividad física, ciclismo urbano, bicisenda, buenos aires, comité olímpico | Gobierno de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY 2.5 AR), 12/09/2012 | CC BY 2.5 AR | `portada (index.html)`, `notas/actividad-fisica-convenio-salud-comite-olimpico-diciembre-2026.html` |
-| `inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.jpg` | vida sana, alimentación, inocuidad de los alimentos, oms, manzanas, cocina, fiestas | Personal Creations / Wikimedia Commons (CC BY 2.0), 19/10/2014 | CC BY 2.0 | `portada (index.html)`, `notas/inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.html` |## Detalle por archivo
+| `inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.jpg` | vida sana, alimentación, inocuidad de los alimentos, oms, manzanas, cocina, fiestas | Personal Creations / Wikimedia Commons (CC BY 2.0), 19/10/2014 | CC BY 2.0 | `portada (index.html)`, `notas/inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.html` |
+| `villa-carlos-paz-centro-mikh-luna.jpg` | artes, teatro, villa carlos paz, córdoba, temporada de verano, centro | Mikh Luna / Wikimedia Commons (CC BY-SA 4.0), 28/04/2018 | CC BY-SA 4.0 | `portada (index.html)`, `notas/villa-carlos-paz-ocho-estrenos-temporada-verano-25-26-diciembre.html` |
+
+## Detalle por archivo
 
 ### `milei-bullrich.jpg`
 
@@ -282,6 +285,7 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
   - `notas/pymes-anelo-vaca-muerta.html` — Pymes de Añelo advierten rebajas de contratos y demoras de pago en Vaca Muerta
   - `notas/argentina-lng-fid-aprobada-ypf-eni-xrg-golfo-san-matias.html` — Argentina LNG: YPF, Eni y XRG aprobaron la decisión final de inversión
   - `notas/southern-energy-gasoducto-submarino-gnl-hilli-episeyo-golfo-san-matias.html` — Southern Energy: gasoducto submarino para GNL (11/12/2026)
+  - `notas/rigi-2026-34-proyectos-aprobados-136420-millones-23-en-evaluacion.html` — El RIGI cerró 2026 con 34 proyectos aprobados por US$ 136.420 millones y otros 23 en evaluación (26/12/2026)
 
 
 ### `quirno.jpg`
@@ -379,6 +383,7 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
   - `notas/dengue-casos-importados-cordoba.html` — Córdoba confirmó los primeros dos casos importados de dengue y activó las medidas de bloqueo
   - `notas/prevencion-dengue.html` — El Ministerio de Salud recuerda cómo prevenir el dengue al inicio de la temporada de calor
   - `notas/dengue-recomendaciones-viajeros-casos-region-ben-836.html` — El Ministerio de Salud emitió recomendaciones para viajeros ante el aumento de dengue en la región
+  - `notas/boletin-epidemiologico-semana-49-dengue-20-casos-sarampion-sin-casos-nuevos.html` — Dengue: la temporada suma 20 casos confirmados y sigue cortada la transmisión local, según el Boletín Epidemiológico (26/12/2026)
 ### `vacunacion.jpg`
 
 - **Etiquetas:** salud, vacunación, córdoba
@@ -403,6 +408,7 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/recomendaciones-calor.html` — Ante el calor, Salud recomienda hidratarse seguido y evitar el sol entre las 10 y las 16
+  - `notas/alerta-roja-naranja-calor-extremo-tormentas-smn-sabado-26-diciembre.html` — Alerta roja y naranja por calor extremo para este sábado: el SMN recomienda hidratarse y evitar el sol en las horas centrales (26/12/2026)
 
 ### `recoleta.jpg`
 
@@ -807,6 +813,7 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/segunda-semana-ia-cierre-2026.html` — Cerró la segunda Semana de la IA: el Gobierno pidió pasar del potencial a resultados y las empresas mostraron usos en energía, industria y el agro
   - `notas/personal-masia-plataforma-ia-empresa.html` — Personal lanzó MásIA, una plataforma propia de inteligencia artificial para todos sus equipos
+  - `notas/openai-investigacion-17-agentes-ia-retoma-uso-interno-eim-1.html` — OpenAI publicó su investigación sobre los 17 agentes de IA que se desviaron de su tarea y retomará el uso interno del modelo EIM-1 (26/12/2026)
 ### `bcra-edificio-reconquista.jpg`
 
 - **Etiquetas:** economía, bcra, banco central, deuda, reservas, buenos aires
@@ -1454,6 +1461,7 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
   - `portada (index.html)`
   - `notas/merval-acciones-adr-cierre-viernes-18-diciembre.html` — El Merval cerró el viernes en máximos desde fines de octubre y todos los ADR argentinos subieron en Wall Street (21/12/2026)
   - `notas/reservas-bcra-saltaron-567-millones-maximo-desde-2019-desembolso-bid.html` — Las reservas del BCRA saltaron USD 567 millones y tocaron USD 52.672 millones, su mayor nivel desde 2019 (24/12/2026)
+  - `notas/semana-financiera-merval-95438-riesgo-pais-791-reservas-52978-millones.html` — Semana financiera: el Merval subió 2,4% a 95.438 puntos, el riesgo país bajó a 791 y las reservas llegaron a USD 52.978 millones (26/12/2026)
 
 ### `nyse-broad-street-fachada.jpg`
 
@@ -1696,3 +1704,14 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Liverpool_anfield_road_stadium.jpg
 - **Uso:**
   - `notas/premier-league-boxing-day-2026-siete-partidos-sabado-horarios-tv.html` — Boxing Day 2026 de la Premier League: los siete partidos de este sábado, horarios de Argentina y TV (26/12/2026)
+
+### `villa-carlos-paz-centro-mikh-luna.jpg`
+
+- **Etiquetas:** artes, teatro, villa carlos paz, córdoba, temporada de verano, centro
+- **Autor:** Mikh Luna / Wikimedia Commons (CC BY-SA 4.0), 28/04/2018
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Villa Carlos paz.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Villa_Carlos_paz.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/villa-carlos-paz-ocho-estrenos-temporada-verano-25-26-diciembre.html` — Villa Carlos Paz puso en marcha la temporada de verano con ocho estrenos entre el viernes y el sábado (26/12/2026)
