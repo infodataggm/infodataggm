@@ -1686,3 +1686,13 @@ Total: **132** imágenes catalogadas. Actualizado el 25 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/nba-navidad-2026-cinco-partidos-horarios-argentina-tv.html` — NBA en Navidad 2026: los cinco partidos de este viernes, horarios de Argentina y dónde verlos (25/12/2026)
+
+### `premier-league-boxing-day-anfield-2026.jpg`
+
+- **Etiquetas:** deportes, fútbol, premier league, boxing day, inglaterra, estadio, anfield
+- **Autor:** Arne Müseler / Wikimedia Commons (CC BY-SA 3.0 de)
+- **Licencia:** CC BY-SA 3.0 de
+- **Origen:** File:Liverpool_anfield_road_stadium.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Liverpool_anfield_road_stadium.jpg
+- **Uso:**
+  - `notas/premier-league-boxing-day-2026-siete-partidos-sabado-horarios-tv.html` — Boxing Day 2026 de la Premier League: los siete partidos de este sábado, horarios de Argentina y TV (26/12/2026)
