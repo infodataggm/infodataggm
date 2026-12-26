@@ -1891,3 +1891,58 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/belgrano-river-trofeo-de-campeones-kempes-sabado-19-1930-entradas.html`
+
+### `festival-doma-folklore-jesus-maria.jpg`
+
+- **Etiquetas:** córdoba, jesús maría, festival, doma, folklore
+- **Autor:** Maria Jose Malnis / Wikimedia Commons (CC BY-SA 2.0)
+- **Licencia:** CC BY-SA 2.0
+- **Origen:** File:Festival de la Doma y el Folklore Jesus María.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-presento-festival-jesus-maria-2027-once-noches-60-artistas.html`
+
+### `jefatura-policia-provincia-cordoba.jpg`
+
+- **Etiquetas:** córdoba, policía, seguridad, jefatura
+- **Autor:** Policiacbaof / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Jefatura de Policía de Córdoba.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Jefatura_de_Polic%C3%ADa_de_C%C3%B3rdoba.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-772-nuevos-policias-bono-300-mil-llaryora-homicidios-menor-nivel-20-anos.html`
+
+### `pabellon-argentina-universidad-nacional-cordoba.jpg`
+
+- **Etiquetas:** córdoba, universidad nacional de córdoba, ciencia, investigación
+- **Autor:** Alakasam. / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Pabellón Argentina - UNC-01.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Pabell%C3%B3n_Argentina_-_UNC-01.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-ciencia-en-empresas-100-investigadores-40-cargos-ceprocor.html`
+
+### `la-canada-ciudad-cordoba.jpg`
+
+- **Etiquetas:** córdoba, la cañada, ciudad, obra pública
+- **Autor:** Alakasam. / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:La Cañada de Córdoba 2010-08-23 01.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:La_Ca%C3%B1ada_de_C%C3%B3rdoba_2010-08-23_01.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-6257-millones-viviendas-cordon-cuneta-35-localidades-llaryora.html`
+
+### `cabildo-ciudad-cordoba.jpg`
+
+- **Etiquetas:** córdoba, cabildo, provincia, impuestos
+- **Autor:** Pablo D. Flores / Wikimedia Commons (CC BY-SA 2.5)
+- **Licencia:** CC BY-SA 2.5
+- **Origen:** File:Cabildo de Córdoba, Argentina.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Cabildo_de_C%C3%B3rdoba,_Argentina.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/sellos-propuesta-nacion-provincias-cordoba.html`
