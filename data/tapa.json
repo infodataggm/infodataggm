@@ -6,9 +6,9 @@
     "kicker": "Consumo minorista",
     "titulo": "Navidad 2026: las ventas minoristas pyme crecieron apenas 0,1% y el ticket promedio fue de $65.173",
     "bajada": "Según el relevamiento nacional de la CAME, el 87% de los comercios aplicó promociones y cuotas con tarjeta para sostener la demanda. Perfumería lideró las subas (+8,6%) y electrónica registró la mayor caída (-6,1%).",
-    "imagen": "img/ventas-navidad-2026-comercio-jugueterias.jpg",
-    "alt": "Comercios minoristas en la intersección de calle Florida y avenida Corrientes en la Ciudad de Buenos Aires",
-    "credito": "Comercios minoristas en el centro porteño. Foto: Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0)."
+    "imagen": "img/calle-florida-buenos-aires-compras.jpg",
+    "alt": "Peatonal de la calle Florida, en el centro de la Ciudad de Buenos Aires, con comercios y gente caminando",
+    "credito": "Calle Florida, en el centro porteño, uno de los principales corredores comerciales. Imagen de archivo. Foto: Gobierno de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY 2.5 AR)."
   },
   "secundarias": [
     {
@@ -17,9 +17,9 @@
       "kicker": "Congreso nacional",
       "titulo": "Balance parlamentario 2026: el Gobierno aprobó sus leyes clave sin usar el veto presidencial",
       "bajada": "A diferencia de 2025, cuando recurrió siete veces al veto, el oficialismo cerró el año legislativo con la sanción del Presupuesto 2027, el Súper RIGI, la reforma laboral y la suspensión de las PASO gracias a acuerdos con bloques dialoguistas y gobernadores.",
-      "imagen": "img/congreso.jpg",
-      "alt": "Fachada del Palacio del Congreso de la Nación Argentina en la Ciudad de Buenos Aires",
-      "credito": "Palacio del Congreso de la Nación, en Buenos Aires. Foto: Ezarate / Wikimedia Commons (CC BY-SA 4.0)."
+      "imagen": "img/senado-recinto-congreso-nacion.jpg",
+      "alt": "Recinto del Senado de la Nación Argentina, en el Congreso",
+      "credito": "Recinto del Senado de la Nación, en el Congreso. Imagen de archivo. Foto: Administración Nacional de la Seguridad Social / Wikimedia Commons (CC BY-SA 2.0)."
     },
     {
       "slug": "cordoba-tormenta-granizo-corte-luz-masivo-epec-alerta-naranja",
@@ -27,9 +27,9 @@
       "kicker": "Córdoba",
       "titulo": "Tormenta, granizo y corte masivo de luz en Córdoba: Epec explicó la falla en alta tensión",
       "bajada": "Tras una noche de Navidad con ráfagas de hasta 125 km/h en Mina Clavero y granizo en Traslasierra y Alta Gracia, una actuación por mínima frecuencia dejó sin suministro a más de cuarenta barrios de la capital antes de la reposición paulatina.",
-      "imagen": "img/tormenta-cordoba.jpg",
-      "alt": "Cielo cubierto por una tormenta eléctrica sobre la provincia de Córdoba",
-      "credito": "Tormenta sobre la provincia de Córdoba. Foto: Nahuel Patiño / Wikimedia Commons (CC BY 2.0)."
+      "imagen": "img/lineas-alta-tension-el-chocon.jpg",
+      "alt": "Líneas de alta tensión en El Chocón, con torres eléctricas sobre el terreno",
+      "credito": "Líneas de alta tensión en El Chocón. Imagen de archivo. Foto: miroab / Wikimedia Commons (CC BY-SA 2.0)."
     }
   ],
   "abajo": [
@@ -39,9 +39,9 @@
       "kicker": "Guerra en Ucrania",
       "titulo": "Terminó la tregua navideña de 48 horas entre Rusia y Ucrania con acusaciones cruzadas de violaciones",
       "bajada": "La primera de las tres pausas festivas acordadas cerró sin ataques a gran escala, pero Moscú denunció 3.556 incumplimientos y las autoridades de Donetsk reportaron 13 bombardeos rusos con dos muertos. La próxima tregua regirá en Año Nuevo.",
-      "imagen": "img/rutte-zelenski.jpg",
-      "alt": "El presidente de Ucrania Volodímir Zelenski junto al secretario general de la OTAN Mark Rutte",
-      "credito": "Volodímir Zelenski junto a Mark Rutte en un encuentro bilateral. Foto: Vinnytsia Oblast State Administration / Wikimedia Commons (CC BY 4.0)."
+      "imagen": "img/kiev-vista-rio-dnipro.jpg",
+      "alt": "Vista de la ciudad de Kiev y del río Dnipró, en Ucrania",
+      "credito": "Vista de Kiev y del río Dnipró, en Ucrania. Imagen de archivo. Foto: Anton Zelenov / Wikimedia Commons (CC BY-SA 3.0)."
     },
     {
       "slug": "premier-league-boxing-day-2026-siete-partidos-sabado-horarios-tv",
@@ -61,9 +61,9 @@
       "kicker": "Consumo minorista",
       "titulo": "Navidad 2026: las ventas minoristas pyme crecieron apenas 0,1% y el ticket promedio fue de $65.173",
       "bajada": "Según el relevamiento nacional de la CAME, el 87% de los comercios aplicó promociones y cuotas con tarjeta para sostener la demanda. Perfumería lideró las subas (+8,6%) y electrónica registró la mayor caída (-6,1%).",
-      "imagen": "img/ventas-navidad-2026-comercio-jugueterias.jpg",
-      "alt": "Comercios minoristas en la intersección de calle Florida y avenida Corrientes en la Ciudad de Buenos Aires",
-      "credito": "Comercios minoristas en el centro porteño. Foto: Horacio Cambeiro / Wikimedia Commons (CC BY-SA 4.0)."
+      "imagen": "img/calle-florida-buenos-aires-compras.jpg",
+      "alt": "Peatonal de la calle Florida, en el centro de la Ciudad de Buenos Aires, con comercios y gente caminando",
+      "credito": "Calle Florida, en el centro porteño, uno de los principales corredores comerciales. Imagen de archivo. Foto: Gobierno de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY 2.5 AR)."
     },
     {
       "slug": "balance-congreso-2026-milei-proyectos-clave-sin-vetos-alianzas",
@@ -71,9 +71,9 @@
       "kicker": "Congreso nacional",
       "titulo": "Balance parlamentario 2026: el Gobierno aprobó sus leyes clave sin usar el veto presidencial",
       "bajada": "A diferencia de 2025, cuando recurrió siete veces al veto, el oficialismo cerró el año legislativo con la sanción del Presupuesto 2027, el Súper RIGI, la reforma laboral y la suspensión de las PASO gracias a acuerdos con bloques dialoguistas y gobernadores.",
-      "imagen": "img/congreso.jpg",
-      "alt": "Fachada del Palacio del Congreso de la Nación Argentina en la Ciudad de Buenos Aires",
-      "credito": "Palacio del Congreso de la Nación, en Buenos Aires. Foto: Ezarate / Wikimedia Commons (CC BY-SA 4.0)."
+      "imagen": "img/senado-recinto-congreso-nacion.jpg",
+      "alt": "Recinto del Senado de la Nación Argentina, en el Congreso",
+      "credito": "Recinto del Senado de la Nación, en el Congreso. Imagen de archivo. Foto: Administración Nacional de la Seguridad Social / Wikimedia Commons (CC BY-SA 2.0)."
     },
     {
       "slug": "cordoba-tormenta-granizo-corte-luz-masivo-epec-alerta-naranja",
@@ -81,9 +81,9 @@
       "kicker": "Córdoba",
       "titulo": "Tormenta, granizo y corte masivo de luz en Córdoba: Epec explicó la falla en alta tensión",
       "bajada": "Tras una noche de Navidad con ráfagas de hasta 125 km/h en Mina Clavero y granizo en Traslasierra y Alta Gracia, una actuación por mínima frecuencia dejó sin suministro a más de cuarenta barrios de la capital antes de la reposición paulatina.",
-      "imagen": "img/tormenta-cordoba.jpg",
-      "alt": "Cielo cubierto por una tormenta eléctrica sobre la provincia de Córdoba",
-      "credito": "Tormenta sobre la provincia de Córdoba. Foto: Nahuel Patiño / Wikimedia Commons (CC BY 2.0)."
+      "imagen": "img/lineas-alta-tension-el-chocon.jpg",
+      "alt": "Líneas de alta tensión en El Chocón, con torres eléctricas sobre el terreno",
+      "credito": "Líneas de alta tensión en El Chocón. Imagen de archivo. Foto: miroab / Wikimedia Commons (CC BY-SA 2.0)."
     },
     {
       "slug": "rusia-ucrania-finalizo-tregua-navidad-48-horas-acusaciones-cruzadas",
@@ -91,9 +91,9 @@
       "kicker": "Guerra en Ucrania",
       "titulo": "Terminó la tregua navideña de 48 horas entre Rusia y Ucrania con acusaciones cruzadas de violaciones",
       "bajada": "La primera de las tres pausas festivas acordadas cerró sin ataques a gran escala, pero Moscú denunció 3.556 incumplimientos y las autoridades de Donetsk reportaron 13 bombardeos rusos con dos muertos. La próxima tregua regirá en Año Nuevo.",
-      "imagen": "img/rutte-zelenski.jpg",
-      "alt": "El presidente de Ucrania Volodímir Zelenski junto al secretario general de la OTAN Mark Rutte",
-      "credito": "Volodímir Zelenski junto a Mark Rutte en un encuentro bilateral. Foto: Vinnytsia Oblast State Administration / Wikimedia Commons (CC BY 4.0)."
+      "imagen": "img/kiev-vista-rio-dnipro.jpg",
+      "alt": "Vista de la ciudad de Kiev y del río Dnipró, en Ucrania",
+      "credito": "Vista de Kiev y del río Dnipró, en Ucrania. Imagen de archivo. Foto: Anton Zelenov / Wikimedia Commons (CC BY-SA 3.0)."
     },
     {
       "slug": "premier-league-boxing-day-2026-siete-partidos-sabado-horarios-tv",
@@ -115,9 +115,9 @@
         "kicker": "Sistema financiero",
         "titulo": "El BCRA dio marcha atrás y dispuso asueto bancario para el 31 de diciembre",
         "bajada": "Mediante el Comunicado N° 51247, el Banco Central otorgó asueto a su personal e invitó a las entidades financieras, que ya confirmaron su adhesión. El último día hábil presencial será el miércoles 30.",
-        "imagen": "img/bcra-edificio-reconquista.jpg",
-        "alt": "Fachada del Banco Central de la República Argentina en la calle Reconquista, Ciudad de Buenos Aires",
-        "credito": "Sede central del Banco Central de la República Argentina, en la ciudad de Buenos Aires."
+        "imagen": "img/bcra-fachada-reloj-buenos-aires.jpg",
+        "alt": "Fachada del Banco Central de la República Argentina, con su reloj, en la Ciudad de Buenos Aires",
+        "credito": "Fachada del Banco Central de la República Argentina, en Buenos Aires. Imagen de archivo. Foto: Diana2803 / Wikimedia Commons (CC BY-SA 3.0)."
       },
       {
         "slug": "cordoba-ventas-navidad-2026-subieron-unidades-cayo-rentabilidad",

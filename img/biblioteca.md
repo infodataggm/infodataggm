@@ -1715,3 +1715,179 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/villa-carlos-paz-ocho-estrenos-temporada-verano-25-26-diciembre.html` — Villa Carlos Paz puso en marcha la temporada de verano con ocho estrenos entre el viernes y el sábado (26/12/2026)
+
+### `calle-florida-buenos-aires-compras.jpg`
+
+- **Etiquetas:** consumo, comercio, calle florida, buenos aires, navidad
+- **Autor:** Gobierno de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY 2.5 AR)
+- **Licencia:** CC BY 2.5 AR
+- **Origen:** File:Calle Florida, Buenos Aires.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Calle_Florida,_Buenos_Aires.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/came-ventas-navidad-2026-subieron-01-ticket-promedio-65173.html`
+
+### `kiev-vista-rio-dnipro.jpg`
+
+- **Etiquetas:** mundo, ucrania, kiev, rusia, guerra
+- **Autor:** Anton Zelenov / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:View to Kiev.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:View_to_Kiev.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/rusia-ucrania-finalizo-tregua-navidad-48-horas-acusaciones-cruzadas.html`
+
+### `bcra-fachada-reloj-buenos-aires.jpg`
+
+- **Etiquetas:** bcra, banco central, bancos, buenos aires, sistema financiero
+- **Autor:** Diana2803 / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Banco Central argentina.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Banco_Central_argentina.JPG
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/bcra-asueto-bancario-31-diciembre-funcionamiento-fin-de-anio.html`
+
+### `antigua-sede-bolsa-comercio-buenos-aires.jpg`
+
+- **Etiquetas:** mercados, bolsa de comercio, merval, buenos aires
+- **Autor:** Danielsantiago9128 / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Antigua sede de la Bolsa de Comercio 3..JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Antigua_sede_de_la_Bolsa_de_Comercio_3..JPG
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/semana-financiera-merval-95438-riesgo-pais-791-reservas-52978-millones.html`
+
+### `senado-recinto-congreso-nacion.jpg`
+
+- **Etiquetas:** congreso, senado, politica, parlamento
+- **Autor:** Administración Nacional de la Seguridad Social / Wikimedia Commons (CC BY-SA 2.0)
+- **Licencia:** CC BY-SA 2.0
+- **Origen:** File:Argentine Senate chamber 2.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Argentine_Senate_chamber_2.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/balance-congreso-2026-milei-proyectos-clave-sin-vetos-alianzas.html`
+
+### `lineas-alta-tension-el-chocon.jpg`
+
+- **Etiquetas:** energia, alta tension, electricidad, epec, cordoba
+- **Autor:** miroab / Wikimedia Commons (CC BY-SA 2.0)
+- **Licencia:** CC BY-SA 2.0
+- **Origen:** File:43-El Chocón.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:43-El_Choc%C3%B3n.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-tormenta-granizo-corte-luz-masivo-epec-alerta-naranja.html`
+
+### `planta-nrg-argentina.jpg`
+
+- **Etiquetas:** rigi, inversiones, industria, energia, negocios
+- **Autor:** NRG Argentina / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:NRG-Argentina-01.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:NRG-Argentina-01.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/rigi-2026-34-proyectos-aprobados-136420-millones-23-en-evaluacion.html`
+
+### `cern-datacenter-servidores.jpg`
+
+- **Etiquetas:** tecnologia, inteligencia artificial, servidores, centro de datos
+- **Autor:** Hugovanmeijeren / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Cern datacenter.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Cern_datacenter.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/openai-investigacion-17-agentes-ia-retoma-uso-interno-eim-1.html`
+
+### `microscopio-laboratorio.jpg`
+
+- **Etiquetas:** salud, laboratorio, dengue, epidemiologia
+- **Autor:** Rama / Wikimedia Commons (CC BY-SA 2.0 FR)
+- **Licencia:** CC BY-SA 2.0 FR
+- **Origen:** File:Loupe-binoculaire-p1030891.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Loupe-binoculaire-p1030891.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/boletin-epidemiologico-semana-49-dengue-20-casos-sarampion-sin-casos-nuevos.html`
+
+### `termometro-infrarrojo-calor.jpg`
+
+- **Etiquetas:** vida sana, calor, temperatura, alerta
+- **Autor:** Hedwig Storch / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:1024 Pyrometer-8445.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:1024_Pyrometer-8445.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/alerta-roja-naranja-calor-extremo-tormentas-smn-sabado-26-diciembre.html`
+
+### `adultos-mayores-banco-plaza.jpg`
+
+- **Etiquetas:** cordoba, jubilados, adultos mayores, provincias
+- **Autor:** Tomas Castelazo / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Old man and tourists.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Old_man_and_tourists.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-plan-reparacion-jubilados-minima-1-millon-aportes-6-aguinaldo-bono-100-mil.html`
+
+### `banderas-sede-naciones-unidas.jpg`
+
+- **Etiquetas:** mundo, onu, naciones unidas, nueva york
+- **Autor:** Aotearoa / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:UN Members Flags2.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:UN_Members_Flags2.JPG
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/onu-undecima-votacion-sin-secretario-general-grynspan-nusseibeh-grossi-interino.html`
+
+### `legislatura-cordoba-fachada.jpg`
+
+- **Etiquetas:** cordoba, legislatura, politica, reforma electoral
+- **Autor:** Venteveo / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:544 legislatura provincial.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:544_legislatura_provincial.JPG
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/cordoba-reforma-electoral-llaryora-oposicion-unicameral.html`
+
+### `elecciones-legislativas-2025-carteles.jpg`
+
+- **Etiquetas:** politica, elecciones, paso, diputados
+- **Autor:** Iro Bosero / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Elecciones legislativas 2025 - Argentina 01.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Elecciones_legislativas_2025_-_Argentina_01.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/diputados-sanciono-suspension-paso-2027-ficha-limpia-biocombustibles-media-sancion-ley-malvinas.html`
+
+### `palacio-hacienda-hall-entrada.jpg`
+
+- **Etiquetas:** economia, resultado fiscal, ministerio de economia, palacio de hacienda
+- **Autor:** Ministerio de Economía / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Hall de entrada del Palacio de Hacienda.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Hall_de_entrada_del_Palacio_de_Hacienda.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/resultado-fiscal-noviembre-2026-superavit-financiero.html`
+
+### `estadio-kempes-interior-2011.jpg`
+
+- **Etiquetas:** deportes, futbol, kempes, cordoba
+- **Autor:** Facundo Roca / Wikimedia Commons (CC BY 2.0)
+- **Licencia:** CC BY 2.0
+- **Origen:** File:Estadio Mario Alberto Kempes 2011-06-26.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Estadio_Mario_Alberto_Kempes_2011-06-26.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/belgrano-river-trofeo-de-campeones-kempes-sabado-19-1930-entradas.html`
