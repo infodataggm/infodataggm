@@ -1946,3 +1946,122 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/sellos-propuesta-nacion-provincias-cordoba.html`
+
+### `dolares-estadounidenses-fajos.jpg`
+
+- **Etiquetas:** dólar, billetes, cambio, mercados
+- **Autor:** Nesnad / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:American dollar in stacks Tokyo area - Jan 2020.jpeg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:American_dollar_in_stacks_Tokyo_area_-_Jan_2020.jpeg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/bcra-compra-65-millones-mayor-de-diciembre-reservas-49322-riesgo-pais-911.html`
+
+### `puerto-buenos-aires-contenedores.jpg`
+
+- **Etiquetas:** puerto, buenos aires, exportaciones, liquidación, mercados
+- **Autor:** autor desconocido / Wikimedia Commons (CC BY 2.5 AR)
+- **Licencia:** CC BY 2.5 AR
+- **Origen:** File:Puerto de Buenos Aires, Argentina.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Puerto_de_Buenos_Aires,_Argentina.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/mercados-riesgo-pais-951-lunes-7-diciembre.html`
+
+### `bcra-fachada-superior-buenos-aires.jpg`
+
+- **Etiquetas:** bcra, banco central, buenos aires, fachada
+- **Autor:** Claudio Elias / Wikimedia Commons (dominio público)
+- **Licencia:** dominio público
+- **Origen:** File:BancoCentral023.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:BancoCentral023.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/bcra-compro-175-millones-mayor-compra-en-dos-meses-reservas-50248-dolar-1618.html`
+
+### `banco-nacion-casa-central-buenos-aires.jpg`
+
+- **Etiquetas:** banco nación, bancos, buenos aires, finanzas
+- **Autor:** Barcex / Wikimedia Commons (CC BY-SA 2.5)
+- **Licencia:** CC BY-SA 2.5
+- **Origen:** File:Buenos Aires-2672f-Banco de la Nación Argentina.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Buenos_Aires-2672f-Banco_de_la_Naci%C3%B3n_Argentina.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/bcra-cumplio-meta-anual-compras-17002-reservas-51574-riesgo-pais-832.html`
+
+### `billete-100-pesos-eva-peron.jpg`
+
+- **Etiquetas:** peso, billete, dólar, tipo de cambio
+- **Autor:** Wikimedia Commons / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:100 pesos eva peron 2022 a.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:100_pesos_eva_peron_2022_a.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/dolar-mayorista-record-1623-bcra-compro-38-millones-reservas.html`
+
+### `billete-500-pesos-belgrano-del-valle.jpg`
+
+- **Etiquetas:** peso, billete, dólar, tipo de cambio
+- **Autor:** Wikimedia Commons / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:500 pesos delvalle belgrano a.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:500_pesos_delvalle_belgrano_a.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/dolar-oficial-maximo-1655-bcra-sin-compras-reservas-49596-riesgo-pais-923.html`
+
+### `diagonal-norte-jacarandas-buenos-aires.jpg`
+
+- **Etiquetas:** microcentro, diagonal norte, buenos aires, economía
+- **Autor:** Galio / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Buenos Aires - San Nicolás - Diagonal Norte.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_San_Nicol%C3%A1s_-_Diagonal_Norte.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/rem-bcra-noviembre-2026-inflacion-31-1-pbi-0-6.html`
+
+### `bolsa-comercio-fachada-buenos-aires.jpg`
+
+- **Etiquetas:** bolsa, mercados, riesgo país, buenos aires
+- **Autor:** Uirauna / Wikimedia Commons (CC BY-SA 2.5)
+- **Licencia:** CC BY-SA 2.5
+- **Origen:** File:Bolsa de Comercio.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Bolsa_de_Comercio.JPG
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/riesgo-pais-971-bcra-tres-ruedas-sin-compras-reservas-49732-caputo-bessent.html`
+
+### `puerto-madero-dique-1-buenos-aires.jpg`
+
+- **Etiquetas:** puerto madero, buenos aires, finanzas, deuda
+- **Autor:** Gonzabar77 / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Dique 1 in Puerto Madero, Argentina.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Dique_1_in_Puerto_Madero,_Argentina.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/vencimiento-enero-caputo-fuentes-bcra.html`
+
+### `buque-portacontenedores-comercio-exterior.jpg`
+
+- **Etiquetas:** comercio exterior, exportaciones, balanza de pagos, contenedores
+- **Autor:** Keith Skipper / Wikimedia Commons (CC BY-SA 2.0)
+- **Licencia:** CC BY-SA 2.0
+- **Origen:** File:CSCL Globe arriving at Felixstowe, United Kingdom.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:CSCL_Globe_arriving_at_Felixstowe,_United_Kingdom.jpg
+- **Uso:**
+  - `notas/balanza-pagos-tercer-trimestre-2026-indec-superavit-790-millones.html`
+
+### `banco-provincia-buenos-aires-fachada.jpg`
+
+- **Etiquetas:** banco provincia, bancos, buenos aires, mercados
+- **Autor:** Claudio Elias / Wikimedia Commons (dominio público)
+- **Licencia:** dominio público
+- **Origen:** File:BcoProvinciaBA021.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:BcoProvinciaBA021.jpg
+- **Uso:**
+  - `notas/riesgo-pais-perforo-800-reservas-bcra-superaron-52000-millones.html`
