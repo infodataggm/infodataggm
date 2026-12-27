@@ -151,6 +151,11 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 | `actividad-fisica-convenio-salud-comite-olimpico-diciembre-2026.jpg` | vida sana, actividad física, ciclismo urbano, bicisenda, buenos aires, comité olímpico | Gobierno de la Ciudad de Buenos Aires / Wikimedia Commons (CC BY 2.5 AR), 12/09/2012 | CC BY 2.5 AR | `portada (index.html)`, `notas/actividad-fisica-convenio-salud-comite-olimpico-diciembre-2026.html` |
 | `inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.jpg` | vida sana, alimentación, inocuidad de los alimentos, oms, manzanas, cocina, fiestas | Personal Creations / Wikimedia Commons (CC BY 2.0), 19/10/2014 | CC BY 2.0 | `portada (index.html)`, `notas/inocuidad-alimentos-informe-oms-fiestas-diciembre-2026.html` |
 | `villa-carlos-paz-centro-mikh-luna.jpg` | artes, teatro, villa carlos paz, córdoba, temporada de verano, centro | Mikh Luna / Wikimedia Commons (CC BY-SA 4.0), 28/04/2018 | CC BY-SA 4.0 | `portada (index.html)`, `notas/villa-carlos-paz-ocho-estrenos-temporada-verano-25-26-diciembre.html` |
+| `rio-paraguay-ciudad-formosa.jpg` | provincias, formosa, río paraguay, litoral, crecida, inundaciones | Silviaanac / Wikimedia Commons (CC BY-SA 4.0), 04/11/2009 | CC BY-SA 4.0 | `notas/emergencia-litoral-crecida-rio-paraguay-clorinda-9-48-metros.html` |
+| `panorama-centro-cordoba-parque-naciones.jpg` | provincias, córdoba, ciudad de córdoba, centro, panorama, saneamiento | Sofocador / Wikimedia Commons (CC BY-SA 2.0), 06/02/2011 | CC BY-SA 2.0 | `notas/cordoba-nueva-estacion-camiones-atmosfericos-bajo-grande-cierre-pozo-san-vicente.html` |
+| `monedas-argentinas-esquina.jpg` | economía, salario mínimo, monedas, pesos, ingresos | Tuculet2017 / Wikimedia Commons (dominio público), 24/01/2012 | dominio público | `notas/salario-minimo-414200-enero-2027-prestacion-desempleo.html` |
+| `capitolio-nacional-cuba-la-habana.jpg` | mundo, cuba, la habana, capitolio, estados unidos | Antonio Hernández Mena / Wikimedia Commons (CC0), 21/01/2022 | CC0 | `notas/eeuu-aumenta-presion-cuba-buque-guerra-aviones-cisterna-florida.html` |
+| `estadio-river-plate-monumental-aereo.jpg` | deportes, river plate, estadio monumental, público, fútbol argentino | Fulviusbsas / Wikimedia Commons (CC BY-SA 4.0), 21/02/2013 | CC BY-SA 4.0 | `notas/river-club-mayor-promedio-publico-mundo-2026-cuarto-ano-transfermarkt.html` |
 
 ## Detalle por archivo
 
@@ -2065,3 +2070,53 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:BcoProvinciaBA021.jpg
 - **Uso:**
   - `notas/riesgo-pais-perforo-800-reservas-bcra-superaron-52000-millones.html`
+
+### `rio-paraguay-ciudad-formosa.jpg`
+
+- **Etiquetas:** provincias, formosa, río paraguay, litoral, crecida, inundaciones
+- **Autor:** Silviaanac / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Ciudad de Formosa 1.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Ciudad_de_Formosa_1.jpg
+- **Uso:**
+  - `notas/emergencia-litoral-crecida-rio-paraguay-clorinda-9-48-metros.html`
+
+### `panorama-centro-cordoba-parque-naciones.jpg`
+
+- **Etiquetas:** provincias, córdoba, ciudad de córdoba, centro, panorama, saneamiento
+- **Autor:** Sofocador / Wikimedia Commons (CC BY-SA 2.0)
+- **Licencia:** CC BY-SA 2.0
+- **Origen:** File:Panorama del centro de Córdoba desde Parque de las naciones 2011-02-06.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Panorama_del_centro_de_C%C3%B3rdoba_desde_Parque_de_las_naciones_2011-02-06.jpg
+- **Uso:**
+  - `notas/cordoba-nueva-estacion-camiones-atmosfericos-bajo-grande-cierre-pozo-san-vicente.html`
+
+### `monedas-argentinas-esquina.jpg`
+
+- **Etiquetas:** economía, salario mínimo, monedas, pesos, ingresos
+- **Autor:** Tuculet2017 / Wikimedia Commons (dominio público)
+- **Licencia:** dominio público
+- **Origen:** File:Monedas argentinas Esquina.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Monedas_argentinas_Esquina.jpg
+- **Uso:**
+  - `notas/salario-minimo-414200-enero-2027-prestacion-desempleo.html`
+
+### `capitolio-nacional-cuba-la-habana.jpg`
+
+- **Etiquetas:** mundo, cuba, la habana, capitolio, estados unidos
+- **Autor:** Antonio Hernández Mena / Wikimedia Commons (CC0)
+- **Licencia:** CC0
+- **Origen:** File:Capitolio Nacional de Cuba (La Habana).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Capitolio_Nacional_de_Cuba_(La_Habana).jpg
+- **Uso:**
+  - `notas/eeuu-aumenta-presion-cuba-buque-guerra-aviones-cisterna-florida.html`
+
+### `estadio-river-plate-monumental-aereo.jpg`
+
+- **Etiquetas:** deportes, river plate, estadio monumental, público, fútbol argentino
+- **Autor:** Fulviusbsas / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:RiverPlateStadium.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:RiverPlateStadium.jpg
+- **Uso:**
+  - `notas/river-club-mayor-promedio-publico-mundo-2026-cuarto-ano-transfermarkt.html`
