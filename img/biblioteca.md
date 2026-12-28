@@ -156,6 +156,11 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 | `monedas-argentinas-esquina.jpg` | economía, salario mínimo, monedas, pesos, ingresos | Tuculet2017 / Wikimedia Commons (dominio público), 24/01/2012 | dominio público | `notas/salario-minimo-414200-enero-2027-prestacion-desempleo.html` |
 | `capitolio-nacional-cuba-la-habana.jpg` | mundo, cuba, la habana, capitolio, estados unidos | Antonio Hernández Mena / Wikimedia Commons (CC0), 21/01/2022 | CC0 | `notas/eeuu-aumenta-presion-cuba-buque-guerra-aviones-cisterna-florida.html` |
 | `estadio-river-plate-monumental-aereo.jpg` | deportes, river plate, estadio monumental, público, fútbol argentino | Fulviusbsas / Wikimedia Commons (CC BY-SA 4.0), 21/02/2013 | CC BY-SA 4.0 | `notas/river-club-mayor-promedio-publico-mundo-2026-cuarto-ano-transfermarkt.html` |
+| `centro-habana-vedado-la-habana.jpg` | mundo, cuba, la habana, centro habana, vedado, estados unidos | Azath05 / Wikimedia Commons (CC BY-SA 4.0), 28/10/2014 | CC BY-SA 4.0 | `notas/estados-unidos-ataque-precision-cuba-la-habana-trump-programa-drones.html` |
+| `skyline-cordoba-torre-elysee-nueva-cordoba.jpg` | provincias, córdoba, ciudad de córdoba, skyline, salarios, empleo privado | Alakasam. / Wikimedia Commons (CC BY-SA 3.0), 25/09/2009 | CC BY-SA 3.0 | `notas/cordoba-salarios-privados-formales-cayeron-1-8-real-politikon-chaco-oede.html` |
+| `billete-1000-pesos-moneda-nacional-1964.jpg` | economía, monotributo, arca, impuestos, billetes, pesos | Casa de Moneda de Argentina / Wikimedia Commons (dominio público), 1964 | dominio público | `notas/arca-devolucion-cuota-impositiva-monotributo-marzo-2027-debito-automatico.html` |
+| `rio-parana-puerto-corrientes.jpg` | provincias, corrientes, río paraná, puerto, litoral, inundaciones | rodoluca / Wikimedia Commons (CC BY-SA 3.0), 30/10/2010 | CC BY-SA 3.0 | `notas/inundaciones-litoral-18141-afectados-chaco-4664-crecida-parana-paraguay.html` |
+| `cancha-basquet-club-harrods-gath-chaves.jpg` | deportes, básquet, liga nacional, cancha, atenás, córdoba | Tinchomas86 / Wikimedia Commons (CC BY-SA 3.0), 22/03/2012 | CC BY-SA 3.0 | `notas/atenas-vencio-78-69-independiente-oliva-liga-nacional-quinta-victoria-seguida.html` |
 
 ## Detalle por archivo
 
@@ -2120,3 +2125,53 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:RiverPlateStadium.jpg
 - **Uso:**
   - `notas/river-club-mayor-promedio-publico-mundo-2026-cuarto-ano-transfermarkt.html`
+
+### `centro-habana-vedado-la-habana.jpg`
+
+- **Etiquetas:** mundo, cuba, la habana, centro habana, vedado, estados unidos
+- **Autor:** Azath05 / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Centro Habana & Vedado.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Centro_Habana_%26_Vedado.jpg
+- **Uso:**
+  - `notas/estados-unidos-ataque-precision-cuba-la-habana-trump-programa-drones.html`
+
+### `skyline-cordoba-torre-elysee-nueva-cordoba.jpg`
+
+- **Etiquetas:** provincias, córdoba, ciudad de córdoba, skyline, salarios, empleo privado
+- **Autor:** Alakasam. / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Skyline de Córdoba 2009-09-25 01.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Skyline_de_C%C3%B3rdoba_2009-09-25_01.jpg
+- **Uso:**
+  - `notas/cordoba-salarios-privados-formales-cayeron-1-8-real-politikon-chaco-oede.html`
+
+### `billete-1000-pesos-moneda-nacional-1964.jpg`
+
+- **Etiquetas:** economía, monotributo, arca, impuestos, billetes, pesos
+- **Autor:** Casa de Moneda de Argentina / Wikimedia Commons (dominio público)
+- **Licencia:** dominio público
+- **Origen:** File:1000 peso Moneda Nacional 1964 A.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:1000_peso_Moneda_Nacional_1964_A.jpg
+- **Uso:**
+  - `notas/arca-devolucion-cuota-impositiva-monotributo-marzo-2027-debito-automatico.html`
+
+### `rio-parana-puerto-corrientes.jpg`
+
+- **Etiquetas:** provincias, corrientes, río paraná, puerto, litoral, inundaciones
+- **Autor:** rodoluca / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Río Paraná, puerto de Corrientes, Corrientes, Argentina - panoramio.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:R%C3%ADo_Paran%C3%A1,_puerto_de_Corrientes,_Corrientes,_Argentina_-_panoramio.jpg
+- **Uso:**
+  - `notas/inundaciones-litoral-18141-afectados-chaco-4664-crecida-parana-paraguay.html`
+
+### `cancha-basquet-club-harrods-gath-chaves.jpg`
+
+- **Etiquetas:** deportes, básquet, liga nacional, cancha, atenás, córdoba
+- **Autor:** Tinchomas86 / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Basquet 1.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Basquet_1.JPG
+- **Uso:**
+  - `notas/atenas-vencio-78-69-independiente-oliva-liga-nacional-quinta-victoria-seguida.html`
