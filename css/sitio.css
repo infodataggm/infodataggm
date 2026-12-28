@@ -150,6 +150,15 @@
       flex: none;
     }
     .wordmark .ggm { color: var(--navy); letter-spacing: -0.05em; }
+    .wordmark .wordmark-badge-3d {
+      flex: none;
+      display: block;
+      width: 0.95em;
+      height: 0.95em;
+      border-radius: 0.2em;
+      margin-right: 0.28em;
+      box-shadow: 0 0 0 1px rgba(6, 24, 39, .10);
+    }
     .tagline {
       margin-top: 8px;
       font-size: 13px;
