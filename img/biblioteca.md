@@ -161,6 +161,11 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 | `billete-1000-pesos-moneda-nacional-1964.jpg` | economía, monotributo, arca, impuestos, billetes, pesos | Casa de Moneda de Argentina / Wikimedia Commons (dominio público), 1964 | dominio público | `notas/arca-devolucion-cuota-impositiva-monotributo-marzo-2027-debito-automatico.html` |
 | `rio-parana-puerto-corrientes.jpg` | provincias, corrientes, río paraná, puerto, litoral, inundaciones | rodoluca / Wikimedia Commons (CC BY-SA 3.0), 30/10/2010 | CC BY-SA 3.0 | `notas/inundaciones-litoral-18141-afectados-chaco-4664-crecida-parana-paraguay.html` |
 | `cancha-basquet-club-harrods-gath-chaves.jpg` | deportes, básquet, liga nacional, cancha, atenás, córdoba | Tinchomas86 / Wikimedia Commons (CC BY-SA 3.0), 22/03/2012 | CC BY-SA 3.0 | `notas/atenas-vencio-78-69-independiente-oliva-liga-nacional-quinta-victoria-seguida.html` |
+| `embajada-estados-unidos-la-habana-bandera.jpg` | mundo, cuba, la habana, estados unidos, embajada | U.S. Department of State / Wikimedia Commons (dominio público), 22/03/2016 | dominio público | `notas/cuba-rompe-relaciones-estados-unidos-consejo-seguridad-onu.html` |
+| `medidores-electricidad-kos-grecia.jpg` | economía, energía, luz, electricidad, medidores, tarifas | Asurnipal / Wikimedia Commons (CC BY-SA 4.0), 17/12/2019 | CC BY-SA 4.0 | `notas/decreto-1541-subsidios-luz-gas-2027-bonificacion-25.html` |
+| `plaza-principal-dean-funes-cordoba.jpg` | provincias, córdoba, deán funes, plaza, norte de córdoba | Cmontesvn / Wikimedia Commons (CC BY-SA 4.0), 17/10/2014 | CC BY-SA 4.0 | `notas/cordoba-asistencia-temporal-norte-villa-maria-rio-seco-laspiur.html` |
+| `palm-beach-florida-vista-aerea-puerto.jpg` | política, florida, palm beach, estados unidos | Quintin Soloviev / Wikimedia Commons (CC BY 4.0), 07/12/2026 | CC BY 4.0 | `notas/milei-florida-cena-escudo-americas-trump-cuba.html` |
+| `patio-olmos-cordoba-plaza-2011.jpg` | negocios, consumo, córdoba, patio olmos, shoppings | Jarod Burns / Wikimedia Commons (CC BY-SA 2.0), 22/12/2011 | CC BY-SA 2.0 | `notas/consumo-octubre-2026-indec-supermercados-mayoristas-shoppings.html` |
 
 ## Detalle por archivo
 
@@ -2175,3 +2180,53 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Basquet_1.JPG
 - **Uso:**
   - `notas/atenas-vencio-78-69-independiente-oliva-liga-nacional-quinta-victoria-seguida.html`
+
+### `embajada-estados-unidos-la-habana-bandera.jpg`
+
+- **Etiquetas:** mundo, cuba, la habana, estados unidos, embajada
+- **Autor:** U.S. Department of State / Wikimedia Commons (dominio público)
+- **Licencia:** dominio público
+- **Origen:** File:U.S. Flag Flaps Outside U.S. Embassy in Havana, Cuba (25998479275).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:U.S._Flag_Flaps_Outside_U.S._Embassy_in_Havana,_Cuba_(25998479275).jpg
+- **Uso:**
+  - `notas/cuba-rompe-relaciones-estados-unidos-consejo-seguridad-onu.html`
+
+### `medidores-electricidad-kos-grecia.jpg`
+
+- **Etiquetas:** economía, energía, luz, electricidad, medidores, tarifas
+- **Autor:** Asurnipal / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Kos-Kos city-Electricity meter-01ASD.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Kos-Kos_city-Electricity_meter-01ASD.jpg
+- **Uso:**
+  - `notas/decreto-1541-subsidios-luz-gas-2027-bonificacion-25.html`
+
+### `plaza-principal-dean-funes-cordoba.jpg`
+
+- **Etiquetas:** provincias, córdoba, deán funes, plaza, norte de córdoba
+- **Autor:** Cmontesvn / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Municipio de Deán funes.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Municipio_de_De%C3%A1n_funes.jpg
+- **Uso:**
+  - `notas/cordoba-asistencia-temporal-norte-villa-maria-rio-seco-laspiur.html`
+
+### `palm-beach-florida-vista-aerea-puerto.jpg`
+
+- **Etiquetas:** política, florida, palm beach, estados unidos
+- **Autor:** Quintin Soloviev / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Palm Beach, Florida.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Palm_Beach,_Florida.jpg
+- **Uso:**
+  - `notas/milei-florida-cena-escudo-americas-trump-cuba.html`
+
+### `patio-olmos-cordoba-plaza-2011.jpg`
+
+- **Etiquetas:** negocios, consumo, córdoba, patio olmos, shoppings
+- **Autor:** Jarod Burns / Wikimedia Commons (CC BY-SA 2.0)
+- **Licencia:** CC BY-SA 2.0
+- **Origen:** File:Patio Olmos 2011-12-22.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Patio_Olmos_2011-12-22.jpg
+- **Uso:**
+  - `notas/consumo-octubre-2026-indec-supermercados-mayoristas-shoppings.html`
