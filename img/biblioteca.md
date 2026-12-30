@@ -166,6 +166,11 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 | `plaza-principal-dean-funes-cordoba.jpg` | provincias, córdoba, deán funes, plaza, norte de córdoba | Cmontesvn / Wikimedia Commons (CC BY-SA 4.0), 17/10/2014 | CC BY-SA 4.0 | `notas/cordoba-asistencia-temporal-norte-villa-maria-rio-seco-laspiur.html` |
 | `palm-beach-florida-vista-aerea-puerto.jpg` | política, florida, palm beach, estados unidos | Quintin Soloviev / Wikimedia Commons (CC BY 4.0), 07/12/2026 | CC BY 4.0 | `notas/milei-florida-cena-escudo-americas-trump-cuba.html` |
 | `patio-olmos-cordoba-plaza-2011.jpg` | negocios, consumo, córdoba, patio olmos, shoppings | Jarod Burns / Wikimedia Commons (CC BY-SA 2.0), 22/12/2011 | CC BY-SA 2.0 | `notas/consumo-octubre-2026-indec-supermercados-mayoristas-shoppings.html` |
+| `cajeros-automaticos-galicia-plaza-oeste.jpg` | economía, jubilaciones, asignaciones, cajeros automáticos, bancos | Just a Man / Wikimedia Commons (CC BY 4.0), 07/10/2026 | CC BY 4.0 | `notas/anses-jubilaciones-asignaciones-enero-2027-aumento-1-52.html` |
+| `edificio-union-ferroviaria-buenos-aires-2021.jpg` | política, sindicatos, unión ferroviaria, trabajo, buenos aires | Roblespepe / Wikimedia Commons (CC BY-SA 4.0), 07/01/2021 | CC BY-SA 4.0 | `notas/pettovello-cgt-primera-reunion-mesa-dialogo-empleo-salarios.html` |
+| `rio-suquia-dique-mal-paso-dumesnil.jpg` | provincias, córdoba, río suquía, dumesnil, dique mal paso | Jmmuguerza / Wikimedia Commons (CC BY-SA 4.0), 04/09/2022 | CC BY-SA 4.0 | `notas/cordoba-temporal-29-diciembre-granizo-desborde-suquia-defensa-civil.html` |
+| `silo-cereal-eduardo-castex-la-pampa.jpg` | negocios, agro, cereales, silos, la pampa, eduardo castex | Abadillo / Wikimedia Commons (CC BY-SA 3.0), 27/07/2013 | CC BY-SA 3.0 | `notas/maiz-record-ventas-exterior-45-millones-toneladas-campana-2025-2026.html` |
+| `sala-operaciones-financieras-cornell.jpg` | mercados, finanzas, sala de operaciones, cotizaciones | Eustress / Wikimedia Commons (CC BY-SA 3.0), 20/08/2010 | CC BY-SA 3.0 | `notas/riesgo-pais-803-puntos-mercados-cierre-29-diciembre.html` |
 
 ## Detalle por archivo
 
@@ -2230,3 +2235,53 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Patio_Olmos_2011-12-22.jpg
 - **Uso:**
   - `notas/consumo-octubre-2026-indec-supermercados-mayoristas-shoppings.html`
+
+### `cajeros-automaticos-galicia-plaza-oeste.jpg`
+
+- **Etiquetas:** economía, jubilaciones, asignaciones, cajeros automáticos, bancos
+- **Autor:** Just a Man / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Cajeros automáticos del Banco Galicia dentro de Plaza Oeste.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Cajeros_autom%C3%A1ticos_del_Banco_Galicia_dentro_de_Plaza_Oeste.jpg
+- **Uso:**
+  - `notas/anses-jubilaciones-asignaciones-enero-2027-aumento-1-52.html`
+
+### `edificio-union-ferroviaria-buenos-aires-2021.jpg`
+
+- **Etiquetas:** política, sindicatos, unión ferroviaria, trabajo, buenos aires
+- **Autor:** Roblespepe / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Unión Ferroviaria - Edificio.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Uni%C3%B3n_Ferroviaria_-_Edificio.jpg
+- **Uso:**
+  - `notas/pettovello-cgt-primera-reunion-mesa-dialogo-empleo-salarios.html`
+
+### `rio-suquia-dique-mal-paso-dumesnil.jpg`
+
+- **Etiquetas:** provincias, córdoba, río suquía, dumesnil, dique mal paso
+- **Autor:** Jmmuguerza / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Dumesnil, Córdoba, Argentina 06.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Dumesnil,_C%C3%B3rdoba,_Argentina_06.jpg
+- **Uso:**
+  - `notas/cordoba-temporal-29-diciembre-granizo-desborde-suquia-defensa-civil.html`
+
+### `silo-cereal-eduardo-castex-la-pampa.jpg`
+
+- **Etiquetas:** negocios, agro, cereales, silos, la pampa, eduardo castex
+- **Autor:** Abadillo / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Silo de cereal en Eduardo Castex.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Silo_de_cereal_en_Eduardo_Castex.JPG
+- **Uso:**
+  - `notas/maiz-record-ventas-exterior-45-millones-toneladas-campana-2025-2026.html`
+
+### `sala-operaciones-financieras-cornell.jpg`
+
+- **Etiquetas:** mercados, finanzas, sala de operaciones, cotizaciones
+- **Autor:** Eustress / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:BoasTradingRoom.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:BoasTradingRoom.JPG
+- **Uso:**
+  - `notas/riesgo-pais-803-puntos-mercados-cierre-29-diciembre.html`

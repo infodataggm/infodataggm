@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-12-29",
+  "edicion": "2026-12-30",
   "lead": {
-    "slug": "cuba-rompe-relaciones-estados-unidos-consejo-seguridad-onu",
-    "href": "notas/cuba-rompe-relaciones-estados-unidos-consejo-seguridad-onu.html",
-    "kicker": "Mundo · Estados Unidos y Cuba",
-    "titulo": "Cuba rompió relaciones diplomáticas con Estados Unidos y el Consejo de Seguridad de la ONU se reúne de urgencia",
-    "bajada": "La Habana tomó la decisión después del ataque estadounidense del lunes en el puerto de La Habana. Washington informó que mantiene contactos para una eventual salida de sus diplomáticos. La sesión del Consejo de Seguridad está prevista para las 12, hora argentina.",
-    "imagen": "img/embajada-estados-unidos-la-habana-bandera.jpg",
-    "alt": "Fachada de la Embajada de Estados Unidos en La Habana, con la bandera estadounidense",
-    "credito": "Embajada de Estados Unidos en La Habana, Cuba. Imagen de archivo, marzo de 2016. (Departamento de Estado de Estados Unidos/Wikimedia Commons, dominio público)"
+    "slug": "anses-jubilaciones-asignaciones-enero-2027-aumento-1-52",
+    "href": "notas/anses-jubilaciones-asignaciones-enero-2027-aumento-1-52.html",
+    "kicker": "Economía · Jubilaciones y asignaciones",
+    "titulo": "Jubilaciones y asignaciones subirán 1,52% en enero: la mínima pasará a $460.694,41",
+    "bajada": "La ANSES oficializó los nuevos valores, calculados según la inflación de noviembre informada por el INDEC. Además, extendió hasta el 31 de marzo el plazo para presentar la libreta de la AUH.",
+    "imagen": "img/cajeros-automaticos-galicia-plaza-oeste.jpg",
+    "alt": "Dos cajeros automáticos del Banco Galicia en el centro comercial Plaza Oeste",
+    "credito": "Cajeros automáticos del Banco Galicia en Plaza Oeste. Imagen ilustrativa de archivo, octubre de 2026. (Just a Man/Wikimedia Commons, CC BY 4.0)"
   },
   "secundarias": [
     {
-      "slug": "decreto-1541-subsidios-luz-gas-2027-bonificacion-25",
-      "href": "notas/decreto-1541-subsidios-luz-gas-2027-bonificacion-25.html",
-      "kicker": "Economía · Tarifas",
-      "titulo": "Luz y gas: el Gobierno habilitó para 2027 bonificaciones adicionales de hasta el 25% para los hogares con subsidios",
-      "bajada": "El Decreto 1541/2026 permite a la Secretaría de Energía aplicar descuentos extraordinarios durante todo el próximo año. La norma no fija un porcentaje único: cada bonificación dependerá de las decisiones de esa cartera.",
-      "imagen": "img/medidores-electricidad-kos-grecia.jpg",
-      "alt": "Tres medidores de electricidad instalados en la pared exterior de una vivienda",
-      "credito": "Medidores de electricidad en una vivienda de Kos, Grecia. Imagen ilustrativa de archivo, diciembre de 2019. (Asurnipal/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "pettovello-cgt-primera-reunion-mesa-dialogo-empleo-salarios",
+      "href": "notas/pettovello-cgt-primera-reunion-mesa-dialogo-empleo-salarios.html",
+      "kicker": "Política · Trabajo",
+      "titulo": "Pettovello recibió a la CGT y acordaron abrir una mesa de diálogo sobre empleo y salarios",
+      "bajada": "Fue el primer encuentro de la ministra de Capital Humano con la conducción de la central sindical. Los gremios plantearon temas como las paritarias, la informalidad laboral y las jubilaciones.",
+      "imagen": "img/edificio-union-ferroviaria-buenos-aires-2021.jpg",
+      "alt": "Edificio de la Unión Ferroviaria sobre la avenida Independencia, en Buenos Aires",
+      "credito": "Edificio de la Unión Ferroviaria, en la Ciudad de Buenos Aires. Imagen ilustrativa de archivo, enero de 2021. (Roblespepe/Wikimedia Commons, CC BY-SA 4.0)"
     },
     {
-      "slug": "cordoba-asistencia-temporal-norte-villa-maria-rio-seco-laspiur",
-      "href": "notas/cordoba-asistencia-temporal-norte-villa-maria-rio-seco-laspiur.html",
+      "slug": "cordoba-temporal-29-diciembre-granizo-desborde-suquia-defensa-civil",
+      "href": "notas/cordoba-temporal-29-diciembre-granizo-desborde-suquia-defensa-civil.html",
       "kicker": "Provincias · Córdoba",
-      "titulo": "Córdoba asiste a las localidades afectadas por las tormentas: en Saturnino María Laspiur llovieron 246,2 milímetros",
-      "bajada": "La Provincia declaró zonas de «desastre natural» por los daños en viviendas y cosechas del norte cordobés. El ministro de Desarrollo Social, Marcos Torres, informó que no hubo evacuados ni víctimas.",
-      "imagen": "img/plaza-principal-dean-funes-cordoba.jpg",
-      "alt": "Plaza principal de Deán Funes, en el norte de la provincia de Córdoba",
-      "credito": "Plaza principal de Deán Funes, en el norte de Córdoba. Imagen ilustrativa de archivo, octubre de 2014. (Cmontesvn/Wikimedia Commons, CC BY-SA 4.0)"
+      "titulo": "Tormenta con granizo en Córdoba: se desbordó el Suquía y Defensa Civil recibió más de 40 llamados",
+      "bajada": "La lluvia del martes por la noche dejó hasta casi 43 milímetros en una hora y media, según la Dirección de Defensa Civil municipal. Hubo árboles caídos, anegamientos y cortes de tránsito en la Costanera.",
+      "imagen": "img/rio-suquia-dique-mal-paso-dumesnil.jpg",
+      "alt": "Vista del río Suquía desde el dique Mal Paso, en Dumesnil, Córdoba",
+      "credito": "El río Suquía visto desde el dique Mal Paso, en Dumesnil, Córdoba. Imagen ilustrativa de archivo, septiembre de 2022. (Jmmuguerza/Wikimedia Commons, CC BY-SA 4.0)"
     }
   ],
   "abajo": [
     {
-      "slug": "milei-florida-cena-escudo-americas-trump-cuba",
-      "href": "notas/milei-florida-cena-escudo-americas-trump-cuba.html",
-      "kicker": "Política · Relaciones exteriores",
-      "titulo": "Milei viajó a Florida para la cena del Escudo de las Américas con Trump, en medio de la crisis con Cuba",
-      "bajada": "El Presidente partió el lunes por la noche junto al canciller Pablo Quirno y tiene previsto regresar el miércoles. Según fuentes de la Cancillería, el respaldo argentino se limita por ahora a gestos políticos y diplomáticos.",
-      "imagen": "img/palm-beach-florida-vista-aerea-puerto.jpg",
-      "alt": "Vista aérea de Palm Beach, en Florida, con embarcaciones en su puerto",
-      "credito": "Vista aérea de Palm Beach, Florida, Estados Unidos. Imagen de archivo, 7 de diciembre de 2026. (Quintin Soloviev/Wikimedia Commons, CC BY 4.0)"
+      "slug": "maiz-record-ventas-exterior-45-millones-toneladas-campana-2025-2026",
+      "href": "notas/maiz-record-ventas-exterior-45-millones-toneladas-campana-2025-2026.html",
+      "kicker": "Negocios · Agro",
+      "titulo": "El maíz superó los 45 millones de toneladas en ventas al exterior y marcó un récord",
+      "bajada": "Las declaraciones de exportación de la campaña 2025/2026 ya exceden la marca del ciclo anterior, cuando faltan casi dos meses para el cierre. La producción también fue récord, según la Bolsa de Comercio de Rosario.",
+      "imagen": "img/silo-cereal-eduardo-castex-la-pampa.jpg",
+      "alt": "Silos de cereal en una zona rural de Eduardo Castex, La Pampa",
+      "credito": "Instalaciones para almacenar cereales en Eduardo Castex, La Pampa. Imagen ilustrativa de archivo, julio de 2013. (Abadillo/Wikimedia Commons, CC BY-SA 3.0)"
     },
     {
-      "slug": "consumo-octubre-2026-indec-supermercados-mayoristas-shoppings",
-      "href": "notas/consumo-octubre-2026-indec-supermercados-mayoristas-shoppings.html",
-      "kicker": "Negocios · Consumo",
-      "titulo": "Consumo en octubre: las ventas cayeron 2,2% interanual en los supermercados y subieron 8,2% en los shoppings",
-      "bajada": "Los mayoristas retrocedieron 4,9%, según los informes del INDEC. En la comparación mensual, los supermercados mejoraron 0,6%. En Córdoba, la facturación de esos comercios creció 27,8% a precios corrientes.",
-      "imagen": "img/patio-olmos-cordoba-plaza-2011.jpg",
-      "alt": "Fachada del centro comercial Patio Olmos y su plaza, en la ciudad de Córdoba",
-      "credito": "Patio Olmos, en el centro de la ciudad de Córdoba. Imagen de archivo, diciembre de 2011. (Jarod Burns/Wikimedia Commons, CC BY-SA 2.0)"
+      "slug": "riesgo-pais-803-puntos-mercados-cierre-29-diciembre",
+      "href": "notas/riesgo-pais-803-puntos-mercados-cierre-29-diciembre.html",
+      "kicker": "Mercados · Cierre",
+      "titulo": "El riesgo país subió a 803 puntos y volvió a superar los 800 en la penúltima rueda del año",
+      "bajada": "El indicador de JP Morgan avanzó un día en el que bajaron los bonos soberanos en dólares y el Merval. El dólar mayorista cerró estable, en $1.629.",
+      "imagen": "img/sala-operaciones-financieras-cornell.jpg",
+      "alt": "Sala de operaciones financieras con pantallas de cotizaciones y escritorios",
+      "credito": "Sala de operaciones del Parker Center for Investment Research, en la Universidad Cornell, Estados Unidos. Imagen ilustrativa de archivo, agosto de 2010. (Eustress/Wikimedia Commons, CC BY-SA 3.0)"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "cuba-rompe-relaciones-estados-unidos-consejo-seguridad-onu",
-      "href": "notas/cuba-rompe-relaciones-estados-unidos-consejo-seguridad-onu.html",
-      "kicker": "Mundo · Estados Unidos y Cuba",
-      "titulo": "Cuba rompió relaciones diplomáticas con Estados Unidos y el Consejo de Seguridad de la ONU se reúne de urgencia",
-      "bajada": "La Habana tomó la decisión después del ataque estadounidense del lunes en el puerto de La Habana. Washington informó que mantiene contactos para una eventual salida de sus diplomáticos. La sesión del Consejo de Seguridad está prevista para las 12, hora argentina.",
-      "imagen": "img/embajada-estados-unidos-la-habana-bandera.jpg",
-      "alt": "Fachada de la Embajada de Estados Unidos en La Habana, con la bandera estadounidense",
-      "credito": "Embajada de Estados Unidos en La Habana, Cuba. Imagen de archivo, marzo de 2016. (Departamento de Estado de Estados Unidos/Wikimedia Commons, dominio público)"
+      "slug": "anses-jubilaciones-asignaciones-enero-2027-aumento-1-52",
+      "href": "notas/anses-jubilaciones-asignaciones-enero-2027-aumento-1-52.html",
+      "kicker": "Economía · Jubilaciones y asignaciones",
+      "titulo": "Jubilaciones y asignaciones subirán 1,52% en enero: la mínima pasará a $460.694,41",
+      "bajada": "La ANSES oficializó los nuevos valores, calculados según la inflación de noviembre informada por el INDEC. Además, extendió hasta el 31 de marzo el plazo para presentar la libreta de la AUH.",
+      "imagen": "img/cajeros-automaticos-galicia-plaza-oeste.jpg",
+      "alt": "Dos cajeros automáticos del Banco Galicia en el centro comercial Plaza Oeste",
+      "credito": "Cajeros automáticos del Banco Galicia en Plaza Oeste. Imagen ilustrativa de archivo, octubre de 2026. (Just a Man/Wikimedia Commons, CC BY 4.0)"
     },
     {
-      "slug": "decreto-1541-subsidios-luz-gas-2027-bonificacion-25",
-      "href": "notas/decreto-1541-subsidios-luz-gas-2027-bonificacion-25.html",
-      "kicker": "Economía · Tarifas",
-      "titulo": "Luz y gas: el Gobierno habilitó para 2027 bonificaciones adicionales de hasta el 25% para los hogares con subsidios",
-      "bajada": "El Decreto 1541/2026 permite a la Secretaría de Energía aplicar descuentos extraordinarios durante todo el próximo año. La norma no fija un porcentaje único: cada bonificación dependerá de las decisiones de esa cartera.",
-      "imagen": "img/medidores-electricidad-kos-grecia.jpg",
-      "alt": "Tres medidores de electricidad instalados en la pared exterior de una vivienda",
-      "credito": "Medidores de electricidad en una vivienda de Kos, Grecia. Imagen ilustrativa de archivo, diciembre de 2019. (Asurnipal/Wikimedia Commons, CC BY-SA 4.0)"
+      "slug": "pettovello-cgt-primera-reunion-mesa-dialogo-empleo-salarios",
+      "href": "notas/pettovello-cgt-primera-reunion-mesa-dialogo-empleo-salarios.html",
+      "kicker": "Política · Trabajo",
+      "titulo": "Pettovello recibió a la CGT y acordaron abrir una mesa de diálogo sobre empleo y salarios",
+      "bajada": "Fue el primer encuentro de la ministra de Capital Humano con la conducción de la central sindical. Los gremios plantearon temas como las paritarias, la informalidad laboral y las jubilaciones.",
+      "imagen": "img/edificio-union-ferroviaria-buenos-aires-2021.jpg",
+      "alt": "Edificio de la Unión Ferroviaria sobre la avenida Independencia, en Buenos Aires",
+      "credito": "Edificio de la Unión Ferroviaria, en la Ciudad de Buenos Aires. Imagen ilustrativa de archivo, enero de 2021. (Roblespepe/Wikimedia Commons, CC BY-SA 4.0)"
     },
     {
-      "slug": "cordoba-asistencia-temporal-norte-villa-maria-rio-seco-laspiur",
-      "href": "notas/cordoba-asistencia-temporal-norte-villa-maria-rio-seco-laspiur.html",
+      "slug": "cordoba-temporal-29-diciembre-granizo-desborde-suquia-defensa-civil",
+      "href": "notas/cordoba-temporal-29-diciembre-granizo-desborde-suquia-defensa-civil.html",
       "kicker": "Provincias · Córdoba",
-      "titulo": "Córdoba asiste a las localidades afectadas por las tormentas: en Saturnino María Laspiur llovieron 246,2 milímetros",
-      "bajada": "La Provincia declaró zonas de «desastre natural» por los daños en viviendas y cosechas del norte cordobés. El ministro de Desarrollo Social, Marcos Torres, informó que no hubo evacuados ni víctimas.",
-      "imagen": "img/plaza-principal-dean-funes-cordoba.jpg",
-      "alt": "Plaza principal de Deán Funes, en el norte de la provincia de Córdoba",
-      "credito": "Plaza principal de Deán Funes, en el norte de Córdoba. Imagen ilustrativa de archivo, octubre de 2014. (Cmontesvn/Wikimedia Commons, CC BY-SA 4.0)"
+      "titulo": "Tormenta con granizo en Córdoba: se desbordó el Suquía y Defensa Civil recibió más de 40 llamados",
+      "bajada": "La lluvia del martes por la noche dejó hasta casi 43 milímetros en una hora y media, según la Dirección de Defensa Civil municipal. Hubo árboles caídos, anegamientos y cortes de tránsito en la Costanera.",
+      "imagen": "img/rio-suquia-dique-mal-paso-dumesnil.jpg",
+      "alt": "Vista del río Suquía desde el dique Mal Paso, en Dumesnil, Córdoba",
+      "credito": "El río Suquía visto desde el dique Mal Paso, en Dumesnil, Córdoba. Imagen ilustrativa de archivo, septiembre de 2022. (Jmmuguerza/Wikimedia Commons, CC BY-SA 4.0)"
     },
     {
-      "slug": "milei-florida-cena-escudo-americas-trump-cuba",
-      "href": "notas/milei-florida-cena-escudo-americas-trump-cuba.html",
-      "kicker": "Política · Relaciones exteriores",
-      "titulo": "Milei viajó a Florida para la cena del Escudo de las Américas con Trump, en medio de la crisis con Cuba",
-      "bajada": "El Presidente partió el lunes por la noche junto al canciller Pablo Quirno y tiene previsto regresar el miércoles. Según fuentes de la Cancillería, el respaldo argentino se limita por ahora a gestos políticos y diplomáticos.",
-      "imagen": "img/palm-beach-florida-vista-aerea-puerto.jpg",
-      "alt": "Vista aérea de Palm Beach, en Florida, con embarcaciones en su puerto",
-      "credito": "Vista aérea de Palm Beach, Florida, Estados Unidos. Imagen de archivo, 7 de diciembre de 2026. (Quintin Soloviev/Wikimedia Commons, CC BY 4.0)"
+      "slug": "maiz-record-ventas-exterior-45-millones-toneladas-campana-2025-2026",
+      "href": "notas/maiz-record-ventas-exterior-45-millones-toneladas-campana-2025-2026.html",
+      "kicker": "Negocios · Agro",
+      "titulo": "El maíz superó los 45 millones de toneladas en ventas al exterior y marcó un récord",
+      "bajada": "Las declaraciones de exportación de la campaña 2025/2026 ya exceden la marca del ciclo anterior, cuando faltan casi dos meses para el cierre. La producción también fue récord, según la Bolsa de Comercio de Rosario.",
+      "imagen": "img/silo-cereal-eduardo-castex-la-pampa.jpg",
+      "alt": "Silos de cereal en una zona rural de Eduardo Castex, La Pampa",
+      "credito": "Instalaciones para almacenar cereales en Eduardo Castex, La Pampa. Imagen ilustrativa de archivo, julio de 2013. (Abadillo/Wikimedia Commons, CC BY-SA 3.0)"
     },
     {
-      "slug": "consumo-octubre-2026-indec-supermercados-mayoristas-shoppings",
-      "href": "notas/consumo-octubre-2026-indec-supermercados-mayoristas-shoppings.html",
-      "kicker": "Negocios · Consumo",
-      "titulo": "Consumo en octubre: las ventas cayeron 2,2% interanual en los supermercados y subieron 8,2% en los shoppings",
-      "bajada": "Los mayoristas retrocedieron 4,9%, según los informes del INDEC. En la comparación mensual, los supermercados mejoraron 0,6%. En Córdoba, la facturación de esos comercios creció 27,8% a precios corrientes.",
-      "imagen": "img/patio-olmos-cordoba-plaza-2011.jpg",
-      "alt": "Fachada del centro comercial Patio Olmos y su plaza, en la ciudad de Córdoba",
-      "credito": "Patio Olmos, en el centro de la ciudad de Córdoba. Imagen de archivo, diciembre de 2011. (Jarod Burns/Wikimedia Commons, CC BY-SA 2.0)"
+      "slug": "riesgo-pais-803-puntos-mercados-cierre-29-diciembre",
+      "href": "notas/riesgo-pais-803-puntos-mercados-cierre-29-diciembre.html",
+      "kicker": "Mercados · Cierre",
+      "titulo": "El riesgo país subió a 803 puntos y volvió a superar los 800 en la penúltima rueda del año",
+      "bajada": "El indicador de JP Morgan avanzó un día en el que bajaron los bonos soberanos en dólares y el Merval. El dólar mayorista cerró estable, en $1.629.",
+      "imagen": "img/sala-operaciones-financieras-cornell.jpg",
+      "alt": "Sala de operaciones financieras con pantallas de cotizaciones y escritorios",
+      "credito": "Sala de operaciones del Parker Center for Investment Research, en la Universidad Cornell, Estados Unidos. Imagen ilustrativa de archivo, agosto de 2010. (Eustress/Wikimedia Commons, CC BY-SA 3.0)"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-28",
+    "edicion": "2026-12-29",
     "notas": [
       {
-        "slug": "estados-unidos-ataque-precision-cuba-la-habana-trump-programa-drones",
-        "href": "notas/estados-unidos-ataque-precision-cuba-la-habana-trump-programa-drones.html",
+        "slug": "cuba-rompe-relaciones-estados-unidos-consejo-seguridad-onu",
+        "href": "notas/cuba-rompe-relaciones-estados-unidos-consejo-seguridad-onu.html",
         "kicker": "Mundo · Estados Unidos y Cuba",
-        "titulo": "Estados Unidos lanzó un «ataque de precisión» contra Cuba en La Habana y Trump dijo que el régimen «quiere hablar»",
-        "bajada": "El presidente estadounidense afirmó que la operación buscó eliminar el «programa de drones y misiles ofensivos» de la isla y que destruyó una instalación militar y el astillero naval del puerto de La Habana. El Gobierno cubano exigió «respeto a la soberanía cubana» y calificó la acción de «agresión» que «viola el derecho internacional».",
-        "imagen": "img/centro-habana-vedado-la-habana.jpg",
-        "alt": "Vista de los barrios de Centro Habana y El Vedado, en La Habana",
-        "credito": "Centro Habana y El Vedado, en La Habana. Imagen de archivo, octubre de 2014. (Azath05/Wikimedia Commons, CC BY-SA 4.0)"
+        "titulo": "Cuba rompió relaciones diplomáticas con Estados Unidos y el Consejo de Seguridad de la ONU se reúne de urgencia",
+        "bajada": "La Habana tomó la decisión después del ataque estadounidense del lunes en el puerto de La Habana. Washington informó que mantiene contactos para una eventual salida de sus diplomáticos. La sesión del Consejo de Seguridad está prevista para las 12, hora argentina.",
+        "imagen": "img/embajada-estados-unidos-la-habana-bandera.jpg",
+        "alt": "Fachada de la Embajada de Estados Unidos en La Habana, con la bandera estadounidense",
+        "credito": "Embajada de Estados Unidos en La Habana, Cuba. Imagen de archivo, marzo de 2016. (Departamento de Estado de Estados Unidos/Wikimedia Commons, dominio público)"
       },
       {
-        "slug": "arca-devolucion-cuota-impositiva-monotributo-marzo-2027-debito-automatico",
-        "href": "notas/arca-devolucion-cuota-impositiva-monotributo-marzo-2027-debito-automatico.html",
-        "kicker": "Economía · Monotributo",
-        "titulo": "ARCA devolverá en marzo de 2027 una cuota del componente impositivo del monotributo a quienes pagaron 2026 en término con débito automático",
-        "bajada": "El reintegro será automático y se acreditará en la misma cuenta o tarjeta usada para pagar. Será del 100% de una cuota del impuesto integrado para quienes abonaron las 12 cuotas de 2026 y del 50% para quienes pagaron entre seis y once.",
-        "imagen": "img/billete-1000-pesos-moneda-nacional-1964.jpg",
-        "alt": "Billete de 1000 pesos moneda nacional de 1964",
-        "credito": "Billete de 1000 pesos moneda nacional, emitido en 1964. (Casa de Moneda de Argentina/Wikimedia Commons, dominio público)"
+        "slug": "decreto-1541-subsidios-luz-gas-2027-bonificacion-25",
+        "href": "notas/decreto-1541-subsidios-luz-gas-2027-bonificacion-25.html",
+        "kicker": "Economía · Tarifas",
+        "titulo": "Luz y gas: el Gobierno habilitó para 2027 bonificaciones adicionales de hasta el 25% para los hogares con subsidios",
+        "bajada": "El Decreto 1541/2026 permite a la Secretaría de Energía aplicar descuentos extraordinarios durante todo el próximo año. La norma no fija un porcentaje único: cada bonificación dependerá de las decisiones de esa cartera.",
+        "imagen": "img/medidores-electricidad-kos-grecia.jpg",
+        "alt": "Tres medidores de electricidad instalados en la pared exterior de una vivienda",
+        "credito": "Medidores de electricidad en una vivienda de Kos, Grecia. Imagen ilustrativa de archivo, diciembre de 2019. (Asurnipal/Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
-        "slug": "inundaciones-litoral-18141-afectados-chaco-4664-crecida-parana-paraguay",
-        "href": "notas/inundaciones-litoral-18141-afectados-chaco-4664-crecida-parana-paraguay.html",
-        "kicker": "Provincias · Inundaciones",
-        "titulo": "Inundaciones en el Litoral: la Agencia Federal de Emergencias contabilizó 18.141 afectados y Chaco elevó su balance a 4.664 personas",
-        "bajada": "El relevamiento nacional del sábado registró 11.750 damnificados en Formosa, donde el río Paraguay superó en Puerto Pilcomayo el récord de 1983. En Paso de la Patria, Corrientes, cerca del 80% de la localidad quedó bajo el agua.",
-        "imagen": "img/rio-parana-puerto-corrientes.jpg",
-        "alt": "El río Paraná a la altura del puerto de Corrientes",
-        "credito": "El río Paraná a la altura del puerto de Corrientes. Imagen de archivo, octubre de 2010. (rodoluca/Wikimedia Commons, CC BY-SA 3.0)"
-      },
-      {
-        "slug": "cordoba-salarios-privados-formales-cayeron-1-8-real-politikon-chaco-oede",
-        "href": "notas/cordoba-salarios-privados-formales-cayeron-1-8-real-politikon-chaco-oede.html",
+        "slug": "cordoba-asistencia-temporal-norte-villa-maria-rio-seco-laspiur",
+        "href": "notas/cordoba-asistencia-temporal-norte-villa-maria-rio-seco-laspiur.html",
         "kicker": "Provincias · Córdoba",
-        "titulo": "Córdoba: los salarios privados formales cayeron 1,8% real entre enero y septiembre, más que el promedio nacional",
-        "bajada": "Según un análisis de Politikon Chaco sobre datos del OEDE, la pérdida superó el 1,4% registrado en el país. A septiembre, el sueldo bruto promedio del sector privado formal fue de $1.966.948 en la provincia, frente a $2.368.158 a nivel nacional.",
-        "imagen": "img/skyline-cordoba-torre-elysee-nueva-cordoba.jpg",
-        "alt": "Skyline de la ciudad de Córdoba con la torre Elysée",
-        "credito": "Skyline de la ciudad de Córdoba. Imagen de archivo, septiembre de 2009. (Alakasam./Wikimedia Commons, CC BY-SA 3.0)"
+        "titulo": "Córdoba asiste a las localidades afectadas por las tormentas: en Saturnino María Laspiur llovieron 246,2 milímetros",
+        "bajada": "La Provincia declaró zonas de «desastre natural» por los daños en viviendas y cosechas del norte cordobés. El ministro de Desarrollo Social, Marcos Torres, informó que no hubo evacuados ni víctimas.",
+        "imagen": "img/plaza-principal-dean-funes-cordoba.jpg",
+        "alt": "Plaza principal de Deán Funes, en el norte de la provincia de Córdoba",
+        "credito": "Plaza principal de Deán Funes, en el norte de Córdoba. Imagen ilustrativa de archivo, octubre de 2014. (Cmontesvn/Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
-        "slug": "atenas-vencio-78-69-independiente-oliva-liga-nacional-quinta-victoria-seguida",
-        "href": "notas/atenas-vencio-78-69-independiente-oliva-liga-nacional-quinta-victoria-seguida.html",
-        "kicker": "Deportes · Liga Nacional de Básquet",
-        "titulo": "Atenas venció 78-69 a Independiente en Oliva y cerró el año con su quinta victoria seguida en la Liga Nacional",
-        "bajada": "El «Griego» se impuso en el Gigante de la Ruta 9 y llegó a 10 triunfos y 5 derrotas, en la quinta posición. Adonys Henríquez fue el goleador del equipo cordobés, con 16 puntos.",
-        "imagen": "img/cancha-basquet-club-harrods-gath-chaves.jpg",
-        "alt": "Cancha de básquet del club Harrods Gath y Chaves",
-        "credito": "Cancha de básquet del club Harrods Gath y Chaves. Imagen de archivo, marzo de 2012. (Tinchomas86/Wikimedia Commons, CC BY-SA 3.0)"
+        "slug": "milei-florida-cena-escudo-americas-trump-cuba",
+        "href": "notas/milei-florida-cena-escudo-americas-trump-cuba.html",
+        "kicker": "Política · Relaciones exteriores",
+        "titulo": "Milei viajó a Florida para la cena del Escudo de las Américas con Trump, en medio de la crisis con Cuba",
+        "bajada": "El Presidente partió el lunes por la noche junto al canciller Pablo Quirno y tiene previsto regresar el miércoles. Según fuentes de la Cancillería, el respaldo argentino se limita por ahora a gestos políticos y diplomáticos.",
+        "imagen": "img/palm-beach-florida-vista-aerea-puerto.jpg",
+        "alt": "Vista aérea de Palm Beach, en Florida, con embarcaciones en su puerto",
+        "credito": "Vista aérea de Palm Beach, Florida, Estados Unidos. Imagen de archivo, 7 de diciembre de 2026. (Quintin Soloviev/Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "slug": "consumo-octubre-2026-indec-supermercados-mayoristas-shoppings",
+        "href": "notas/consumo-octubre-2026-indec-supermercados-mayoristas-shoppings.html",
+        "kicker": "Negocios · Consumo",
+        "titulo": "Consumo en octubre: las ventas cayeron 2,2% interanual en los supermercados y subieron 8,2% en los shoppings",
+        "bajada": "Los mayoristas retrocedieron 4,9%, según los informes del INDEC. En la comparación mensual, los supermercados mejoraron 0,6%. En Córdoba, la facturación de esos comercios creció 27,8% a precios corrientes.",
+        "imagen": "img/patio-olmos-cordoba-plaza-2011.jpg",
+        "alt": "Fachada del centro comercial Patio Olmos y su plaza, en la ciudad de Córdoba",
+        "credito": "Patio Olmos, en el centro de la ciudad de Córdoba. Imagen de archivo, diciembre de 2011. (Jarod Burns/Wikimedia Commons, CC BY-SA 2.0)"
       }
     ]
   }
