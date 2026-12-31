@@ -171,6 +171,11 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 | `rio-suquia-dique-mal-paso-dumesnil.jpg` | provincias, córdoba, río suquía, dumesnil, dique mal paso | Jmmuguerza / Wikimedia Commons (CC BY-SA 4.0), 04/09/2022 | CC BY-SA 4.0 | `notas/cordoba-temporal-29-diciembre-granizo-desborde-suquia-defensa-civil.html` |
 | `silo-cereal-eduardo-castex-la-pampa.jpg` | negocios, agro, cereales, silos, la pampa, eduardo castex | Abadillo / Wikimedia Commons (CC BY-SA 3.0), 27/07/2013 | CC BY-SA 3.0 | `notas/maiz-record-ventas-exterior-45-millones-toneladas-campana-2025-2026.html` |
 | `sala-operaciones-financieras-cornell.jpg` | mercados, finanzas, sala de operaciones, cotizaciones | Eustress / Wikimedia Commons (CC BY-SA 3.0), 20/08/2010 | CC BY-SA 3.0 | `notas/riesgo-pais-803-puntos-mercados-cierre-29-diciembre.html` |
+| `billete-10000-pesos-moneda-nacional-1961.jpg` | economía, moneda, billetes, argentina, banco central | Casa de Moneda / Wikimedia Commons (dominio público), 1961 | dominio público | `notas/bcra-objetivos-planes-2027-agregados-monetarios-reservas.html` |
+| `sierras-hotel-alta-gracia-cordoba.jpg` | provincias, córdoba, alta gracia, turismo, hoteles | Diegodlh / Wikimedia Commons (CC BY-SA 3.0), 03/05/2026 | CC BY-SA 3.0 | `notas/cordoba-hoteleria-septiembre-2026-indec-pernoctaciones.html` |
+| `polo-petroquimico-ingeniero-white-bahia-blanca.jpg` | negocios, energía, gas, petroquímica, bahía blanca | Juan Corral / Wikimedia Commons (CC BY 2.5 ar), 03/10/2017 | CC BY 2.5 ar | `notas/tgs-credito-1100-millones-liquidos-gas-vaca-muerta.html` |
+| `clinica-cooperativa-medica-concepcion-del-uruguay.jpg` | salud, hospitales, clínicas, entre ríos | Gobonobo / Wikimedia Commons (CC BY-SA 3.0), sin fecha | CC BY-SA 3.0 | `notas/mendoza-clausura-preventiva-hospital-privado-pami.html` |
+| `buque-metanero-gnl-puerto-santa-cruz-tenerife.jpg` | mundo, unión europea, gas, gnl, barcos, españa | Carlos Teixidor Cadenas / Wikimedia Commons (CC BY 4.0), 05/09/2026 | CC BY 4.0 | `notas/union-europea-veto-gas-natural-licuado-ruso-enero-2027.html` |
 
 ## Detalle por archivo
 
@@ -2285,3 +2290,53 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:BoasTradingRoom.JPG
 - **Uso:**
   - `notas/riesgo-pais-803-puntos-mercados-cierre-29-diciembre.html`
+
+### `billete-10000-pesos-moneda-nacional-1961.jpg`
+
+- **Etiquetas:** economía, moneda, billetes, argentina, banco central
+- **Autor:** Casa de Moneda / Wikimedia Commons (dominio público)
+- **Licencia:** dominio público
+- **Origen:** File:10000 peso Moneda Nacional 1961 A.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:10000_peso_Moneda_Nacional_1961_A.jpg
+- **Uso:**
+  - `notas/bcra-objetivos-planes-2027-agregados-monetarios-reservas.html`
+
+### `sierras-hotel-alta-gracia-cordoba.jpg`
+
+- **Etiquetas:** provincias, córdoba, alta gracia, turismo, hoteles
+- **Autor:** Diegodlh / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Sierras Hotel de Alta Gracia.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Sierras_Hotel_de_Alta_Gracia.jpg
+- **Uso:**
+  - `notas/cordoba-hoteleria-septiembre-2026-indec-pernoctaciones.html`
+
+### `polo-petroquimico-ingeniero-white-bahia-blanca.jpg`
+
+- **Etiquetas:** negocios, energía, gas, petroquímica, bahía blanca
+- **Autor:** Juan Corral / Wikimedia Commons (CC BY 2.5 ar)
+- **Licencia:** CC BY 2.5 ar
+- **Origen:** File:Polo petroquímico de Ing. White (01).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Polo_petroqu%C3%ADmico_de_Ing._White_(01).jpg
+- **Uso:**
+  - `notas/tgs-credito-1100-millones-liquidos-gas-vaca-muerta.html`
+
+### `clinica-cooperativa-medica-concepcion-del-uruguay.jpg`
+
+- **Etiquetas:** salud, hospitales, clínicas, entre ríos
+- **Autor:** Gobonobo / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Clinica Cooperativa Medica Uruguay.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Clinica_Cooperativa_Medica_Uruguay.jpg
+- **Uso:**
+  - `notas/mendoza-clausura-preventiva-hospital-privado-pami.html`
+
+### `buque-metanero-gnl-puerto-santa-cruz-tenerife.jpg`
+
+- **Etiquetas:** mundo, unión europea, gas, gnl, barcos, españa
+- **Autor:** Carlos Teixidor Cadenas / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Atracando el buque metanero "LNG AKWA IBOM", de la compañía NLNG. Tenerife, España.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Atracando_el_buque_metanero_%22LNG_AKWA_IBOM%22,_de_la_compa%C3%B1%C3%ADa_NLNG._Tenerife,_Espa%C3%B1a.jpg
+- **Uso:**
+  - `notas/union-europea-veto-gas-natural-licuado-ruso-enero-2027.html`
