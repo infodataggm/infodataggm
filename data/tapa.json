@@ -1,163 +1,163 @@
 {
-  "edicion": "2026-12-31",
+  "edicion": "2027-01-01",
   "lead": {
-    "slug": "bcra-objetivos-planes-2027-agregados-monetarios-reservas",
-    "href": "notas/bcra-objetivos-planes-2027-agregados-monetarios-reservas.html",
-    "kicker": "Economía · Política monetaria",
-    "titulo": "El BCRA mantendrá en 2027 el control de la cantidad de dinero y no fijó una meta de compra de dólares",
-    "bajada": "El Directorio aprobó los lineamientos para el próximo año. Hasta el 28 de diciembre, la entidad había comprado USD 17.148 millones en 2026, mientras la actividad creció a menor ritmo que en 2025.",
-    "imagen": "img/billete-10000-pesos-moneda-nacional-1961.jpg",
-    "alt": "Billete argentino de diez mil pesos moneda nacional de 1961",
-    "credito": "Billete de diez mil pesos moneda nacional, 1961. Imagen ilustrativa de archivo. (Casa de Moneda/Wikimedia Commons, dominio público)"
+    "slug": "milei-mensaje-fin-de-ano-2027-inflacion-salarios",
+    "href": "notas/milei-mensaje-fin-de-ano-2027-inflacion-salarios.html",
+    "kicker": "Política · Casa Rosada",
+    "titulo": "Milei prometió para 2027 menos inflación y una recuperación del poder adquisitivo",
+    "bajada": "En su mensaje de fin de año, el Presidente hizo un balance de sus tres años de gestión y reconoció que millones de argentinos todavía esperan que la mejora económica llegue plenamente a sus hogares.",
+    "imagen": "img/porton-acceso-quinta-olivos-presidencia-2018.jpg",
+    "alt": "Portón de acceso a la Quinta de Olivos",
+    "credito": "Portón de acceso a la Quinta de Olivos, en 2018. Imagen ilustrativa de archivo. (Presidencia de la Nación Argentina/Wikimedia Commons, CC BY 2.5 ar)"
   },
   "secundarias": [
     {
-      "slug": "cordoba-hoteleria-septiembre-2026-indec-pernoctaciones",
-      "href": "notas/cordoba-hoteleria-septiembre-2026-indec-pernoctaciones.html",
-      "kicker": "Provincias · Córdoba",
-      "titulo": "Las pernoctaciones hoteleras crecieron en cinco de los siete destinos de Córdoba relevados por el INDEC",
-      "bajada": "En septiembre de 2026, la capital provincial lideró con 92.524 pernoctaciones, un 10,3% más que un año antes. La Falda y Mina Clavero registraron caídas.",
-      "imagen": "img/sierras-hotel-alta-gracia-cordoba.jpg",
-      "alt": "Sierras Hotel de Alta Gracia, en Córdoba, con su pileta en primer plano",
-      "credito": "Sierras Hotel de Alta Gracia, Córdoba. Imagen ilustrativa de archivo, mayo de 2026. (Diegodlh/Wikimedia Commons, CC BY-SA 3.0)"
+      "slug": "prisma-ciberataque-bloqueo-preventivo-tarjetas",
+      "href": "notas/prisma-ciberataque-bloqueo-preventivo-tarjetas.html",
+      "kicker": "Tecnología · Seguridad informática",
+      "titulo": "Bancos bloquearon tarjetas de crédito tras un ciberataque a la procesadora Prisma",
+      "bajada": "La empresa confirmó que un acceso no autorizado comprometió información de algunas tarjetas de distintos bancos. Los plásticos alcanzados serán reemplazados; todavía no se informó la cantidad total de afectados.",
+      "imagen": "img/chip-tarjeta-credito-pago-sin-contacto.jpg",
+      "alt": "Detalle del chip y del símbolo de pago sin contacto de una tarjeta de crédito",
+      "credito": "Chip de una tarjeta de crédito con el símbolo de pago sin contacto. Imagen ilustrativa de archivo. (kuhnmi/Wikimedia Commons, CC BY 2.0)"
     },
     {
-      "slug": "tgs-credito-1100-millones-liquidos-gas-vaca-muerta",
-      "href": "notas/tgs-credito-1100-millones-liquidos-gas-vaca-muerta.html",
-      "kicker": "Negocios · Energía",
-      "titulo": "TGS obtuvo un crédito de USD 1.100 millones para procesar líquidos del gas de Vaca Muerta",
-      "bajada": "Ocho bancos internacionales otorgaron el financiamiento, que puede ampliarse a USD 1.450 millones. El proyecto prevé una inversión superior a USD 3.000 millones e iniciar operaciones en marzo de 2030.",
-      "imagen": "img/polo-petroquimico-ingeniero-white-bahia-blanca.jpg",
-      "alt": "Instalaciones y cañerías del polo petroquímico de Ingeniero White, en Bahía Blanca",
-      "credito": "Polo petroquímico de Ingeniero White, en Bahía Blanca. Imagen ilustrativa de archivo, octubre de 2017. (Juan Corral/Wikimedia Commons, CC BY 2.5 ar)"
+      "slug": "mercados-cierre-2026-merval-riesgo-pais-dolar",
+      "href": "notas/mercados-cierre-2026-merval-riesgo-pais-dolar.html",
+      "kicker": "Mercados · Balance anual",
+      "titulo": "El Merval perdió 24,1% en dólares durante 2026 y el riesgo país cerró el año en 801 puntos",
+      "bajada": "La recuperación de diciembre no alcanzó para revertir el resultado anual de las acciones. El dólar de venta del Banco Nación terminó en $1.655, con una suba del 11,8% en el año.",
+      "imagen": "img/edificio-historico-bolsa-comercio-buenos-aires.jpg",
+      "alt": "Fotografía histórica del edificio de la Bolsa de Comercio de Buenos Aires",
+      "credito": "Edificio de la Bolsa de Comercio de Buenos Aires, en una fotografía tomada entre 1908 y 1919. Imagen ilustrativa de archivo. (National Photo Company Collection/Wikimedia Commons, dominio público)"
     }
   ],
   "abajo": [
     {
-      "slug": "mendoza-clausura-preventiva-hospital-privado-pami",
-      "href": "notas/mendoza-clausura-preventiva-hospital-privado-pami.html",
-      "kicker": "Salud · Mendoza",
-      "titulo": "Mendoza dispuso la clausura preventiva del Hospital Privado, principal centro de PAMI en la provincia",
-      "bajada": "El Ministerio de Salud provincial extendió a todo el establecimiento una medida que había comenzado en el servicio de cirugía, tras detectar nuevas infecciones intrahospitalarias y fallas en los controles.",
-      "imagen": "img/clinica-cooperativa-medica-concepcion-del-uruguay.jpg",
-      "alt": "Fachada de la Clínica Cooperativa Médica de Concepción del Uruguay",
-      "credito": "Clínica Cooperativa Médica en Concepción del Uruguay, Entre Ríos. Imagen ilustrativa de archivo; no corresponde al establecimiento de la noticia. (Gobonobo/Wikimedia Commons, CC BY-SA 3.0)"
+      "slug": "cordoba-rescates-sierras-ley-11207-seguro",
+      "href": "notas/cordoba-rescates-sierras-ley-11207-seguro.html",
+      "kicker": "Provincias · Córdoba",
+      "titulo": "Córdoba exige seguro de rescate desde este 1° de enero para ingresar a zonas de riesgo en las sierras",
+      "bajada": "La Ley 11.207 también pide una inscripción previa y precisa cómo la Provincia recuperará los gastos de búsqueda, socorro y rescate. Alcanza a excursionistas particulares, guías y prestadores turísticos.",
+      "imagen": "img/senalizacion-sendero-cerca-cerro-champaqui-cordoba.jpg",
+      "alt": "Cartel de señalización en un sendero cercano al cerro Champaquí, en Córdoba",
+      "credito": "Señalización cercana al cerro Champaquí, Córdoba, en 2013. Imagen ilustrativa de archivo. (eleviva/Wikimedia Commons, CC BY-SA 3.0)"
     },
     {
-      "slug": "union-europea-veto-gas-natural-licuado-ruso-enero-2027",
-      "href": "notas/union-europea-veto-gas-natural-licuado-ruso-enero-2027.html",
-      "kicker": "Mundo · Unión Europea",
-      "titulo": "La Unión Europea extenderá desde el 1° de enero el veto a todas las importaciones de gas licuado ruso",
-      "bajada": "La prohibición alcanzará a los contratos de largo plazo. El suministro por gasoducto deberá terminar el 30 de septiembre de 2027, con una posible prórroga hasta el 1° de noviembre.",
-      "imagen": "img/buque-metanero-gnl-puerto-santa-cruz-tenerife.jpg",
-      "alt": "Buque metanero con tanques esféricos en el puerto de Santa Cruz de Tenerife",
-      "credito": "El buque metanero LNG AKWA IBOM en el puerto de Santa Cruz de Tenerife, España. Imagen ilustrativa de archivo, septiembre de 2026. (Carlos Teixidor Cadenas/Wikimedia Commons, CC BY 4.0)"
+      "slug": "estados-unidos-ley-prohibicion-autos-chinos-2042",
+      "href": "notas/estados-unidos-ley-prohibicion-autos-chinos-2042.html",
+      "kicker": "Mundo · Estados Unidos y China",
+      "titulo": "Trump firmó una ley que prohíbe durante 15 años los autos vinculados con China en Estados Unidos",
+      "bajada": "La norma alcanza también al software y a componentes de conexión de vehículos relacionados con China, Rusia, Irán y Corea del Norte. El gobierno chino expresó su oposición.",
+      "imagen": "img/byd-atto-3-auto-electrico-singapur-2024.jpg",
+      "alt": "Automóvil eléctrico BYD Atto 3 de color blanco en una calle de Singapur",
+      "credito": "Un BYD Atto 3 eléctrico en Singapur, en 2024. Imagen ilustrativa de archivo. (S5A-0043/Wikimedia Commons, CC BY 4.0)"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "bcra-objetivos-planes-2027-agregados-monetarios-reservas",
-      "href": "notas/bcra-objetivos-planes-2027-agregados-monetarios-reservas.html",
-      "kicker": "Economía · Política monetaria",
-      "titulo": "El BCRA mantendrá en 2027 el control de la cantidad de dinero y no fijó una meta de compra de dólares",
-      "bajada": "El Directorio aprobó los lineamientos para el próximo año. Hasta el 28 de diciembre, la entidad había comprado USD 17.148 millones en 2026, mientras la actividad creció a menor ritmo que en 2025.",
-      "imagen": "img/billete-10000-pesos-moneda-nacional-1961.jpg",
-      "alt": "Billete argentino de diez mil pesos moneda nacional de 1961",
-      "credito": "Billete de diez mil pesos moneda nacional, 1961. Imagen ilustrativa de archivo. (Casa de Moneda/Wikimedia Commons, dominio público)"
+      "slug": "milei-mensaje-fin-de-ano-2027-inflacion-salarios",
+      "href": "notas/milei-mensaje-fin-de-ano-2027-inflacion-salarios.html",
+      "kicker": "Política · Casa Rosada",
+      "titulo": "Milei prometió para 2027 menos inflación y una recuperación del poder adquisitivo",
+      "bajada": "En su mensaje de fin de año, el Presidente hizo un balance de sus tres años de gestión y reconoció que millones de argentinos todavía esperan que la mejora económica llegue plenamente a sus hogares.",
+      "imagen": "img/porton-acceso-quinta-olivos-presidencia-2018.jpg",
+      "alt": "Portón de acceso a la Quinta de Olivos",
+      "credito": "Portón de acceso a la Quinta de Olivos, en 2018. Imagen ilustrativa de archivo. (Presidencia de la Nación Argentina/Wikimedia Commons, CC BY 2.5 ar)"
     },
     {
-      "slug": "cordoba-hoteleria-septiembre-2026-indec-pernoctaciones",
-      "href": "notas/cordoba-hoteleria-septiembre-2026-indec-pernoctaciones.html",
+      "slug": "prisma-ciberataque-bloqueo-preventivo-tarjetas",
+      "href": "notas/prisma-ciberataque-bloqueo-preventivo-tarjetas.html",
+      "kicker": "Tecnología · Seguridad informática",
+      "titulo": "Bancos bloquearon tarjetas de crédito tras un ciberataque a la procesadora Prisma",
+      "bajada": "La empresa confirmó que un acceso no autorizado comprometió información de algunas tarjetas de distintos bancos. Los plásticos alcanzados serán reemplazados; todavía no se informó la cantidad total de afectados.",
+      "imagen": "img/chip-tarjeta-credito-pago-sin-contacto.jpg",
+      "alt": "Detalle del chip y del símbolo de pago sin contacto de una tarjeta de crédito",
+      "credito": "Chip de una tarjeta de crédito con el símbolo de pago sin contacto. Imagen ilustrativa de archivo. (kuhnmi/Wikimedia Commons, CC BY 2.0)"
+    },
+    {
+      "slug": "mercados-cierre-2026-merval-riesgo-pais-dolar",
+      "href": "notas/mercados-cierre-2026-merval-riesgo-pais-dolar.html",
+      "kicker": "Mercados · Balance anual",
+      "titulo": "El Merval perdió 24,1% en dólares durante 2026 y el riesgo país cerró el año en 801 puntos",
+      "bajada": "La recuperación de diciembre no alcanzó para revertir el resultado anual de las acciones. El dólar de venta del Banco Nación terminó en $1.655, con una suba del 11,8% en el año.",
+      "imagen": "img/edificio-historico-bolsa-comercio-buenos-aires.jpg",
+      "alt": "Fotografía histórica del edificio de la Bolsa de Comercio de Buenos Aires",
+      "credito": "Edificio de la Bolsa de Comercio de Buenos Aires, en una fotografía tomada entre 1908 y 1919. Imagen ilustrativa de archivo. (National Photo Company Collection/Wikimedia Commons, dominio público)"
+    },
+    {
+      "slug": "cordoba-rescates-sierras-ley-11207-seguro",
+      "href": "notas/cordoba-rescates-sierras-ley-11207-seguro.html",
       "kicker": "Provincias · Córdoba",
-      "titulo": "Las pernoctaciones hoteleras crecieron en cinco de los siete destinos de Córdoba relevados por el INDEC",
-      "bajada": "En septiembre de 2026, la capital provincial lideró con 92.524 pernoctaciones, un 10,3% más que un año antes. La Falda y Mina Clavero registraron caídas.",
-      "imagen": "img/sierras-hotel-alta-gracia-cordoba.jpg",
-      "alt": "Sierras Hotel de Alta Gracia, en Córdoba, con su pileta en primer plano",
-      "credito": "Sierras Hotel de Alta Gracia, Córdoba. Imagen ilustrativa de archivo, mayo de 2026. (Diegodlh/Wikimedia Commons, CC BY-SA 3.0)"
+      "titulo": "Córdoba exige seguro de rescate desde este 1° de enero para ingresar a zonas de riesgo en las sierras",
+      "bajada": "La Ley 11.207 también pide una inscripción previa y precisa cómo la Provincia recuperará los gastos de búsqueda, socorro y rescate. Alcanza a excursionistas particulares, guías y prestadores turísticos.",
+      "imagen": "img/senalizacion-sendero-cerca-cerro-champaqui-cordoba.jpg",
+      "alt": "Cartel de señalización en un sendero cercano al cerro Champaquí, en Córdoba",
+      "credito": "Señalización cercana al cerro Champaquí, Córdoba, en 2013. Imagen ilustrativa de archivo. (eleviva/Wikimedia Commons, CC BY-SA 3.0)"
     },
     {
-      "slug": "tgs-credito-1100-millones-liquidos-gas-vaca-muerta",
-      "href": "notas/tgs-credito-1100-millones-liquidos-gas-vaca-muerta.html",
-      "kicker": "Negocios · Energía",
-      "titulo": "TGS obtuvo un crédito de USD 1.100 millones para procesar líquidos del gas de Vaca Muerta",
-      "bajada": "Ocho bancos internacionales otorgaron el financiamiento, que puede ampliarse a USD 1.450 millones. El proyecto prevé una inversión superior a USD 3.000 millones e iniciar operaciones en marzo de 2030.",
-      "imagen": "img/polo-petroquimico-ingeniero-white-bahia-blanca.jpg",
-      "alt": "Instalaciones y cañerías del polo petroquímico de Ingeniero White, en Bahía Blanca",
-      "credito": "Polo petroquímico de Ingeniero White, en Bahía Blanca. Imagen ilustrativa de archivo, octubre de 2017. (Juan Corral/Wikimedia Commons, CC BY 2.5 ar)"
-    },
-    {
-      "slug": "mendoza-clausura-preventiva-hospital-privado-pami",
-      "href": "notas/mendoza-clausura-preventiva-hospital-privado-pami.html",
-      "kicker": "Salud · Mendoza",
-      "titulo": "Mendoza dispuso la clausura preventiva del Hospital Privado, principal centro de PAMI en la provincia",
-      "bajada": "El Ministerio de Salud provincial extendió a todo el establecimiento una medida que había comenzado en el servicio de cirugía, tras detectar nuevas infecciones intrahospitalarias y fallas en los controles.",
-      "imagen": "img/clinica-cooperativa-medica-concepcion-del-uruguay.jpg",
-      "alt": "Fachada de la Clínica Cooperativa Médica de Concepción del Uruguay",
-      "credito": "Clínica Cooperativa Médica en Concepción del Uruguay, Entre Ríos. Imagen ilustrativa de archivo; no corresponde al establecimiento de la noticia. (Gobonobo/Wikimedia Commons, CC BY-SA 3.0)"
-    },
-    {
-      "slug": "union-europea-veto-gas-natural-licuado-ruso-enero-2027",
-      "href": "notas/union-europea-veto-gas-natural-licuado-ruso-enero-2027.html",
-      "kicker": "Mundo · Unión Europea",
-      "titulo": "La Unión Europea extenderá desde el 1° de enero el veto a todas las importaciones de gas licuado ruso",
-      "bajada": "La prohibición alcanzará a los contratos de largo plazo. El suministro por gasoducto deberá terminar el 30 de septiembre de 2027, con una posible prórroga hasta el 1° de noviembre.",
-      "imagen": "img/buque-metanero-gnl-puerto-santa-cruz-tenerife.jpg",
-      "alt": "Buque metanero con tanques esféricos en el puerto de Santa Cruz de Tenerife",
-      "credito": "El buque metanero LNG AKWA IBOM en el puerto de Santa Cruz de Tenerife, España. Imagen ilustrativa de archivo, septiembre de 2026. (Carlos Teixidor Cadenas/Wikimedia Commons, CC BY 4.0)"
+      "slug": "estados-unidos-ley-prohibicion-autos-chinos-2042",
+      "href": "notas/estados-unidos-ley-prohibicion-autos-chinos-2042.html",
+      "kicker": "Mundo · Estados Unidos y China",
+      "titulo": "Trump firmó una ley que prohíbe durante 15 años los autos vinculados con China en Estados Unidos",
+      "bajada": "La norma alcanza también al software y a componentes de conexión de vehículos relacionados con China, Rusia, Irán y Corea del Norte. El gobierno chino expresó su oposición.",
+      "imagen": "img/byd-atto-3-auto-electrico-singapur-2024.jpg",
+      "alt": "Automóvil eléctrico BYD Atto 3 de color blanco en una calle de Singapur",
+      "credito": "Un BYD Atto 3 eléctrico en Singapur, en 2024. Imagen ilustrativa de archivo. (S5A-0043/Wikimedia Commons, CC BY 4.0)"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-30",
+    "edicion": "2026-12-31",
     "notas": [
       {
-        "slug": "anses-jubilaciones-asignaciones-enero-2027-aumento-1-52",
-        "href": "notas/anses-jubilaciones-asignaciones-enero-2027-aumento-1-52.html",
-        "kicker": "Economía · Jubilaciones y asignaciones",
-        "titulo": "Jubilaciones y asignaciones subirán 1,52% en enero: la mínima pasará a $460.694,41",
-        "bajada": "La ANSES oficializó los nuevos valores, calculados según la inflación de noviembre informada por el INDEC. Además, extendió hasta el 31 de marzo el plazo para presentar la libreta de la AUH.",
-        "imagen": "img/cajeros-automaticos-galicia-plaza-oeste.jpg",
-        "alt": "Dos cajeros automáticos del Banco Galicia en el centro comercial Plaza Oeste",
-        "credito": "Cajeros automáticos del Banco Galicia en Plaza Oeste. Imagen ilustrativa de archivo, octubre de 2026. (Just a Man/Wikimedia Commons, CC BY 4.0)"
+        "slug": "bcra-objetivos-planes-2027-agregados-monetarios-reservas",
+        "href": "notas/bcra-objetivos-planes-2027-agregados-monetarios-reservas.html",
+        "kicker": "Economía · Política monetaria",
+        "titulo": "El BCRA mantendrá en 2027 el control de la cantidad de dinero y no fijó una meta de compra de dólares",
+        "bajada": "El Directorio aprobó los lineamientos para el próximo año. Hasta el 28 de diciembre, la entidad había comprado USD 17.148 millones en 2026, mientras la actividad creció a menor ritmo que en 2025.",
+        "imagen": "img/billete-10000-pesos-moneda-nacional-1961.jpg",
+        "alt": "Billete argentino de diez mil pesos moneda nacional de 1961",
+        "credito": "Billete de diez mil pesos moneda nacional, 1961. Imagen ilustrativa de archivo. (Casa de Moneda/Wikimedia Commons, dominio público)"
       },
       {
-        "slug": "pettovello-cgt-primera-reunion-mesa-dialogo-empleo-salarios",
-        "href": "notas/pettovello-cgt-primera-reunion-mesa-dialogo-empleo-salarios.html",
-        "kicker": "Política · Trabajo",
-        "titulo": "Pettovello recibió a la CGT y acordaron abrir una mesa de diálogo sobre empleo y salarios",
-        "bajada": "Fue el primer encuentro de la ministra de Capital Humano con la conducción de la central sindical. Los gremios plantearon temas como las paritarias, la informalidad laboral y las jubilaciones.",
-        "imagen": "img/edificio-union-ferroviaria-buenos-aires-2021.jpg",
-        "alt": "Edificio de la Unión Ferroviaria sobre la avenida Independencia, en Buenos Aires",
-        "credito": "Edificio de la Unión Ferroviaria, en la Ciudad de Buenos Aires. Imagen ilustrativa de archivo, enero de 2021. (Roblespepe/Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "slug": "cordoba-temporal-29-diciembre-granizo-desborde-suquia-defensa-civil",
-        "href": "notas/cordoba-temporal-29-diciembre-granizo-desborde-suquia-defensa-civil.html",
+        "slug": "cordoba-hoteleria-septiembre-2026-indec-pernoctaciones",
+        "href": "notas/cordoba-hoteleria-septiembre-2026-indec-pernoctaciones.html",
         "kicker": "Provincias · Córdoba",
-        "titulo": "Tormenta con granizo en Córdoba: se desbordó el Suquía y Defensa Civil recibió más de 40 llamados",
-        "bajada": "La lluvia del martes por la noche dejó hasta casi 43 milímetros en una hora y media, según la Dirección de Defensa Civil municipal. Hubo árboles caídos, anegamientos y cortes de tránsito en la Costanera.",
-        "imagen": "img/rio-suquia-dique-mal-paso-dumesnil.jpg",
-        "alt": "Vista del río Suquía desde el dique Mal Paso, en Dumesnil, Córdoba",
-        "credito": "El río Suquía visto desde el dique Mal Paso, en Dumesnil, Córdoba. Imagen ilustrativa de archivo, septiembre de 2022. (Jmmuguerza/Wikimedia Commons, CC BY-SA 4.0)"
+        "titulo": "Las pernoctaciones hoteleras crecieron en cinco de los siete destinos de Córdoba relevados por el INDEC",
+        "bajada": "En septiembre de 2026, la capital provincial lideró con 92.524 pernoctaciones, un 10,3% más que un año antes. La Falda y Mina Clavero registraron caídas.",
+        "imagen": "img/sierras-hotel-alta-gracia-cordoba.jpg",
+        "alt": "Sierras Hotel de Alta Gracia, en Córdoba, con su pileta en primer plano",
+        "credito": "Sierras Hotel de Alta Gracia, Córdoba. Imagen ilustrativa de archivo, mayo de 2026. (Diegodlh/Wikimedia Commons, CC BY-SA 3.0)"
       },
       {
-        "slug": "maiz-record-ventas-exterior-45-millones-toneladas-campana-2025-2026",
-        "href": "notas/maiz-record-ventas-exterior-45-millones-toneladas-campana-2025-2026.html",
-        "kicker": "Negocios · Agro",
-        "titulo": "El maíz superó los 45 millones de toneladas en ventas al exterior y marcó un récord",
-        "bajada": "Las declaraciones de exportación de la campaña 2025/2026 ya exceden la marca del ciclo anterior, cuando faltan casi dos meses para el cierre. La producción también fue récord, según la Bolsa de Comercio de Rosario.",
-        "imagen": "img/silo-cereal-eduardo-castex-la-pampa.jpg",
-        "alt": "Silos de cereal en una zona rural de Eduardo Castex, La Pampa",
-        "credito": "Instalaciones para almacenar cereales en Eduardo Castex, La Pampa. Imagen ilustrativa de archivo, julio de 2013. (Abadillo/Wikimedia Commons, CC BY-SA 3.0)"
+        "slug": "tgs-credito-1100-millones-liquidos-gas-vaca-muerta",
+        "href": "notas/tgs-credito-1100-millones-liquidos-gas-vaca-muerta.html",
+        "kicker": "Negocios · Energía",
+        "titulo": "TGS obtuvo un crédito de USD 1.100 millones para procesar líquidos del gas de Vaca Muerta",
+        "bajada": "Ocho bancos internacionales otorgaron el financiamiento, que puede ampliarse a USD 1.450 millones. El proyecto prevé una inversión superior a USD 3.000 millones e iniciar operaciones en marzo de 2030.",
+        "imagen": "img/polo-petroquimico-ingeniero-white-bahia-blanca.jpg",
+        "alt": "Instalaciones y cañerías del polo petroquímico de Ingeniero White, en Bahía Blanca",
+        "credito": "Polo petroquímico de Ingeniero White, en Bahía Blanca. Imagen ilustrativa de archivo, octubre de 2017. (Juan Corral/Wikimedia Commons, CC BY 2.5 ar)"
       },
       {
-        "slug": "riesgo-pais-803-puntos-mercados-cierre-29-diciembre",
-        "href": "notas/riesgo-pais-803-puntos-mercados-cierre-29-diciembre.html",
-        "kicker": "Mercados · Cierre",
-        "titulo": "El riesgo país subió a 803 puntos y volvió a superar los 800 en la penúltima rueda del año",
-        "bajada": "El indicador de JP Morgan avanzó un día en el que bajaron los bonos soberanos en dólares y el Merval. El dólar mayorista cerró estable, en $1.629.",
-        "imagen": "img/sala-operaciones-financieras-cornell.jpg",
-        "alt": "Sala de operaciones financieras con pantallas de cotizaciones y escritorios",
-        "credito": "Sala de operaciones del Parker Center for Investment Research, en la Universidad Cornell, Estados Unidos. Imagen ilustrativa de archivo, agosto de 2010. (Eustress/Wikimedia Commons, CC BY-SA 3.0)"
+        "slug": "mendoza-clausura-preventiva-hospital-privado-pami",
+        "href": "notas/mendoza-clausura-preventiva-hospital-privado-pami.html",
+        "kicker": "Salud · Mendoza",
+        "titulo": "Mendoza dispuso la clausura preventiva del Hospital Privado, principal centro de PAMI en la provincia",
+        "bajada": "El Ministerio de Salud provincial extendió a todo el establecimiento una medida que había comenzado en el servicio de cirugía, tras detectar nuevas infecciones intrahospitalarias y fallas en los controles.",
+        "imagen": "img/clinica-cooperativa-medica-concepcion-del-uruguay.jpg",
+        "alt": "Fachada de la Clínica Cooperativa Médica de Concepción del Uruguay",
+        "credito": "Clínica Cooperativa Médica en Concepción del Uruguay, Entre Ríos. Imagen ilustrativa de archivo; no corresponde al establecimiento de la noticia. (Gobonobo/Wikimedia Commons, CC BY-SA 3.0)"
+      },
+      {
+        "slug": "union-europea-veto-gas-natural-licuado-ruso-enero-2027",
+        "href": "notas/union-europea-veto-gas-natural-licuado-ruso-enero-2027.html",
+        "kicker": "Mundo · Unión Europea",
+        "titulo": "La Unión Europea extenderá desde el 1° de enero el veto a todas las importaciones de gas licuado ruso",
+        "bajada": "La prohibición alcanzará a los contratos de largo plazo. El suministro por gasoducto deberá terminar el 30 de septiembre de 2027, con una posible prórroga hasta el 1° de noviembre.",
+        "imagen": "img/buque-metanero-gnl-puerto-santa-cruz-tenerife.jpg",
+        "alt": "Buque metanero con tanques esféricos en el puerto de Santa Cruz de Tenerife",
+        "credito": "El buque metanero LNG AKWA IBOM en el puerto de Santa Cruz de Tenerife, España. Imagen ilustrativa de archivo, septiembre de 2026. (Carlos Teixidor Cadenas/Wikimedia Commons, CC BY 4.0)"
       }
     ]
   }

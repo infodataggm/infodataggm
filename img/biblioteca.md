@@ -176,6 +176,11 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 | `polo-petroquimico-ingeniero-white-bahia-blanca.jpg` | negocios, energía, gas, petroquímica, bahía blanca | Juan Corral / Wikimedia Commons (CC BY 2.5 ar), 03/10/2017 | CC BY 2.5 ar | `notas/tgs-credito-1100-millones-liquidos-gas-vaca-muerta.html` |
 | `clinica-cooperativa-medica-concepcion-del-uruguay.jpg` | salud, hospitales, clínicas, entre ríos | Gobonobo / Wikimedia Commons (CC BY-SA 3.0), sin fecha | CC BY-SA 3.0 | `notas/mendoza-clausura-preventiva-hospital-privado-pami.html` |
 | `buque-metanero-gnl-puerto-santa-cruz-tenerife.jpg` | mundo, unión europea, gas, gnl, barcos, españa | Carlos Teixidor Cadenas / Wikimedia Commons (CC BY 4.0), 05/09/2026 | CC BY 4.0 | `notas/union-europea-veto-gas-natural-licuado-ruso-enero-2027.html` |
+| `porton-acceso-quinta-olivos-presidencia-2018.jpg` | política, casa rosada, quinta de olivos, presidencia | Presidencia de la Nación Argentina / Wikimedia Commons (CC BY 2.5 ar), 2018 | CC BY 2.5 ar | `notas/milei-mensaje-fin-de-ano-2027-inflacion-salarios.html` |
+| `chip-tarjeta-credito-pago-sin-contacto.jpg` | tecnología, tarjetas de crédito, pagos, seguridad informática | kuhnmi / Wikimedia Commons (CC BY 2.0), 20/05/2017 | CC BY 2.0 | `notas/prisma-ciberataque-bloqueo-preventivo-tarjetas.html` |
+| `edificio-historico-bolsa-comercio-buenos-aires.jpg` | mercados, bolsa de comercio, buenos aires, historia | National Photo Company Collection / Wikimedia Commons (dominio público), 1908-1919 | dominio público | `notas/mercados-cierre-2026-merval-riesgo-pais-dolar.html` |
+| `senalizacion-sendero-cerca-cerro-champaqui-cordoba.jpg` | provincias, córdoba, champaquí, sierras, turismo | eleviva / Wikimedia Commons (CC BY-SA 3.0), 23/01/2013 | CC BY-SA 3.0 | `notas/cordoba-rescates-sierras-ley-11207-seguro.html` |
+| `byd-atto-3-auto-electrico-singapur-2024.jpg` | mundo, estados unidos, china, automóviles, byd | S5A-0043 / Wikimedia Commons (CC BY 4.0), 14/04/2024 | CC BY 4.0 | `notas/estados-unidos-ley-prohibicion-autos-chinos-2042.html` |
 
 ## Detalle por archivo
 
@@ -2340,3 +2345,53 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Atracando_el_buque_metanero_%22LNG_AKWA_IBOM%22,_de_la_compa%C3%B1%C3%ADa_NLNG._Tenerife,_Espa%C3%B1a.jpg
 - **Uso:**
   - `notas/union-europea-veto-gas-natural-licuado-ruso-enero-2027.html`
+
+### `porton-acceso-quinta-olivos-presidencia-2018.jpg`
+
+- **Etiquetas:** política, casa rosada, quinta de olivos, presidencia
+- **Autor:** Presidencia de la Nación Argentina / Wikimedia Commons (CC BY 2.5 ar)
+- **Licencia:** CC BY 2.5 ar
+- **Origen:** File:Paseo de la republica (porton de olivos) (cropped).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Paseo_de_la_republica_(porton_de_olivos)_(cropped).jpg
+- **Uso:**
+  - `notas/milei-mensaje-fin-de-ano-2027-inflacion-salarios.html`
+
+### `chip-tarjeta-credito-pago-sin-contacto.jpg`
+
+- **Etiquetas:** tecnología, tarjetas de crédito, pagos, seguridad informática
+- **Autor:** kuhnmi / Wikimedia Commons (CC BY 2.0)
+- **Licencia:** CC BY 2.0
+- **Origen:** File:Credit Card Chip (34684294971).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Credit_Card_Chip_(34684294971).jpg
+- **Uso:**
+  - `notas/prisma-ciberataque-bloqueo-preventivo-tarjetas.html`
+
+### `edificio-historico-bolsa-comercio-buenos-aires.jpg`
+
+- **Etiquetas:** mercados, bolsa de comercio, buenos aires, historia
+- **Autor:** National Photo Company Collection / Wikimedia Commons (dominio público)
+- **Licencia:** dominio público
+- **Origen:** File:Stock Exchange, Buenos Aires LCCN2016821468.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Stock_Exchange,_Buenos_Aires_LCCN2016821468.jpg
+- **Uso:**
+  - `notas/mercados-cierre-2026-merval-riesgo-pais-dolar.html`
+
+### `senalizacion-sendero-cerca-cerro-champaqui-cordoba.jpg`
+
+- **Etiquetas:** provincias, córdoba, champaquí, sierras, turismo
+- **Autor:** eleviva / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Señalización cercana al Cerro Champaquí.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Se%C3%B1alizaci%C3%B3n_cercana_al_Cerro_Champaqu%C3%AD.JPG
+- **Uso:**
+  - `notas/cordoba-rescates-sierras-ley-11207-seguro.html`
+
+### `byd-atto-3-auto-electrico-singapur-2024.jpg`
+
+- **Etiquetas:** mundo, estados unidos, china, automóviles, byd
+- **Autor:** S5A-0043 / Wikimedia Commons (CC BY 4.0)
+- **Licencia:** CC BY 4.0
+- **Origen:** File:(SGP-Singapore) BYD Atto 3 SMHxxxxG 2024-04-14.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_BYD_Atto_3_SMHxxxxG_2024-04-14.jpg
+- **Uso:**
+  - `notas/estados-unidos-ley-prohibicion-autos-chinos-2042.html`
