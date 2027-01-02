@@ -186,6 +186,12 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 | `palacio-congreso-nacional-taxis-2008.jpg` | política, congreso, buenos aires | Cezary Piwowarski / Wikimedia Commons (CC BY-SA 4.0), 13/02/2008 | CC BY-SA 4.0 | `notas/gobierno-preve-extraordinarias-febrero-2027-congreso.html` |
 | `calle-villa-general-belgrano-cordoba-2014.jpg` | provincias, córdoba, villa general belgrano, calamuchita, turismo | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), 12/02/2014 | CC BY-SA 3.0 | `notas/cordoba-turismo-enero-2027-ocupacion-75.html` |
 | `dunas-erg-chebbi-atardecer-marruecos-2021.jpg` | deportes, dakar, marruecos, desierto | Thomas Fuhrmann / Wikimedia Commons (CC BY-SA 4.0), 08/11/2021 | CC BY-SA 4.0 | `notas/dakar-2027-kevin-benavides-autos-portugal-marruecos.html` |
+| `sede-bcra-san-nicolas-leandro-kibisz-2012.jpg` | mercados, bcra, banco central, dólar, bandas cambiarias | Leandro Kibisz / Wikimedia Commons (CC BY-SA 3.0), 02/09/2012 | CC BY-SA 3.0 | `portada (index.html)`, `notas/banda-cambiaria-enero-2027-mayor-amplitud-techo-2061.html` |
+| `calle-florida-comercios-buenos-aires-2007.jpg` | negocios, empresas, comercio, calle florida, buenos aires | Chris Goldberg / Wikimedia Commons (CC BY 2.0), 01/12/2007 | CC BY 2.0 | `portada (index.html)`, `notas/empresas-argentinas-2027-mas-sociedades-menos-empleadores-morosidad.html` |
+| `google-campus-mountain-view-vista-aerea-2013.jpg` | tecnología, google, gemini, inteligencia artificial, ciberseguridad | Austin McKinley / Wikimedia Commons (CC BY 3.0), 25/05/2013 | CC BY 3.0 | `portada (index.html)`, `notas/google-robo-codigo-dos-modelos-gemini-entorno-pruebas.html` |
+| `centro-medico-osecac-monserrat-buenos-aires-2026.jpg` | salud, vacunación, centro médico, virus sincicial respiratorio | Just a Man / Wikimedia Commons (CC BY 4.0), 26/11/2026 | CC BY 4.0 | `portada (index.html)`, `notas/vacunacion-virus-sincicial-respiratorio-embarazadas-enero-2027.html` |
+| `supercelda-varela-san-luis-2025.jpg` | vida sana, tormentas, prevención, supercelda, alertas | Máximo Matassa / Wikimedia Commons (CC BY-SA 4.0), 06/01/2025 | CC BY-SA 4.0 | `portada (index.html)`, `notas/alerta-amarilla-tormentas-11-provincias-sabado-2-enero-recomendaciones.html` |
+| `cine-america-cine-club-santa-fe-2026.jpg` | artes, cine, estrenos, santa fe | Tanque1 / Wikimedia Commons (CC BY-SA 4.0), 13/10/2026 | CC BY-SA 4.0 | `portada (index.html)`, `notas/estrenos-cine-enero-2027-jumanji-angry-birds-beekeeper-2.html` |
 
 ## Detalle por archivo
 
@@ -2450,3 +2456,69 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:Erg_Chebbi_sunset.jpg
 - **Uso:**
   - `notas/dakar-2027-kevin-benavides-autos-portugal-marruecos.html`
+
+### `sede-bcra-san-nicolas-leandro-kibisz-2012.jpg`
+
+- **Etiquetas:** mercados, bcra, banco central, dólar, bandas cambiarias
+- **Autor:** Leandro Kibisz / Wikimedia Commons (CC BY-SA 3.0), 02/09/2012
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:CABA - San Nicolás - Sede del Banco Central de la República Argentina.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:CABA_-_San_Nicol%C3%A1s_-_Sede_del_Banco_Central_de_la_Rep%C3%BAblica_Argentina.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/banda-cambiaria-enero-2027-mayor-amplitud-techo-2061.html` — La banda cambiaria comenzó 2027 con su mayor amplitud desde su creación y el techo llegará a $2.061,39 a fin de enero (02/01/2027)
+
+### `calle-florida-comercios-buenos-aires-2007.jpg`
+
+- **Etiquetas:** negocios, empresas, comercio, calle florida, buenos aires
+- **Autor:** Chris Goldberg / Wikimedia Commons (CC BY 2.0), 01/12/2007
+- **Licencia:** CC BY 2.0
+- **Origen:** File:Florida Street BA4.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Florida_Street_BA4.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/empresas-argentinas-2027-mas-sociedades-menos-empleadores-morosidad.html` — Las empresas argentinas arrancan 2027 con más sociedades nuevas, menos empleadores y mayor morosidad (02/01/2027)
+
+### `google-campus-mountain-view-vista-aerea-2013.jpg`
+
+- **Etiquetas:** tecnología, google, gemini, inteligencia artificial, ciberseguridad
+- **Autor:** Austin McKinley / Wikimedia Commons (CC BY 3.0), 25/05/2013
+- **Licencia:** CC BY 3.0
+- **Origen:** File:Google Campus, Mountain View, CA.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/google-robo-codigo-dos-modelos-gemini-entorno-pruebas.html` — Google informó que un atacante copió el código de dos modelos Gemini en un acceso no autorizado a un entorno de pruebas (02/01/2027)
+
+### `centro-medico-osecac-monserrat-buenos-aires-2026.jpg`
+
+- **Etiquetas:** salud, vacunación, centro médico, virus sincicial respiratorio
+- **Autor:** Just a Man / Wikimedia Commons (CC BY 4.0), 26/11/2026
+- **Licencia:** CC BY 4.0
+- **Origen:** File:Centro médico de Osecac en Monserrat - (2).jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Centro_m%C3%A9dico_de_Osecac_en_Monserrat_-_(2).jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/vacunacion-virus-sincicial-respiratorio-embarazadas-enero-2027.html` — Comenzó en todo el país la vacunación contra el virus sincicial respiratorio para embarazadas (02/01/2027)
+
+### `supercelda-varela-san-luis-2025.jpg`
+
+- **Etiquetas:** vida sana, tormentas, prevención, supercelda, alertas
+- **Autor:** Máximo Matassa / Wikimedia Commons (CC BY-SA 4.0), 06/01/2025
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Supercelda en Varela, San Luis.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Supercelda_en_Varela,_San_Luis.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/alerta-amarilla-tormentas-11-provincias-sabado-2-enero-recomendaciones.html` — Alerta amarilla por tormentas en 11 provincias para este sábado: qué recomienda el SMN para cuidarse (02/01/2027)
+
+### `cine-america-cine-club-santa-fe-2026.jpg`
+
+- **Etiquetas:** artes, cine, estrenos, santa fe
+- **Autor:** Tanque1 / Wikimedia Commons (CC BY-SA 4.0), 13/10/2026
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Fachada y marquesina del Cine América - Cine Club Santa Fe.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Fachada_y_marquesina_del_Cine_Am%C3%A9rica_-_Cine_Club_Santa_Fe.jpg
+- **Uso:**
+  - `portada (index.html)`
+  - `notas/estrenos-cine-enero-2027-jumanji-angry-birds-beekeeper-2.html` — Estrenos de enero: Jumanji, Angry Birds 3 y el regreso de Jason Statham encabezan la cartelera de verano (02/01/2027)
