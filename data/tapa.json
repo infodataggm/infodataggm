@@ -1,163 +1,163 @@
 {
-  "edicion": "2027-01-01",
+  "edicion": "2027-01-02",
   "lead": {
-    "slug": "milei-mensaje-fin-de-ano-2027-inflacion-salarios",
-    "href": "notas/milei-mensaje-fin-de-ano-2027-inflacion-salarios.html",
-    "kicker": "Política · Casa Rosada",
-    "titulo": "Milei prometió para 2027 menos inflación y una recuperación del poder adquisitivo",
-    "bajada": "En su mensaje de fin de año, el Presidente hizo un balance de sus tres años de gestión y reconoció que millones de argentinos todavía esperan que la mejora económica llegue plenamente a sus hogares.",
-    "imagen": "img/porton-acceso-quinta-olivos-presidencia-2018.jpg",
-    "alt": "Portón de acceso a la Quinta de Olivos",
-    "credito": "Portón de acceso a la Quinta de Olivos, en 2018. Imagen ilustrativa de archivo. (Presidencia de la Nación Argentina/Wikimedia Commons, CC BY 2.5 ar)"
+    "slug": "iran-ataques-estados-unidos-israel-respuesta-cancilleria",
+    "href": "notas/iran-ataques-estados-unidos-israel-respuesta-cancilleria.html",
+    "kicker": "Mundo · Medio Oriente",
+    "titulo": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán y Teherán respondió con misiles",
+    "bajada": "La ofensiva comenzó la noche del 1° de enero y se extendió a varias ciudades iraníes. La Cancillería argentina recomendó evitar viajes a Medio Oriente.",
+    "imagen": "img/teheran-vista-cordillera-alborz-2015.jpg",
+    "alt": "Vista de Teherán con los montes Alborz al fondo",
+    "credito": "Vista de Teherán, la capital de Irán, con los montes Alborz al fondo, en 2015. Imagen ilustrativa de archivo. (Mhsheikholeslami/Wikimedia Commons (CC BY-SA 4.0))"
   },
   "secundarias": [
     {
-      "slug": "prisma-ciberataque-bloqueo-preventivo-tarjetas",
-      "href": "notas/prisma-ciberataque-bloqueo-preventivo-tarjetas.html",
-      "kicker": "Tecnología · Seguridad informática",
-      "titulo": "Bancos bloquearon tarjetas de crédito tras un ciberataque a la procesadora Prisma",
-      "bajada": "La empresa confirmó que un acceso no autorizado comprometió información de algunas tarjetas de distintos bancos. Los plásticos alcanzados serán reemplazados; todavía no se informó la cantidad total de afectados.",
-      "imagen": "img/chip-tarjeta-credito-pago-sin-contacto.jpg",
-      "alt": "Detalle del chip y del símbolo de pago sin contacto de una tarjeta de crédito",
-      "credito": "Chip de una tarjeta de crédito con el símbolo de pago sin contacto. Imagen ilustrativa de archivo. (kuhnmi/Wikimedia Commons, CC BY 2.0)"
+      "slug": "retenciones-2027-baja-gradual-soja-maiz-girasol",
+      "href": "notas/retenciones-2027-baja-gradual-soja-maiz-girasol.html",
+      "kicker": "Economía · Agro",
+      "titulo": "Comenzó la baja gradual de retenciones a la soja, el maíz, el sorgo y el girasol",
+      "bajada": "Desde el 1° de enero rige el cronograma del Decreto 423/2026, que se extenderá hasta diciembre de 2028. La soja pasó del 24% al 23,75%.",
+      "imagen": "img/campo-soja-clark-county-2020.jpg",
+      "alt": "Campo de soja con plantas verdes",
+      "credito": "Campo de soja en Clark County, Wisconsin, Estados Unidos, en 2020. Imagen ilustrativa de archivo. (Jeff the quiet/Wikimedia Commons (CC0))"
     },
     {
-      "slug": "mercados-cierre-2026-merval-riesgo-pais-dolar",
-      "href": "notas/mercados-cierre-2026-merval-riesgo-pais-dolar.html",
-      "kicker": "Mercados · Balance anual",
-      "titulo": "El Merval perdió 24,1% en dólares durante 2026 y el riesgo país cerró el año en 801 puntos",
-      "bajada": "La recuperación de diciembre no alcanzó para revertir el resultado anual de las acciones. El dólar de venta del Banco Nación terminó en $1.655, con una suba del 11,8% en el año.",
-      "imagen": "img/edificio-historico-bolsa-comercio-buenos-aires.jpg",
-      "alt": "Fotografía histórica del edificio de la Bolsa de Comercio de Buenos Aires",
-      "credito": "Edificio de la Bolsa de Comercio de Buenos Aires, en una fotografía tomada entre 1908 y 1919. Imagen ilustrativa de archivo. (National Photo Company Collection/Wikimedia Commons, dominio público)"
+      "slug": "gobierno-preve-extraordinarias-febrero-2027-congreso",
+      "href": "notas/gobierno-preve-extraordinarias-febrero-2027-congreso.html",
+      "kicker": "Política · Congreso",
+      "titulo": "El Gobierno prevé convocar a sesiones extraordinarias en febrero para tratar proyectos pendientes",
+      "bajada": "La Casa Rosada buscará retomar en el Congreso la Ley Malvinas, el acuerdo comercial con Estados Unidos y la reforma del mercado de capitales, según Infobae.",
+      "imagen": "img/palacio-congreso-nacional-taxis-2008.jpg",
+      "alt": "Fachada del Palacio del Congreso Nacional con taxis en primer plano",
+      "credito": "Palacio del Congreso Nacional, en Buenos Aires, en 2008. Imagen ilustrativa de archivo. (Cezary Piwowarski/Wikimedia Commons (CC BY-SA 4.0))"
     }
   ],
   "abajo": [
     {
-      "slug": "cordoba-rescates-sierras-ley-11207-seguro",
-      "href": "notas/cordoba-rescates-sierras-ley-11207-seguro.html",
+      "slug": "cordoba-turismo-enero-2027-ocupacion-75",
+      "href": "notas/cordoba-turismo-enero-2027-ocupacion-75.html",
       "kicker": "Provincias · Córdoba",
-      "titulo": "Córdoba exige seguro de rescate desde este 1° de enero para ingresar a zonas de riesgo en las sierras",
-      "bajada": "La Ley 11.207 también pide una inscripción previa y precisa cómo la Provincia recuperará los gastos de búsqueda, socorro y rescate. Alcanza a excursionistas particulares, guías y prestadores turísticos.",
-      "imagen": "img/senalizacion-sendero-cerca-cerro-champaqui-cordoba.jpg",
-      "alt": "Cartel de señalización en un sendero cercano al cerro Champaquí, en Córdoba",
-      "credito": "Señalización cercana al cerro Champaquí, Córdoba, en 2013. Imagen ilustrativa de archivo. (eleviva/Wikimedia Commons, CC BY-SA 3.0)"
+      "titulo": "Córdoba comenzó 2027 con una ocupación turística del 75,26% y cinco destinos completos",
+      "bajada": "Según la Agencia Córdoba Turismo, cada visitante gasta en promedio $151.543 por día. El organismo proyecta un impacto de $74.633 millones para el fin de semana largo.",
+      "imagen": "img/calle-villa-general-belgrano-cordoba-2014.jpg",
+      "alt": "Calle arbolada con autos estacionados en Villa General Belgrano, Córdoba",
+      "credito": "Calle de Villa General Belgrano, en el valle de Calamuchita, Córdoba, en 2014. Imagen ilustrativa de archivo. (Lcsrns/Wikimedia Commons (CC BY-SA 3.0))"
     },
     {
-      "slug": "estados-unidos-ley-prohibicion-autos-chinos-2042",
-      "href": "notas/estados-unidos-ley-prohibicion-autos-chinos-2042.html",
-      "kicker": "Mundo · Estados Unidos y China",
-      "titulo": "Trump firmó una ley que prohíbe durante 15 años los autos vinculados con China en Estados Unidos",
-      "bajada": "La norma alcanza también al software y a componentes de conexión de vehículos relacionados con China, Rusia, Irán y Corea del Norte. El gobierno chino expresó su oposición.",
-      "imagen": "img/byd-atto-3-auto-electrico-singapur-2024.jpg",
-      "alt": "Automóvil eléctrico BYD Atto 3 de color blanco en una calle de Singapur",
-      "credito": "Un BYD Atto 3 eléctrico en Singapur, en 2024. Imagen ilustrativa de archivo. (S5A-0043/Wikimedia Commons, CC BY 4.0)"
+      "slug": "dakar-2027-kevin-benavides-autos-portugal-marruecos",
+      "href": "notas/dakar-2027-kevin-benavides-autos-portugal-marruecos.html",
+      "kicker": "Deportes · Rally Dakar",
+      "titulo": "Kevin Benavides correrá en la máxima categoría de autos un Dakar que vuelve a África",
+      "bajada": "La edición 49° se disputará del 9 al 23 de enero en Portugal y Marruecos. El salteño competirá con el equipo Overdrive y tendrá a Lisandro Sisterna como navegante.",
+      "imagen": "img/dunas-erg-chebbi-atardecer-marruecos-2021.jpg",
+      "alt": "Atardecer sobre las dunas de Erg Chebbi, en el desierto de Marruecos",
+      "credito": "Atardecer sobre las dunas de Erg Chebbi, en el desierto del Sahara, Marruecos, en 2021. Imagen ilustrativa de archivo. (Thomas Fuhrmann/Wikimedia Commons (CC BY-SA 4.0))"
     }
   ],
   "notas_hoy": [
     {
-      "slug": "milei-mensaje-fin-de-ano-2027-inflacion-salarios",
-      "href": "notas/milei-mensaje-fin-de-ano-2027-inflacion-salarios.html",
-      "kicker": "Política · Casa Rosada",
-      "titulo": "Milei prometió para 2027 menos inflación y una recuperación del poder adquisitivo",
-      "bajada": "En su mensaje de fin de año, el Presidente hizo un balance de sus tres años de gestión y reconoció que millones de argentinos todavía esperan que la mejora económica llegue plenamente a sus hogares.",
-      "imagen": "img/porton-acceso-quinta-olivos-presidencia-2018.jpg",
-      "alt": "Portón de acceso a la Quinta de Olivos",
-      "credito": "Portón de acceso a la Quinta de Olivos, en 2018. Imagen ilustrativa de archivo. (Presidencia de la Nación Argentina/Wikimedia Commons, CC BY 2.5 ar)"
+      "slug": "iran-ataques-estados-unidos-israel-respuesta-cancilleria",
+      "href": "notas/iran-ataques-estados-unidos-israel-respuesta-cancilleria.html",
+      "kicker": "Mundo · Medio Oriente",
+      "titulo": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán y Teherán respondió con misiles",
+      "bajada": "La ofensiva comenzó la noche del 1° de enero y se extendió a varias ciudades iraníes. La Cancillería argentina recomendó evitar viajes a Medio Oriente.",
+      "imagen": "img/teheran-vista-cordillera-alborz-2015.jpg",
+      "alt": "Vista de Teherán con los montes Alborz al fondo",
+      "credito": "Vista de Teherán, la capital de Irán, con los montes Alborz al fondo, en 2015. Imagen ilustrativa de archivo. (Mhsheikholeslami/Wikimedia Commons (CC BY-SA 4.0))"
     },
     {
-      "slug": "prisma-ciberataque-bloqueo-preventivo-tarjetas",
-      "href": "notas/prisma-ciberataque-bloqueo-preventivo-tarjetas.html",
-      "kicker": "Tecnología · Seguridad informática",
-      "titulo": "Bancos bloquearon tarjetas de crédito tras un ciberataque a la procesadora Prisma",
-      "bajada": "La empresa confirmó que un acceso no autorizado comprometió información de algunas tarjetas de distintos bancos. Los plásticos alcanzados serán reemplazados; todavía no se informó la cantidad total de afectados.",
-      "imagen": "img/chip-tarjeta-credito-pago-sin-contacto.jpg",
-      "alt": "Detalle del chip y del símbolo de pago sin contacto de una tarjeta de crédito",
-      "credito": "Chip de una tarjeta de crédito con el símbolo de pago sin contacto. Imagen ilustrativa de archivo. (kuhnmi/Wikimedia Commons, CC BY 2.0)"
+      "slug": "retenciones-2027-baja-gradual-soja-maiz-girasol",
+      "href": "notas/retenciones-2027-baja-gradual-soja-maiz-girasol.html",
+      "kicker": "Economía · Agro",
+      "titulo": "Comenzó la baja gradual de retenciones a la soja, el maíz, el sorgo y el girasol",
+      "bajada": "Desde el 1° de enero rige el cronograma del Decreto 423/2026, que se extenderá hasta diciembre de 2028. La soja pasó del 24% al 23,75%.",
+      "imagen": "img/campo-soja-clark-county-2020.jpg",
+      "alt": "Campo de soja con plantas verdes",
+      "credito": "Campo de soja en Clark County, Wisconsin, Estados Unidos, en 2020. Imagen ilustrativa de archivo. (Jeff the quiet/Wikimedia Commons (CC0))"
     },
     {
-      "slug": "mercados-cierre-2026-merval-riesgo-pais-dolar",
-      "href": "notas/mercados-cierre-2026-merval-riesgo-pais-dolar.html",
-      "kicker": "Mercados · Balance anual",
-      "titulo": "El Merval perdió 24,1% en dólares durante 2026 y el riesgo país cerró el año en 801 puntos",
-      "bajada": "La recuperación de diciembre no alcanzó para revertir el resultado anual de las acciones. El dólar de venta del Banco Nación terminó en $1.655, con una suba del 11,8% en el año.",
-      "imagen": "img/edificio-historico-bolsa-comercio-buenos-aires.jpg",
-      "alt": "Fotografía histórica del edificio de la Bolsa de Comercio de Buenos Aires",
-      "credito": "Edificio de la Bolsa de Comercio de Buenos Aires, en una fotografía tomada entre 1908 y 1919. Imagen ilustrativa de archivo. (National Photo Company Collection/Wikimedia Commons, dominio público)"
+      "slug": "gobierno-preve-extraordinarias-febrero-2027-congreso",
+      "href": "notas/gobierno-preve-extraordinarias-febrero-2027-congreso.html",
+      "kicker": "Política · Congreso",
+      "titulo": "El Gobierno prevé convocar a sesiones extraordinarias en febrero para tratar proyectos pendientes",
+      "bajada": "La Casa Rosada buscará retomar en el Congreso la Ley Malvinas, el acuerdo comercial con Estados Unidos y la reforma del mercado de capitales, según Infobae.",
+      "imagen": "img/palacio-congreso-nacional-taxis-2008.jpg",
+      "alt": "Fachada del Palacio del Congreso Nacional con taxis en primer plano",
+      "credito": "Palacio del Congreso Nacional, en Buenos Aires, en 2008. Imagen ilustrativa de archivo. (Cezary Piwowarski/Wikimedia Commons (CC BY-SA 4.0))"
     },
     {
-      "slug": "cordoba-rescates-sierras-ley-11207-seguro",
-      "href": "notas/cordoba-rescates-sierras-ley-11207-seguro.html",
+      "slug": "cordoba-turismo-enero-2027-ocupacion-75",
+      "href": "notas/cordoba-turismo-enero-2027-ocupacion-75.html",
       "kicker": "Provincias · Córdoba",
-      "titulo": "Córdoba exige seguro de rescate desde este 1° de enero para ingresar a zonas de riesgo en las sierras",
-      "bajada": "La Ley 11.207 también pide una inscripción previa y precisa cómo la Provincia recuperará los gastos de búsqueda, socorro y rescate. Alcanza a excursionistas particulares, guías y prestadores turísticos.",
-      "imagen": "img/senalizacion-sendero-cerca-cerro-champaqui-cordoba.jpg",
-      "alt": "Cartel de señalización en un sendero cercano al cerro Champaquí, en Córdoba",
-      "credito": "Señalización cercana al cerro Champaquí, Córdoba, en 2013. Imagen ilustrativa de archivo. (eleviva/Wikimedia Commons, CC BY-SA 3.0)"
+      "titulo": "Córdoba comenzó 2027 con una ocupación turística del 75,26% y cinco destinos completos",
+      "bajada": "Según la Agencia Córdoba Turismo, cada visitante gasta en promedio $151.543 por día. El organismo proyecta un impacto de $74.633 millones para el fin de semana largo.",
+      "imagen": "img/calle-villa-general-belgrano-cordoba-2014.jpg",
+      "alt": "Calle arbolada con autos estacionados en Villa General Belgrano, Córdoba",
+      "credito": "Calle de Villa General Belgrano, en el valle de Calamuchita, Córdoba, en 2014. Imagen ilustrativa de archivo. (Lcsrns/Wikimedia Commons (CC BY-SA 3.0))"
     },
     {
-      "slug": "estados-unidos-ley-prohibicion-autos-chinos-2042",
-      "href": "notas/estados-unidos-ley-prohibicion-autos-chinos-2042.html",
-      "kicker": "Mundo · Estados Unidos y China",
-      "titulo": "Trump firmó una ley que prohíbe durante 15 años los autos vinculados con China en Estados Unidos",
-      "bajada": "La norma alcanza también al software y a componentes de conexión de vehículos relacionados con China, Rusia, Irán y Corea del Norte. El gobierno chino expresó su oposición.",
-      "imagen": "img/byd-atto-3-auto-electrico-singapur-2024.jpg",
-      "alt": "Automóvil eléctrico BYD Atto 3 de color blanco en una calle de Singapur",
-      "credito": "Un BYD Atto 3 eléctrico en Singapur, en 2024. Imagen ilustrativa de archivo. (S5A-0043/Wikimedia Commons, CC BY 4.0)"
+      "slug": "dakar-2027-kevin-benavides-autos-portugal-marruecos",
+      "href": "notas/dakar-2027-kevin-benavides-autos-portugal-marruecos.html",
+      "kicker": "Deportes · Rally Dakar",
+      "titulo": "Kevin Benavides correrá en la máxima categoría de autos un Dakar que vuelve a África",
+      "bajada": "La edición 49° se disputará del 9 al 23 de enero en Portugal y Marruecos. El salteño competirá con el equipo Overdrive y tendrá a Lisandro Sisterna como navegante.",
+      "imagen": "img/dunas-erg-chebbi-atardecer-marruecos-2021.jpg",
+      "alt": "Atardecer sobre las dunas de Erg Chebbi, en el desierto de Marruecos",
+      "credito": "Atardecer sobre las dunas de Erg Chebbi, en el desierto del Sahara, Marruecos, en 2021. Imagen ilustrativa de archivo. (Thomas Fuhrmann/Wikimedia Commons (CC BY-SA 4.0))"
     }
   ],
   "anterior": {
-    "edicion": "2026-12-31",
+    "edicion": "2027-01-01",
     "notas": [
       {
-        "slug": "bcra-objetivos-planes-2027-agregados-monetarios-reservas",
-        "href": "notas/bcra-objetivos-planes-2027-agregados-monetarios-reservas.html",
-        "kicker": "Economía · Política monetaria",
-        "titulo": "El BCRA mantendrá en 2027 el control de la cantidad de dinero y no fijó una meta de compra de dólares",
-        "bajada": "El Directorio aprobó los lineamientos para el próximo año. Hasta el 28 de diciembre, la entidad había comprado USD 17.148 millones en 2026, mientras la actividad creció a menor ritmo que en 2025.",
-        "imagen": "img/billete-10000-pesos-moneda-nacional-1961.jpg",
-        "alt": "Billete argentino de diez mil pesos moneda nacional de 1961",
-        "credito": "Billete de diez mil pesos moneda nacional, 1961. Imagen ilustrativa de archivo. (Casa de Moneda/Wikimedia Commons, dominio público)"
+        "slug": "milei-mensaje-fin-de-ano-2027-inflacion-salarios",
+        "href": "notas/milei-mensaje-fin-de-ano-2027-inflacion-salarios.html",
+        "kicker": "Política · Casa Rosada",
+        "titulo": "Milei prometió para 2027 menos inflación y una recuperación del poder adquisitivo",
+        "bajada": "En su mensaje de fin de año, el Presidente hizo un balance de sus tres años de gestión y reconoció que millones de argentinos todavía esperan que la mejora económica llegue plenamente a sus hogares.",
+        "imagen": "img/porton-acceso-quinta-olivos-presidencia-2018.jpg",
+        "alt": "Portón de acceso a la Quinta de Olivos",
+        "credito": "Portón de acceso a la Quinta de Olivos, en 2018. Imagen ilustrativa de archivo. (Presidencia de la Nación Argentina/Wikimedia Commons, CC BY 2.5 ar)"
       },
       {
-        "slug": "cordoba-hoteleria-septiembre-2026-indec-pernoctaciones",
-        "href": "notas/cordoba-hoteleria-septiembre-2026-indec-pernoctaciones.html",
+        "slug": "prisma-ciberataque-bloqueo-preventivo-tarjetas",
+        "href": "notas/prisma-ciberataque-bloqueo-preventivo-tarjetas.html",
+        "kicker": "Tecnología · Seguridad informática",
+        "titulo": "Bancos bloquearon tarjetas de crédito tras un ciberataque a la procesadora Prisma",
+        "bajada": "La empresa confirmó que un acceso no autorizado comprometió información de algunas tarjetas de distintos bancos. Los plásticos alcanzados serán reemplazados; todavía no se informó la cantidad total de afectados.",
+        "imagen": "img/chip-tarjeta-credito-pago-sin-contacto.jpg",
+        "alt": "Detalle del chip y del símbolo de pago sin contacto de una tarjeta de crédito",
+        "credito": "Chip de una tarjeta de crédito con el símbolo de pago sin contacto. Imagen ilustrativa de archivo. (kuhnmi/Wikimedia Commons, CC BY 2.0)"
+      },
+      {
+        "slug": "mercados-cierre-2026-merval-riesgo-pais-dolar",
+        "href": "notas/mercados-cierre-2026-merval-riesgo-pais-dolar.html",
+        "kicker": "Mercados · Balance anual",
+        "titulo": "El Merval perdió 24,1% en dólares durante 2026 y el riesgo país cerró el año en 801 puntos",
+        "bajada": "La recuperación de diciembre no alcanzó para revertir el resultado anual de las acciones. El dólar de venta del Banco Nación terminó en $1.655, con una suba del 11,8% en el año.",
+        "imagen": "img/edificio-historico-bolsa-comercio-buenos-aires.jpg",
+        "alt": "Fotografía histórica del edificio de la Bolsa de Comercio de Buenos Aires",
+        "credito": "Edificio de la Bolsa de Comercio de Buenos Aires, en una fotografía tomada entre 1908 y 1919. Imagen ilustrativa de archivo. (National Photo Company Collection/Wikimedia Commons, dominio público)"
+      },
+      {
+        "slug": "cordoba-rescates-sierras-ley-11207-seguro",
+        "href": "notas/cordoba-rescates-sierras-ley-11207-seguro.html",
         "kicker": "Provincias · Córdoba",
-        "titulo": "Las pernoctaciones hoteleras crecieron en cinco de los siete destinos de Córdoba relevados por el INDEC",
-        "bajada": "En septiembre de 2026, la capital provincial lideró con 92.524 pernoctaciones, un 10,3% más que un año antes. La Falda y Mina Clavero registraron caídas.",
-        "imagen": "img/sierras-hotel-alta-gracia-cordoba.jpg",
-        "alt": "Sierras Hotel de Alta Gracia, en Córdoba, con su pileta en primer plano",
-        "credito": "Sierras Hotel de Alta Gracia, Córdoba. Imagen ilustrativa de archivo, mayo de 2026. (Diegodlh/Wikimedia Commons, CC BY-SA 3.0)"
+        "titulo": "Córdoba exige seguro de rescate desde este 1° de enero para ingresar a zonas de riesgo en las sierras",
+        "bajada": "La Ley 11.207 también pide una inscripción previa y precisa cómo la Provincia recuperará los gastos de búsqueda, socorro y rescate. Alcanza a excursionistas particulares, guías y prestadores turísticos.",
+        "imagen": "img/senalizacion-sendero-cerca-cerro-champaqui-cordoba.jpg",
+        "alt": "Cartel de señalización en un sendero cercano al cerro Champaquí, en Córdoba",
+        "credito": "Señalización cercana al cerro Champaquí, Córdoba, en 2013. Imagen ilustrativa de archivo. (eleviva/Wikimedia Commons, CC BY-SA 3.0)"
       },
       {
-        "slug": "tgs-credito-1100-millones-liquidos-gas-vaca-muerta",
-        "href": "notas/tgs-credito-1100-millones-liquidos-gas-vaca-muerta.html",
-        "kicker": "Negocios · Energía",
-        "titulo": "TGS obtuvo un crédito de USD 1.100 millones para procesar líquidos del gas de Vaca Muerta",
-        "bajada": "Ocho bancos internacionales otorgaron el financiamiento, que puede ampliarse a USD 1.450 millones. El proyecto prevé una inversión superior a USD 3.000 millones e iniciar operaciones en marzo de 2030.",
-        "imagen": "img/polo-petroquimico-ingeniero-white-bahia-blanca.jpg",
-        "alt": "Instalaciones y cañerías del polo petroquímico de Ingeniero White, en Bahía Blanca",
-        "credito": "Polo petroquímico de Ingeniero White, en Bahía Blanca. Imagen ilustrativa de archivo, octubre de 2017. (Juan Corral/Wikimedia Commons, CC BY 2.5 ar)"
-      },
-      {
-        "slug": "mendoza-clausura-preventiva-hospital-privado-pami",
-        "href": "notas/mendoza-clausura-preventiva-hospital-privado-pami.html",
-        "kicker": "Salud · Mendoza",
-        "titulo": "Mendoza dispuso la clausura preventiva del Hospital Privado, principal centro de PAMI en la provincia",
-        "bajada": "El Ministerio de Salud provincial extendió a todo el establecimiento una medida que había comenzado en el servicio de cirugía, tras detectar nuevas infecciones intrahospitalarias y fallas en los controles.",
-        "imagen": "img/clinica-cooperativa-medica-concepcion-del-uruguay.jpg",
-        "alt": "Fachada de la Clínica Cooperativa Médica de Concepción del Uruguay",
-        "credito": "Clínica Cooperativa Médica en Concepción del Uruguay, Entre Ríos. Imagen ilustrativa de archivo; no corresponde al establecimiento de la noticia. (Gobonobo/Wikimedia Commons, CC BY-SA 3.0)"
-      },
-      {
-        "slug": "union-europea-veto-gas-natural-licuado-ruso-enero-2027",
-        "href": "notas/union-europea-veto-gas-natural-licuado-ruso-enero-2027.html",
-        "kicker": "Mundo · Unión Europea",
-        "titulo": "La Unión Europea extenderá desde el 1° de enero el veto a todas las importaciones de gas licuado ruso",
-        "bajada": "La prohibición alcanzará a los contratos de largo plazo. El suministro por gasoducto deberá terminar el 30 de septiembre de 2027, con una posible prórroga hasta el 1° de noviembre.",
-        "imagen": "img/buque-metanero-gnl-puerto-santa-cruz-tenerife.jpg",
-        "alt": "Buque metanero con tanques esféricos en el puerto de Santa Cruz de Tenerife",
-        "credito": "El buque metanero LNG AKWA IBOM en el puerto de Santa Cruz de Tenerife, España. Imagen ilustrativa de archivo, septiembre de 2026. (Carlos Teixidor Cadenas/Wikimedia Commons, CC BY 4.0)"
+        "slug": "estados-unidos-ley-prohibicion-autos-chinos-2042",
+        "href": "notas/estados-unidos-ley-prohibicion-autos-chinos-2042.html",
+        "kicker": "Mundo · Estados Unidos y China",
+        "titulo": "Trump firmó una ley que prohíbe durante 15 años los autos vinculados con China en Estados Unidos",
+        "bajada": "La norma alcanza también al software y a componentes de conexión de vehículos relacionados con China, Rusia, Irán y Corea del Norte. El gobierno chino expresó su oposición.",
+        "imagen": "img/byd-atto-3-auto-electrico-singapur-2024.jpg",
+        "alt": "Automóvil eléctrico BYD Atto 3 de color blanco en una calle de Singapur",
+        "credito": "Un BYD Atto 3 eléctrico en Singapur, en 2024. Imagen ilustrativa de archivo. (S5A-0043/Wikimedia Commons, CC BY 4.0)"
       }
     ]
   }

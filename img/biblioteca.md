@@ -181,6 +181,11 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 | `edificio-historico-bolsa-comercio-buenos-aires.jpg` | mercados, bolsa de comercio, buenos aires, historia | National Photo Company Collection / Wikimedia Commons (dominio público), 1908-1919 | dominio público | `notas/mercados-cierre-2026-merval-riesgo-pais-dolar.html` |
 | `senalizacion-sendero-cerca-cerro-champaqui-cordoba.jpg` | provincias, córdoba, champaquí, sierras, turismo | eleviva / Wikimedia Commons (CC BY-SA 3.0), 23/01/2013 | CC BY-SA 3.0 | `notas/cordoba-rescates-sierras-ley-11207-seguro.html` |
 | `byd-atto-3-auto-electrico-singapur-2024.jpg` | mundo, estados unidos, china, automóviles, byd | S5A-0043 / Wikimedia Commons (CC BY 4.0), 14/04/2024 | CC BY 4.0 | `notas/estados-unidos-ley-prohibicion-autos-chinos-2042.html` |
+| `teheran-vista-cordillera-alborz-2015.jpg` | mundo, irán, teherán, medio oriente | Mhsheikholeslami / Wikimedia Commons (CC BY-SA 4.0), 01/04/2015 | CC BY-SA 4.0 | `notas/iran-ataques-estados-unidos-israel-respuesta-cancilleria.html` |
+| `campo-soja-clark-county-2020.jpg` | economía, agro, soja, exportaciones, retenciones | Jeff the quiet / Wikimedia Commons (CC0), 27/06/2020 | CC0 | `notas/retenciones-2027-baja-gradual-soja-maiz-girasol.html` |
+| `palacio-congreso-nacional-taxis-2008.jpg` | política, congreso, buenos aires | Cezary Piwowarski / Wikimedia Commons (CC BY-SA 4.0), 13/02/2008 | CC BY-SA 4.0 | `notas/gobierno-preve-extraordinarias-febrero-2027-congreso.html` |
+| `calle-villa-general-belgrano-cordoba-2014.jpg` | provincias, córdoba, villa general belgrano, calamuchita, turismo | Lcsrns / Wikimedia Commons (CC BY-SA 3.0), 12/02/2014 | CC BY-SA 3.0 | `notas/cordoba-turismo-enero-2027-ocupacion-75.html` |
+| `dunas-erg-chebbi-atardecer-marruecos-2021.jpg` | deportes, dakar, marruecos, desierto | Thomas Fuhrmann / Wikimedia Commons (CC BY-SA 4.0), 08/11/2021 | CC BY-SA 4.0 | `notas/dakar-2027-kevin-benavides-autos-portugal-marruecos.html` |
 
 ## Detalle por archivo
 
@@ -2395,3 +2400,53 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Fuente:** https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_BYD_Atto_3_SMHxxxxG_2024-04-14.jpg
 - **Uso:**
   - `notas/estados-unidos-ley-prohibicion-autos-chinos-2042.html`
+
+### `teheran-vista-cordillera-alborz-2015.jpg`
+
+- **Etiquetas:** mundo, irán, teherán, medio oriente
+- **Autor:** Mhsheikholeslami / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Tehran skyline- Alborz Mountains on background-20150401.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg
+- **Uso:**
+  - `notas/iran-ataques-estados-unidos-israel-respuesta-cancilleria.html`
+
+### `campo-soja-clark-county-2020.jpg`
+
+- **Etiquetas:** economía, agro, soja, exportaciones, retenciones
+- **Autor:** Jeff the quiet / Wikimedia Commons (CC0)
+- **Licencia:** CC0
+- **Origen:** File:Grant Clark County Wisc soybeans.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Grant_Clark_County_Wisc_soybeans.jpg
+- **Uso:**
+  - `notas/retenciones-2027-baja-gradual-soja-maiz-girasol.html`
+
+### `palacio-congreso-nacional-taxis-2008.jpg`
+
+- **Etiquetas:** política, congreso, buenos aires
+- **Autor:** Cezary Piwowarski / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Buenos Aires Palacio del Congreso.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Buenos_Aires_Palacio_del_Congreso.jpg
+- **Uso:**
+  - `notas/gobierno-preve-extraordinarias-febrero-2027-congreso.html`
+
+### `calle-villa-general-belgrano-cordoba-2014.jpg`
+
+- **Etiquetas:** provincias, córdoba, villa general belgrano, calamuchita, turismo
+- **Autor:** Lcsrns / Wikimedia Commons (CC BY-SA 3.0)
+- **Licencia:** CC BY-SA 3.0
+- **Origen:** File:Villa General Belgrano-4.JPG
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Villa_General_Belgrano-4.JPG
+- **Uso:**
+  - `notas/cordoba-turismo-enero-2027-ocupacion-75.html`
+
+### `dunas-erg-chebbi-atardecer-marruecos-2021.jpg`
+
+- **Etiquetas:** deportes, dakar, marruecos, desierto
+- **Autor:** Thomas Fuhrmann / Wikimedia Commons (CC BY-SA 4.0)
+- **Licencia:** CC BY-SA 4.0
+- **Origen:** File:Erg Chebbi sunset.jpg
+- **Fuente:** https://commons.wikimedia.org/wiki/File:Erg_Chebbi_sunset.jpg
+- **Uso:**
+  - `notas/dakar-2027-kevin-benavides-autos-portugal-marruecos.html`
