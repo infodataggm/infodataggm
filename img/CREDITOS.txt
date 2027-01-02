@@ -127,7 +127,7 @@ congreso.jpg (151 KB)
   Origen: File:CongresodelaNacionArgentina-nov2017.jpg
   https://commons.wikimedia.org/wiki/File:CongresodelaNacionArgentina-nov2017.jpg
 
-chart-ipc.jpg (41 KB)
+chart-ipc.jpg (63 KB)
   Gráfico: Equipo GGM Data, con datos del INDEC
   Origen: Gráfico propio
 
@@ -1018,3 +1018,15 @@ cine-america-cine-club-santa-fe-2026.jpg (287 KB)
   Foto: Tanque1 / Wikimedia Commons (CC BY-SA 4.0)
   Origen: File:Fachada y marquesina del Cine América - Cine Club Santa Fe.jpg
   https://commons.wikimedia.org/wiki/File:Fachada_y_marquesina_del_Cine_Am%C3%A9rica_-_Cine_Club_Santa_Fe.jpg
+
+chart-merval-cierre-2026.jpg (70 KB)
+  GRÁFICO GGM DATA/PERFIL Y CANAL 26
+  Origen: Gráfico propio
+
+chart-ipc-julio-noviembre-2026.jpg (65 KB)
+  GRÁFICO GGM DATA/INDEC
+  Origen: Gráfico propio
+
+chart-banda-cambiaria-enero-2027.jpg (57 KB)
+  GRÁFICO GGM DATA/BCRA
+  Origen: Gráfico propio

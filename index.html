@@ -1610,6 +1610,53 @@
       .tapa-foto-firma { width: 64px; height: 64px; }
     }
 
+    #en-profundidad .ph.has-photo {
+      width: 100%;
+      max-width: 560px;
+      aspect-ratio: 8 / 5;
+      max-height: 350px;
+      background: #f4f6f8;
+    }
+    #en-profundidad .ph.has-photo img,
+    #en-profundidad article.prof-main:hover .ph.has-photo img,
+    #en-profundidad article.card:not(.is-placeholder):hover .ph.has-photo img {
+      object-fit: contain;
+      transform: none;
+    }
+
+    @media (min-width: 981px) {
+      #en-profundidad .prof-main {
+        display: grid;
+        grid-template-columns: minmax(0, 560px) minmax(0, 1fr);
+        grid-template-areas:
+          "ph body"
+          "cap body";
+        grid-template-rows: 1fr auto;
+        column-gap: 36px;
+      }
+      #en-profundidad .prof-main > .ph { grid-area: ph; }
+      #en-profundidad .prof-main > .epigrafe { grid-area: cap; }
+      #en-profundidad .prof-main > .card-body { grid-area: body; align-self: center; }
+      #en-profundidad .prof-side {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+        margin-top: 28px;
+        padding-top: 22px;
+        border-top: 1px solid var(--line);
+      }
+    }
+    @media (max-width: 980px) {
+      #en-profundidad .prof-main { margin-bottom: 24px; }
+      #en-profundidad .prof-side > .card { margin-bottom: 24px; }
+    }
+    @media (max-width: 640px) {
+      #en-profundidad .prof-side > .card {
+        display: block;
+      }
+      #en-profundidad .prof-side .epigrafe { margin: 6px 0 10px; }
+    }
+
   </style>
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -4179,30 +4226,30 @@
           <h2 id="h-prof">En profundidad</h2>
         </div>
         <article class="prof-main">
-          <div class="ph has-photo"><img src="img/chart-riesgo.jpg" alt="Gráfico del riesgo país argentino, de 931 a 1.070 puntos básicos" title="El riesgo país, de 931 a 1.070 puntos básicos. (GRÁFICO GGM DATA/NA) Gráfico: Equipo GGM Data, con datos de la agencia NA (EMBI J.P. Morgan)"></div>
-          <p class="epigrafe">El riesgo país, de 931 a 1.070 puntos básicos. (GRÁFICO GGM DATA/NA)</p>
+          <div class="ph has-photo"><img src="img/chart-merval-cierre-2026.jpg" alt="Gráfico de la variación anual del Merval en 2026: −12,3% en pesos y −24,1% en dólares" title="El Merval cerró 2026 con una baja de 12,3% en pesos y de 24,1% en dólares. (GRÁFICO GGM DATA/PERFIL Y CANAL 26)"></div>
+          <p class="epigrafe">El Merval cerró 2026 con una baja de 12,3% en pesos y de 24,1% en dólares. (GRÁFICO GGM DATA/PERFIL Y CANAL 26)</p>
           <div class="card-body">
             <p class="kicker">En profundidad</p>
-            <h3><a href="notas/financial-times-riesgo-pais.html">El desafío financiero que describió el Financial Times, leído con los datos oficiales disponibles</a></h3>
-            <p class="dek">El Financial Times, citado por Infobae, situó el riesgo país en 10,7 puntos el viernes y vinculó el encarecimiento del crédito con el escenario electoral de 2027. En paralelo, el INDEC midió una inflación de 2,2% en octubre y 33,1% interanual. Esta edición no afirma una recesión técnica porque esa caracterización, recogida por el FT entre analistas, no aparece como un dato oficial del INDEC en las fuentes consultadas hoy.</p>
+            <h3><a href="notas/mercados-cierre-2026-merval-riesgo-pais-dolar.html">El Merval perdió 24,1% en dólares durante 2026 y el riesgo país cerró el año en 801 puntos</a></h3>
+            <p class="dek">La recuperación de diciembre no alcanzó para revertir el resultado anual de las acciones. En la última rueda del año, el miércoles 30 de diciembre, el riesgo país cerró en 801 puntos básicos. El dólar de venta del Banco Nación terminó en $1.655, según Perfil.</p>
           </div>
         </article>
         <div class="prof-side">
           <article class="card card-sm">
-        <div class="ph has-photo"><img src="img/chart-ipc.jpg" alt="Gráfico de la variación mensual del IPC nacional entre junio y octubre de 2026" title="Evolución mensual del IPC. (GRÁFICO GGM DATA/INDEC) Gráfico: Equipo GGM Data, con datos del INDEC"></div>
-          <p class="epigrafe">Evolución mensual del IPC. (GRÁFICO GGM DATA/INDEC)</p>
+        <div class="ph has-photo"><img src="img/chart-ipc-julio-noviembre-2026.jpg" alt="Gráfico de la variación mensual del IPC nacional entre julio y noviembre de 2026: 2,1%, 1,7%, 1,9%, 2,2% y 1,5%" title="IPC nacional mensual, de julio a noviembre de 2026. (GRÁFICO GGM DATA/INDEC)"></div>
+          <p class="epigrafe">IPC nacional mensual, de julio a noviembre de 2026. (GRÁFICO GGM DATA/INDEC)</p>
         <div class="card-body">
           <p class="kicker">Datos</p>
-          <h3><a href="notas/ipc-octubre-2026.html">La serie mensual del IPC de 2026 se movió entre 1,7% y 3,4%</a></h3>
+          <h3><a href="notas/ipc-noviembre-2026-1-5-indec.html">La inflación de noviembre fue de 1,5%, la más baja del año, y acumuló 28,3% en 2026, según el INDEC</a></h3>
           
         </div>
       </article>
           <article class="card card-sm">
-        <div class="ph has-photo"><img src="img/chart-riesgo.jpg" alt="Gráfico del riesgo país argentino, de 931 a 1.070 puntos básicos" title="El riesgo país, de 931 a 1.070 puntos básicos. (GRÁFICO GGM DATA/NA) Gráfico: Equipo GGM Data, con datos de la agencia NA (EMBI J.P. Morgan)"></div>
-          <p class="epigrafe">El riesgo país, de 931 a 1.070 puntos básicos. (GRÁFICO GGM DATA/NA)</p>
+        <div class="ph has-photo"><img src="img/chart-banda-cambiaria-enero-2027.jpg" alt="Gráfico de la banda cambiaria para el 29 de enero de 2027: techo de $2.061,39 y piso de $673,48" title="Banda cambiaria para el 29 de enero de 2027. (GRÁFICO GGM DATA/BCRA)"></div>
+          <p class="epigrafe">Banda cambiaria para el 29 de enero de 2027. (GRÁFICO GGM DATA/BCRA)</p>
         <div class="card-body">
           <p class="kicker">Mercados</p>
-          <h3><a href="notas/riesgo-pais-1070.html">De 931 a 1.070 puntos: el salto del riesgo país en una rueda</a></h3>
+          <h3><a href="notas/banda-cambiaria-enero-2027-mayor-amplitud-techo-2061.html">La banda cambiaria comenzó 2027 con su mayor amplitud desde su creación y el techo llegará a $2.061,39 a fin de enero</a></h3>
           
         </div>
       </article>

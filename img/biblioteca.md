@@ -192,6 +192,9 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 | `centro-medico-osecac-monserrat-buenos-aires-2026.jpg` | salud, vacunación, centro médico, virus sincicial respiratorio | Just a Man / Wikimedia Commons (CC BY 4.0), 26/11/2026 | CC BY 4.0 | `portada (index.html)`, `notas/vacunacion-virus-sincicial-respiratorio-embarazadas-enero-2027.html` |
 | `supercelda-varela-san-luis-2025.jpg` | vida sana, tormentas, prevención, supercelda, alertas | Máximo Matassa / Wikimedia Commons (CC BY-SA 4.0), 06/01/2025 | CC BY-SA 4.0 | `portada (index.html)`, `notas/alerta-amarilla-tormentas-11-provincias-sabado-2-enero-recomendaciones.html` |
 | `cine-america-cine-club-santa-fe-2026.jpg` | artes, cine, estrenos, santa fe | Tanque1 / Wikimedia Commons (CC BY-SA 4.0), 13/10/2026 | CC BY-SA 4.0 | `portada (index.html)`, `notas/estrenos-cine-enero-2027-jumanji-angry-birds-beekeeper-2.html` |
+| `chart-merval-cierre-2026.jpg` | mercados, merval, bolsa, cierre 2026, gráfico | GRÁFICO GGM DATA/PERFIL Y CANAL 26 | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)` |
+| `chart-ipc-julio-noviembre-2026.jpg` | economía, inflación, ipc, precios, gráfico, indec | GRÁFICO GGM DATA/INDEC | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)` |
+| `chart-banda-cambiaria-enero-2027.jpg` | mercados, dólar, banda cambiaria, bcra, enero 2027, gráfico | GRÁFICO GGM DATA/BCRA | Gráfico propio (InfoDataGGM / GGM Data) | `portada (index.html)` |
 
 ## Detalle por archivo
 
@@ -2522,3 +2525,30 @@ Total: **133** imágenes catalogadas. Actualizado el 26 de diciembre de 2026.
 - **Uso:**
   - `portada (index.html)`
   - `notas/estrenos-cine-enero-2027-jumanji-angry-birds-beekeeper-2.html` — Estrenos de enero: Jumanji, Angry Birds 3 y el regreso de Jason Statham encabezan la cartelera de verano (02/01/2027)
+
+### `chart-merval-cierre-2026.jpg`
+
+- **Etiquetas:** mercados, merval, bolsa, cierre 2026, gráfico
+- **Autor:** GRÁFICO GGM DATA/PERFIL Y CANAL 26
+- **Licencia:** Gráfico propio (InfoDataGGM / GGM Data)
+- **Origen:** Gráfico propio
+- **Uso:**
+  - `portada (index.html)`
+
+### `chart-ipc-julio-noviembre-2026.jpg`
+
+- **Etiquetas:** economía, inflación, ipc, precios, gráfico, indec
+- **Autor:** GRÁFICO GGM DATA/INDEC
+- **Licencia:** Gráfico propio (InfoDataGGM / GGM Data)
+- **Origen:** Gráfico propio
+- **Uso:**
+  - `portada (index.html)`
+
+### `chart-banda-cambiaria-enero-2027.jpg`
+
+- **Etiquetas:** mercados, dólar, banda cambiaria, bcra, enero 2027, gráfico
+- **Autor:** GRÁFICO GGM DATA/BCRA
+- **Licencia:** Gráfico propio (InfoDataGGM / GGM Data)
+- **Origen:** Gráfico propio
+- **Uso:**
+  - `portada (index.html)`
